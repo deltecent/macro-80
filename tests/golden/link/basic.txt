@@ -1,0 +1,136 @@
+--- A.MAC
+	name('AMOD')
+	extrn	sub,val
+	public	start
+start:	lxi	h,dat
+	call	sub
+	lda	val+1
+	lxi	b,val-2
+	lxi	d,val*3+low sub
+	jmp	start
+	dseg
+dat:	ds	4
+	db	1,2
+	common	/blk/
+x:	ds	10
+	end	start
+--- B.MAC
+	public	sub,val
+sub:	ret
+	dseg
+val:	dw	sub
+	common	/blk/
+	ds	12
+	end
+--- C.MAC
+	public	sub
+sub:	nop
+	end
+--- D.MAC
+	aseg
+	org	200h
+	db	1,2,3
+	end
+--- Q.MAC
+	extrn	sub
+	.request b
+	call	sub
+	end
+--- W.MAC
+	extrn	sub,gone,also
+	call	sub
+	call	gone
+	lxi	h,gone+4
+	call	also
+	end
+--- G.MAC
+	public	go
+	db	'text'
+go:	jmp	0
+	end	go
+$ L80 A,B,O1/N/E
+$ L80 A,B,O2/N/Y/E
+$ L80 A,B,O3/N/X/Y/E
+$ L80 /P:200,/D:400,A,B,O4/N/Y/E
+$ L80 /P:200,/D:400,A,B,O5/N:P/X/E
+$ L80 A,B,O5/N:P/X/E
+$ L80 /P:400,/D:200,A,B,O5/N/X/E
+$ L80 /P:400,/D:200,A,B,O5/N/E
+$ L80 /P:110,/D:120,B,O5/N/E
+$ L80 A,B/M/E
+$ L80 A,B/M
+$ L80 W/M
+$ L80 W/U
+$ L80 A/E
+$ L80 A,B,C/E
+$ L80 A,B,C/M/O
+$ L80 A/O,B/M/E
+$ L80 A/O,B/M/H
+$ L80 NOFILE/E
+$ L80 /E
+$ L80 B/G
+$ L80 G,O6/N/G
+$ L80 G,O6/N/Y/G:GO
+$ L80 G/G:NOGO
+$ L80 D,O6/N/E
+$ L80 /P:100,A,/P:110,B,O7/N/E
+$ L80 /P:140,G,O7/N/E
+$ L80 /P:17F,G,O7/N/E
+$ L80 /P:180,G,O7/N/E
+$ L80 /P:103,G,O7/N/E
+$ L80 /P:102,G,O7/N/E
+$ L80 /P:100,G,O7/N/E
+$ L80 /P:200,C,O7/N/E
+$ L80 A,/D:400,B,O8/N/E
+$ L80 A,/P:400,B,O8/N/E
+$ L80 A,/P:400,B,/P:300,G,O8/N/E
+$ L80 A,/P:400,B,/P:401,G,O8/N/E
+$ L80 /P:400,A,/P:300,B,O8/N/E
+$ L80 /P:200,/D:400,A,/P:3F0,B,O8/N/E
+$ L80 /P:200,/D:400,A,/P:500,B,O8/N/E
+$ L80 /D:200,/P:210,A,B,O8/N/E
+$ L80 /D:200,A,/D:300,B,/D:202,G,O8/N/E
+$ L80 /D:300,A,/D:200,B,O8/N/E
+$ L80 Q,O9/N/E
+$ L80 Q/M
+$ L80 W,Q,O9/N/E
+$ L80 A,B/S,O10/N/E:START
+$ L80 W,C/S,O10/N/E
+$ L80 A,B/E:NOPE
+$ L80 A,B/E:TOOLONG
+$ L80 A;B,C
+$ L80 A/Q,C
+$ L80 A/P
+$ L80 A/P:1G,O/N/E
+$ L80 A,/P:1?0,B,O/N/E
+$ L80 /O,/P:1000,A,B,O/N/E
+$ L80 /O,/P:1800,A,B,O/N/E
+$ L80 /P:F000,B,O11/N/E
+$ L80 /P:0,G,O12/N/E
+$ L80 /P:FF00,A,B,O12/N/E
+$ L80 A,B/U
+$ L80 A,O1/N,B/E
+$ L80 A,B/P:300/E
+$ L80 A,B,O2/N
+$ L80 LONGNAME9,A/E
+$ L80 A B,O3/N/E
+$ L80 A,/R,B/E
+$ L80 A,B/E,C
+$ L80 A.REL,B,X.BIN/N/E
+$ L80 A.REL,B,X.B/N/E
+$ L80 C,/P:8000,C,X/N/E
+$ L80 A,,B,/E
+$ L80 /D:200,D,X/N/E
+$ L80 /P:200/D:300,A,/P:280,B,X/N/E
+$ L80 a:A,b,x/n/e
+$ L80 A,B,A/N/E
+$ L80 | A | B | O1/N/E
+$ L80 | A | /R | B | O1/N/Y/E
+$ L80 | A,NONE | B/M | /U | O1/N/X/E
+$ L80 A,B/M | | O1/N/E:STRT | /E:START
+$ L80 A, | D | /P:300 | B,O1/N/E
+$B006 L80 A,B,O1/N/Y/E
+$6006 L80 W,D,B,O1/N/Y/E
+$4006 L80 /D:200,A,B,O1/N/X/E
+$3406 L80 A,B,O1/N/E
+$3406 L80 A,/P:400,B,O1/N/E

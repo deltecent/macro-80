@@ -1,0 +1,86 @@
+--- A.MAC
+	name	('AMOD')
+	public	asub,aval
+	extrn	bsub
+	cseg
+asub::	call	bsub
+	lxi	h,adat
+	ret
+aval	equ	1234h
+	dseg
+adat:	ds	5
+	common	/blk/
+	ds	7
+	end
+--- B.MAC
+	name	('BMOD')
+	public	bsub
+	extrn	csub,asub
+	cseg
+bsub:	call	csub
+	call	asub
+	db	'hello'
+	end
+--- C.MAC
+	name	('CMOD')
+	public	csub
+csub:	ret
+	end
+--- MAIN.MAC
+	extrn	asub
+start:	call	asub
+	ret
+	end	start
+$ LIB80 | X=A,B,C | /E
+$ LIB80 X=A,B,C
+$ LIB80 X=A,B,C/E
+$ LIB80 | X=A,B,C/R | X.REL/L | X.REL/U | /E
+$ LIB80 A,B/L
+$ LIB80 B,A/U
+$ LIB80 | X=A,B | Y=C | /E
+$ LIB80 | X=A | X=X,B/E
+$ LIB80 | X=A/R | X=X,B/E
+$ LIB80 | X=A/R | X=X.REL,B/E | X/L
+$ LIB80 X.LIB=A/E
+$ LIB80 X=A<BMOD>/E
+$ LIB80 X=A<AMOD-1>/E
+$ LIB80 X=A<AMOD+1>/E
+$ LIB80 | X=A,B,C/R | Y=X<AMOD+1>/R | Y/L | Z=X<..BMOD>/R | Z/L | W=X<CMOD-1..>/R | W/L | V=X<CMOD,AMOD..BMOD>/R | V/L
+$ LIB80 /L
+$ LIB80 /E
+$ LIB80 A,/L
+$ LIB80 FOO.REL/U
+$ LIB80 A/L/O
+$ LIB80 X=A<LONGNAMES>/E
+$ LIB80 X=A<1>/E
+$ LIB80 X=A<+1>/E
+$ LIB80 A:X=A/E
+$ LIB80 X=A;B/E
+$ LIB80 =A/E
+$ LIB80 A/C/R
+$ LIB80 MAIN/L
+$ LIB80 A/Z
+$ LIB80 | X=A,B,C/R | Y=X<CMOD..AMOD>
+$ LIB80 | X=A,B/U | A/L,B | B/L/O | A/L/H
+$ LIB80 | | A/U/L | /U
+$ LIB80 | X=A,B,C/E/L
+$ LIB80 | X=A<AMOD>,B<BMOD>/C | C/R
+$ LIB80 | X=A | /C | B/E
+$ LIB80 | X=A | Y=B/C | /E
+$ LIB80 | 1:A/L | A:B/L
+$ LIB80 X=A<>/E
+$ LIB80 X=A<AMOD/E
+$ LIB80 X=A<AMOD>B/E
+$ LIB80 X=A<AMOD.B>/E
+$ LIB80 X=A<..>/E
+$ LIB80 X=A<-1>/E
+$ LIB80 X=A<+2>/E
+$ LIB80 X=A<..+1>/E
+$ LIB80 X=A,B,C<..CMOD-1>/E
+$ LIB80 x = a < amod > , b /e
+$ LIB80 X=ABCDEFGHIJ/E
+$ LIB80 X=A.RELXX/E
+$ LIB80 X.$1=A/E | X.$1/L
+$ LIB80 NOFILE/L
+$ LIB80 X=$A/E
+$ LIB80 | X=A,B,C/R | X/L | X<BMOD>,X<AMOD>/L | X<CMOD>,A/U

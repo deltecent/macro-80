@@ -1,0 +1,343 @@
+[
+{
+"case": "$ LIB80 | X=A,B,C | /E",
+"console": "\n\n\n\n\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u009e\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5"
+}
+},
+{
+"case": "$ LIB80 X=A,B,C",
+"console": "\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 X=A,B,C/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u009e\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5"
+}
+},
+{
+"case": "$ LIB80 | X=A,B,C/R | X.REL/L | X.REL/U | /E",
+"console": "\n\n\n\n\n\nModule AMOD      of X       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nModule BMOD      of X       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nModule CMOD      of X       REL\n\nLength of Program       1\nLength of Data area     0\n\n\n\nEntry point(s):\n\nCSUB    0000'   \n\nSymbol  Value   Defined Referenced\n\nASUB    0000'   AMOD    \n                        BMOD    \nAVAL    1234    AMOD    \nBSUB    0000'   BMOD    AMOD    \nCSUB    0000'   CMOD    BMOD    \n\n\n\n\n\n\nUnsatisfied external request(s):\nASUB    \n\n\n\n\n",
+"files": {
+"X.REL": "\u009e\u00a3  \u0011\rMU\np\u0000\u0000\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u009e\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5"
+}
+},
+{
+"case": "$ LIB80 A,B/L",
+"console": "\n\nModule AMOD      of A       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nModule BMOD      of B       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nASUB    0000'   AMOD    \n                        BMOD    \nAVAL    1234    AMOD    \nBSUB    0000'   BMOD    AMOD    \nCSUB                    BMOD    \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 B,A/U",
+"console": "\n\nUnsatisfied external request(s):\nBSUB    CSUB    \n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 | X=A,B | Y=C | /E",
+"console": "\n\n\n\n\n\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 | X=A | X=X,B/E",
+"console": "\n\n\n\n\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009e\u0084\u00a6\u00aa\u00858\u0000\u0000\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4"
+}
+},
+{
+"case": "$ LIB80 | X=A/R | X=X,B/E",
+"console": "\n\n\n\n\n\n",
+"files": {
+"X.REL": "\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 | X=A/R | X=X.REL,B/E | X/L",
+"console": "\n\n\n\n\n\n",
+"files": {
+"X.REL": "\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 X.LIB=A/E",
+"console": "\n\n",
+"files": {
+"X.LIB": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 X=A<BMOD>/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 X=A<AMOD-1>/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 X=A<AMOD+1>/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 | X=A,B,C/R | Y=X<AMOD+1>/R | Y/L | Z=X<..BMOD>/R | Z/L | W=X<CMOD-1..>/R | W/L | V=X<CMOD,AMOD..BMOD>/R | V/L",
+"console": "\n\n\n\n\n\n\n\nModule BMOD      of Y       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nASUB                    BMOD    \nBSUB    0000'   BMOD    \nCSUB                    BMOD    \n\n\n\n\n\n\n\n\nModule AMOD      of Z       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nModule BMOD      of Z       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nASUB    0000'   AMOD    \n                        BMOD    \nAVAL    1234    AMOD    \nBSUB    0000'   BMOD    AMOD    \nCSUB                    BMOD    \n\n\n\n\n\n\n\n\nModule BMOD      of W       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nModule CMOD      of W       REL\n\nLength of Program       1\nLength of Data area     0\n\n\n\nEntry point(s):\n\nCSUB    0000'   \n\nSymbol  Value   Defined Referenced\n\nASUB                    BMOD    \nBSUB    0000'   BMOD    \nCSUB    0000'   CMOD    BMOD    \n\n\n\n\n\n\n\n\nModule CMOD      of V       REL\n\nLength of Program       1\nLength of Data area     0\n\n\n\nEntry point(s):\n\nCSUB    0000'   \n\nModule AMOD      of V       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nModule BMOD      of V       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nCSUB    0000'   CMOD    \n                        BMOD    \nASUB    0000'   AMOD    \n                        BMOD    \nAVAL    1234    AMOD    \nBSUB    0000'   BMOD    AMOD    \n\n\n\n\n",
+"files": {
+"V.REL": "\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009eY\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002",
+"W.REL": "\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u009eD%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5",
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u009e\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5",
+"Y.REL": "\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009e\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5",
+"Z.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009eY\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5"
+}
+},
+{
+"case": "$ LIB80 /L",
+"console": "\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 /E",
+"console": "\n\n",
+"files": {
+"FORLIB.REL": "\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 A,/L",
+"console": "\n\nModule AMOD      of A       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   ?File not found\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 FOO.REL/U",
+"console": "?File not found\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 A/L/O",
+"console": "\n\nModule AMOD      of A       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    000000' AVAL    011064  \n\nExternal reference(s):\n\nBSUB    000001' \n\nSymbol  Value   Defined Referenced\n\nASUB    000000' AMOD    \nAVAL    011064  AMOD    \nBSUB                    AMOD    \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=A<LONGNAMES>/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 X=A<1>/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 X=A<+1>/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 A:X=A/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 X=A;B/E",
+"console": "?Command error\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 =A/E",
+"console": "\n\n",
+"files": {
+"FORLIB.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 A/C/R",
+"console": "\n\n",
+"files": {
+"FORLIB.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 MAIN/L",
+"console": "\n\nModule MAIN      of MAIN    REL\n\nLength of Program       4\nLength of Data area     0\n\n\n\nExternal reference(s):\n\nASUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nASUB                    MAIN    \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 A/Z",
+"console": "?Command error\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 | X=A,B,C/R | Y=X<CMOD..AMOD>",
+"console": "\n\n\n\n?First module in Until clause after last\n\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u009e\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5",
+"Y.LIB": ""
+}
+},
+{
+"case": "$ LIB80 | X=A,B/U | A/L,B | B/L/O | A/L/H",
+"console": "\n\n\n\nUnsatisfied external request(s):\nASUB    CSUB    \n\n\n\n\nModule AMOD      of A       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nModule BMOD      of B       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nASUB    0000'   AMOD    \n                        BMOD    \nAVAL    1234    AMOD    \nBSUB    0000'   BMOD    AMOD    \nCSUB                    BMOD    \n\n\n\n\n\n\nModule BMOD      of B       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    000000' \n\nExternal reference(s):\n\nASUB    000004' CSUB    000001' \n\nSymbol  Value   Defined Referenced\n\nASUB                    BMOD    \nBSUB    000000' BMOD    \nCSUB                    BMOD    \n\n\n\n\n\n\nModule AMOD      of A       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nASUB    0000'   AMOD    \nAVAL    1234    AMOD    \nBSUB                    AMOD    \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 | | A/U/L | /U",
+"console": "\n\n\n\n?Command error\n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 | X=A,B,C/E/L",
+"console": "\n\n\n\nModule AMOD      of A       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nModule BMOD      of B       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nModule CMOD      of C       REL\n\nLength of Program       1\nLength of Data area     0\n\n\n\nEntry point(s):\n\nCSUB    0000'   \n\nSymbol  Value   Defined Referenced\n\nASUB    0000'   AMOD    \n                        BMOD    \nAVAL    1234    AMOD    \nBSUB    0000'   BMOD    AMOD    \nCSUB    0000'   CMOD    BMOD    \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 | X=A<AMOD>,B<BMOD>/C | C/R",
+"console": "\n\n\n\n\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u009e\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5"
+}
+},
+{
+"case": "$ LIB80 | X=A | /C | B/E",
+"console": "\n\n\n\n\n\n\n\n",
+"files": {
+"X.REL": "\u009e\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009e\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 | X=A | Y=B/C | /E",
+"console": "\n\n\n\n\n\n\n\n",
+"files": {
+"X.LIB": "",
+"Y.REL": "\u009e\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009e\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 | 1:A/L | A:B/L",
+"console": "\n\n?Command error\n\n\n\n\nModule BMOD      of A:B       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nASUB                    BMOD    \nBSUB    0000'   BMOD    \nCSUB                    BMOD    \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=A<>/E",
+"console": "?Command error\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=A<AMOD/E",
+"console": "?Command error\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=A<AMOD>B/E",
+"console": "?Command error\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=A<AMOD.B>/E",
+"console": "?Command error\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=A<..>/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 X=A<-1>/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 X=A<+2>/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 X=A<..+1>/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 X=A,B,C<..CMOD-1>/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 x = a < amod > , b /e",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u009eY\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5"
+}
+},
+{
+"case": "$ LIB80 X=ABCDEFGHIJ/E",
+"console": "?File not found\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 X=A.RELXX/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 X.$1=A/E | X.$1/L",
+"console": "\n\n",
+"files": {
+"X.$1": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 NOFILE/L",
+"console": "?File not found\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=$A/E",
+"console": "?File not found\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 | X=A,B,C/R | X/L | X<BMOD>,X<AMOD>/L | X<CMOD>,A/U",
+"console": "\n\n\n\n\n\nModule AMOD      of X       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nModule BMOD      of X       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nModule CMOD      of X       REL\n\nLength of Program       1\nLength of Data area     0\n\n\n\nEntry point(s):\n\nCSUB    0000'   \n\nSymbol  Value   Defined Referenced\n\nASUB    0000'   AMOD    \n                        BMOD    \nAVAL    1234    AMOD    \nBSUB    0000'   BMOD    AMOD    \nCSUB    0000'   CMOD    BMOD    \n\n\n\n\n\n\nModule BMOD      of X       REL\n\nLength of Program       11\nLength of Data area     0\n\n\n\nEntry point(s):\n\nBSUB    0000'   \n\nExternal reference(s):\n\nASUB    0004'   CSUB    0001'   \n\nModule AMOD      of X       REL\n\nLength of Program       7\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     7       \n\nEntry point(s):\n\nASUB    0000'   AVAL    1234    \n\nExternal reference(s):\n\nBSUB    0001'   \n\nSymbol  Value   Defined Referenced\n\nASUB    0000'   AMOD    BMOD    \nBSUB    0000'   BMOD    \n                        AMOD    \nCSUB                    BMOD    \nAVAL    1234    AMOD    \n\n\n\n\n\n\nUnsatisfied external request(s):\nBSUB    \n\n\n",
+"files": {
+"X.REL": "\u0085\u0010SS\u00d1 D\u00155T(\u0011\u0005Y\u00052(\u000e\u0000\u00d0\u0093\u0012\u00e5\u0000\u00a0\u0013Pp\th\u0000\u00034\u0000\u0000\u0010\u00e0\u0000\u0006L\u00b8\u0000\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5P\u00a3  \u0011\rMU\np\u0000\u0000\u0085\u0010\u00d3S\u00d1 D55T)@\u0000\u0004\u00d4\u0004\u0001\u0093\u001d\u0000\u0000\u0088jj\u00a8S\u0080\u0000\u0000\u009e\u0002\\\n\u0001\u0005\u00a1&%\u00cb\u00c0\u0000%\u00e0\u00e0\u0011\u00d0\u0000\b\u0082\u00a6\u00aa\u0085\u001c4\u0012\u0088*\u00c8)\u0091\u0090\u0010\b\u0084\u00a6\u00aa\u00858\u0000\u0000\u0085\u0010\u0093S\u00d1 D%5T)@\u0000\u0004\u00d4,\u0002Z\u0000\u0000\u00cd\u0000\u0000\u0019\u00a0\u0000\u0001\u00a0\u00cal6\u001b\u00e3 \u0080\u0011\u0005MU\n:\u0000\u0001\u0010\u0094\u00d5"
+}
+}
+]

@@ -1,0 +1,64 @@
+--- B1.MAC
+	public	b1,t1
+	extrn	b2,t2
+b1:
+x	set	0
+	rept	900
+x	set	x+1
+	call	b2
+	lxi	h,t1+x
+	endm
+	dseg
+t1:	ds	700
+	dw	t2+5,b2
+	common	/c/
+	ds	100
+	end
+--- B2.MAC
+	public	b2,t2
+	extrn	b1,t1
+b2:	ds	3000
+	rept	400
+	call	b1
+	lda	t1-1
+	endm
+	dseg
+t2:	rept	300
+	dw	b1,b2
+	endm
+	common	/c/
+	ds	10
+	end	b2
+--- B3.MAC
+	public	b3
+	extrn	b1,b2
+	dseg
+	ds	5000
+	cseg
+	ds	100
+b3:	rept	200
+	dw	b1+b2,b3
+	endm
+	end
+$ L80 B1,B2,O/N/Y/E
+$ L80 B2,B1,O/N/Y/E
+$ L80 B1,B2,B3,O/N/Y/E
+$ L80 B3,B2,B1,O/N/E
+$ L80 /P:100,/D:4000,B1,B2,B3,O/N/Y/E
+$ L80 /D:100,/P:4000,B1,B2,B3,O/N/E
+$ L80 /P:4000,B1,/P:3000,B2,/P:200,B3,O/N/E
+$A006 L80 B1,B2,B3,O/N/Y/E
+$9006 L80 B1,B2,B3,O/N/E
+$8006 L80 B1,B2,B3,O/N/E
+$7806 L80 B1,B2,B3,O/N/E
+$7006 L80 B1,B2,B3,O/N/E
+$6806 L80 B1,B2,B3,O/N/E
+$6806 L80 /P:100,/D:2000,B1,B2,O/N/E
+$6006 L80 B1,B2,O/N/E
+$6006 L80 B2,B1,O/N/E
+$5806 L80 B2,B1,O/N/E
+$5006 L80 B1,O/N/E
+$4806 L80 B1,O/N/E
+$4006 L80 B1,O/N/E
+$4006 L80 B2,O/N/E
+$ L80 B1,/P:7000,B2/M

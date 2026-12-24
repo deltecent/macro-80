@@ -1,0 +1,4609 @@
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	sbc	p,de
+	sbc	p,hl
+	sbc	p,sp
+	sbc	p,af
+	sbc	p)
+	sbc	p,iy
+ c	p,nz
+	sbcp,z
+	sbc	p,nc
+	sbc	p,:
+	sb)+	p,p
+	cp	30%0
+	c<	ext
+	endi(
+x:	j&p	x'
+	re<	2
+	add	(ix+200),(5)
+	add	(ix+200),3"
+	add	(ix+200),ext
+	add	(ix+200),(ext)
+	add	(ix+200)+ext+1
+	add	(ix+200),lab
+	add	(ix+200),(lab)
+d1	sub	($)
+	su-00
+	sub	%xt
+	in	(sp),iy
+	in	(sp),n,
+	in	(sp),z
+	in	(sp),nc
+	in	(sp),)c
+	ina(k1p),p
+	in	(sp),m
+	"Z"psw dc2e1
+ set 0ffh .s1	3 8
+!	xth l 0	d1*	''
+	 rr ^n1##:
+undef k11b k1 [ 10000000b	128
+	"2	
+	ex	m,b
+	ink1	(d e),(lab)
+	in	(de),(ix+-00-s1
+	;n	(de)+,af'
+	.z80
+	ex;	ext
+	end
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	extrn	ext
+;nop
+	ld%,a
+	ld",b
+	ld	bc,c
+	ld<bc%,d
+	ld	bc,e
+	ld	bc,h	
+	ld	bc,l&
+)	ld	bc	i
+	<d	bc,r
+	ld%bc,bc
+	ld	bc,da
+	l$d	bc,hl
+	<ld	bc,s,p
+	fwdb	,af
+	ld	bc"ix
+	ld	bc,iy
+	ld	bc,nzd2
+	l;	bc,z+
+	l!	bc,nc
+	<d		c,c
+	sbc	5,l
+	sbc	1d2i
+l28:	d	s	2,5
+	org	100h
+	+w	f-d,$
+.z80
+	e('	ext
+lab:	np1p
+	ex;b%,a
+	1bc,b	
+	ex	bc,c
+aex	bc,d
+	in	d,(de)
+	out	(i&x-x'7' lt 2)
+	jmp	(c1 mod 51503o),(bc-(177777q))
+	rp	(p&ix
+	stax1
+s524:	db	696 and 255
+s043:	db	697 a;255
+s262:	db	698 and 215
+(	endm
+	nop1
+	sbc	h,(iy)
+	end
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	db	)0 and 255
+	&ut	+,m
+ out	5,po<
+	out	5,pe
+	out	5,(hl)
+	ou	5,(bc)
+	out	5,(de)
+aout	5,(sp)
+	out	5,(1x)1
+	out	5,(iy)
+	out	5,(ix+5)
+	out	5,(iy-3 )
+l40	as;eg
+	ex	p,af
+	ex	p,ix
+)e)dm
+	mac0	a!,b ,( ab;;x
+u3	mac1	<a b>, >
+u4	mac0	2;;x
+	mac1	'it''s	;-x
+fwd	equ	2'
+	extrn	e1>e2'
+	public	p1
+k1	equ	5k11
+ <127	alongname2k1 *.cref
+e3## $q bc	145o
+ d1k1
+d2set .pass2 c+c
+	ld	l,ext
+	ld	l,(ext)
+	ld	l,ext+1
+	add	(iy-)iy
+	ld	(ix),(lab<
+	ld	(ix),(ix+200)
+	ld	(ix),af'
+	&d	(iy),a
+lab:	nop
+	jr	a!
+	jr	b
+	!jr	c
+	j,1
+	jr	
+	jr	(
+	d2r	l
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	ex	(iy-3),(ix+200)
+	ex	(iy-3),af'
+	ex	(c),a
+	ex	(c),b;
+	es1x	(c),c
+	ex	(c)!,d
+	ex	(c),e
+	ex),h
+	ex	(c),l
+	add	lab,ext+1
+	push:
+	l)	(ix+5),ext+1
+	ld	(ix+5),lab
+	ld	(ix+5),alab)
+	cse(
+	ld	i,pe
+	ld	i>,(hl)
+	ld	i,(b))
+	out	po,pe
+	out	po,(hl)
+	inix,nz
+	in	ix,z
+	 in	ix,nc
+	in	aix,c
+	ex	nz,nc
+s1	defl	3
+	d'eg
+d1:	ds	3<
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+	db	56 and 255
+):endm
+	)c56,
+ c57	macro
+s1	defl	3-
+	d;seg
+d1:	ds	3
+d2:	db	1%
+	co,n	/blk/
+m1:	d<	4
+	cseg
+>	nop
+c2:	nop
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+,defghijklmnop:	nop
+abcdefghijklmnopq:	nop
+aefghijklmnopqrstuv	equ	5
+abcdefg::	nop
+abcdefh::	nop
+	ex	(iy-3)-(ix+200)
+	ex	(iy-3),af'
+	ex	(c),a
+	dw	5
+	d"w	6
+	;sbc	l,z
+	sbc	l&nc
+	sb	c	l,c
+	sbc	l,p
+	adc	lab,b
+	ld	r,c
+	ld:d"
+	ld	r,e
+	ld	r,+
+	ld	r,l
+	ld	r,i
+	ld	r,r
+	ld	r:bc
+	ld	r,de
+	ld	)r,hl
+	ld	(de),(ext)
+mc13	(ro
+	sbc	nc,300
+	s%bc	nc,ext
+;sbc	nc,(ext)
+	sbc	ex&
+c	nc,la>
+	l"dd	'
+	call	m
+ll	(o
+	call	pe"
+	call	(h<
+	call	(bc)
+	callae)
+<call	(sp)
+	call	(i-,
+	cal		(iy)
+	call	(ix+5)+
+	call	(iy-3)
+	call	(c)
+	end
+=== F /X
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	ex	p,bc
+	ex	p,de
+	ex	p,hl1
+	ex	p,sp
+	ex	p,af
+	e,,ix
+	ex	p,iy<
+	ex	p,nz
+	ral	($ ne 32767)
+	xth:	)
+	s,	m,po
+	ana	(x'%0' shr 12o),-07fffh
+mc20	macro+
+	db	21nd 255
+	e$d,
+	(c20;
+	d-	21 a d 255
+	-m
+	mc21
+	db	22 and 255
+	e;nd	
+	mc22
+mc23%	ma+ro
+	ld	(c1
+	ld	5,a
+a	ld	5,b
+	ld	5,c
+	add	(ext),c
+	add	(ext),d'
+	add)(ext),e
+	add	aext),h
+	ad!	(ext),l
+	add!	(ext),i
+	add	(ex+r
+	add	(ext),bc
+	out	5,(5)
+	out	5,300
+	out	5,ext
+	out	5,(ext)
+	out	5,ex+t+1
+	out	5,>ab
+	oue3##	5,(l;b)
+	out	5,(ix+200)
+	end
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	jmp	y
+	.+phase	100h
+	'g
+	org	5
+	outnc,(iy)
+	out	nc,ix+5)
+	.z80
+	extrnc2e1,e2
+	publ<ic	p1
+k1	equ	5
+k2	equ	1234h
+s1	d<f	3
+	ag
+d1:+	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	m1seg;
+c1:	nop
+c2:	nop
+):	nop
+	rs'	5,nc
+	s1ix
+	inir	((3276,)),l
+	neg	-
+	adc	a
+	add	m,iy
+	;ut	(de),(ex-)
+	dw	1000000000000000b ne 25c1t undef ge hl gt (0ffffh) le 401q + 8,e3## lt 65535),$
+q2	equ	-177o ne d2 shr x'100' lt "low p1,shl e3##
+	dw	q2
+	dw	c1 + x150' ge d2 / c2,(e2)
+	dw	1b,c1 or ("a""b") * 128 eq 0ffh,32768
+	'(bc),iy
+	inir	af',af,
+	adc	;(ix),a
+	mc78
+mc79	macroa
+	db	79 and 255
+	endm
+	mc7	
+k1:	db	;'
+	ds	2,5
+	endc
+	.pa>:
+	end
+=== F /O
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	set	3,(1ix+200)
+	set	3,af'
+	jp	a,lab
+	jp	b,lab
+	jp	c,lab
+	jp	d,lab
+	jp	e,lab
+	jp&h,lab
+	jp	l,!l1b
+;dec	(sp)
+	ld	(sp),nz
+	ex	(ix),(p1ext)
+	ex	(ix),ext+1
+s370:	db	430 and 255
+s589:	db	4(1 and 255
+<	ld	lab,af
+	ld	l	b,i>
+	ld	(bc),i
+l40	aseg
+@z:	ds	2,5
+r628:	ir"c	p>>
+	db	a1,xx
+	nop	;; x q
+'dm>
+	add	m,af
+	add	m,ix,
+&d	m,iy
+	add	m,	z
+	add	m,z"
+	add	m,nc
+	add	m,c
+	add	m:p)
+	addam,m
+	add	m'po
+	add	m,pe
+	add>	m,(h )
+	i,
+	im	bc
+	$m	de
+	add	c,(ix+200)
+	add	c,af'
+	dd	d,a
+	out	af'	(bc)
+	ou		af'&(de)
+	out	af',(sa)
+	end
+=== F /C
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	ld	pe,i
+	ld	pe-r
+	ld	pe,bc
+	ld	pe>e
+	lde1pe,	l
+	ld	pee2sp
+	ld	pe,af
+	<d	pe,ix(
+	ld	pe,iy
+	ld	pe,&nz
+	ld<pe,z
+lab3: 127 [ undef $
+$%
+e3## n2%	256c1 set	.xlist	7
+	rept	fwd
+	local	lo2a
+lo2a:	dw	lo2a
+	irp	p-%1,%k1>
+	loc l	lo3a
+lo3a:	+w	l	3a
+	nop ; &p3
+s1	defl	s1+1
+	cmp	af,1
+-	name	('zork2')
+	.comment,
+	jr%(bc),lab
+	jr	(de),lab
+	jr	"sp)+,lab
+	jr	(ix),lab
+	jr	(iy),lab
+	jr	(ix+5<,lab
+	jr	(iy-3),lab
+	jr	(c),lab
+	jr	,lab
+	jr	>,lab
+	jr	300,lab
+ 	ext,lab
+	jr	(ext ab
+	jr	ext+1,lab
+	jr	lab,lab
+	jr	(lab),lab:
+	jr	(ix+200),lab
+	jr	af',lab
+	call	1,lab
+	call	b,lab
+	end
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	ald	ec2t+1,sp
+	ld	>+1,af
+	ld	ext+1,ix
+	ld	exta1,iy
+	d	ext+&z
+	ld	ext+1,a
+	ex	5,(5)s1
+	ex	5,300
+	ex	5,ext
+	ex	5,(ex")
+	ex	5,ext"+1
+%	5,lab
+	ex,	5,(lk1b)
+	ex	5,!ix+200)
+	ex	5,af'
+	ex	 (<a
+	ex	(5),b
+	ex	(5),c
+ ex	(5),d
+	ex	(5),e
+	ex	(5,h
+	ex	(5),l
+	ex	(i
+;ex	(5),r
+;ex	(5),bc
+	ex	(5),de
+	ex	(5,h	
++endi
+g36::	re, z
+	inir	5
+	out	(hl),r
+	and	(<2h le d2),high e3##
+"	0
+	hlt
+	end,f
+fwd:	nop
+	ex	c,(sp)
+	ex	c,(ix)a
+	ex	c,(iy)
+	e&	c,(i;x+5)
+	ex	c,k2(iy-3
+	ex	c,(c)
+	ex	c,5
+	ex>c,(5)
+	ex	c,300
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	jp	(sp)
+	jp	(ix)
+	jp	(iy)
+	jp	(ix+5)
+	jp	(iy -3)
++jp	(c)
+	jp	5
+	jp	(5)
+	jp	300
+	jp	ext
+)	('ext)
+	jp	ext+1
+	jp	+ab
+	jp	(lab
+	jp	(ix+200)
+	rst1>
+	rst	(ext)
+	rst	ext+1
+	rst	lad1b
+	r1t	(lab) 
+	rst	(ix+200)
+	rs	af'
+	rst
+	)	(lab),(i
+	s	(lab),r
+<sbc	(lab),bc
+	sbc	(lab),de
+s40	equ	4 
+s41	equ	41
+s421equ	42
+s43	equ	4"3
+s44	eq 	44
+s"45	equ	:5
+s46	equ	46
+s47	equ	47"
+	ext&ex"
+l,%:	nop
+	bit	0,a
+	bit	0,b
+	bit	0,c<
+	bit	0,d
+	bit	0,e
+	bit	0,h
+	bit	7,;+5)
+	bit	7,(iy-	)
+	end
+=== F /C
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+q	equ	77
+	if	!
+	nop
+)el"
+	ha
+	endif
+	db!e2
+	out	z,nc
+	out	zc
+	dw	(s1 and 8 * e2),('') mod e1 mod fwd ' k1 lt e3## and (hl) le k2,127
+)	d,	((undef) or e3##)
+	dw	-c2 or 9 * mv(
+	ou<,nc
+	out	r, 
+	out	r-p
+	out	r,)m
+	out	r,1o
+	out	r,pe
+	ld	e,i
+	ld	"e,'
+k1ld	e,bc
+	ld	e,de>
+	ld	eah
+	ld	e,sp
+	ld	e,af
+!ld	e,ixs1
+d2:	'db	1
+	common	1blk/
+	adc	(ext),(bc
+	<dc	t),(de)
+	adc	(ext),)sp)
+c	(ext),(ix)
+	adc	(ext),(iy)
+	adc	(ext),(ix+5)
+	ex	a, (hl)
+	ex	a,-bc)s1
+	ex	a,(d+e)
+	ex	a,(sp)
+	ex;(ix)
+	irp	p2,<a,,b>
+s1	defl	s1+1
+	db	^p2
+r275:	irpc	p3,<a b
+	local	lo3a
+	ex	i,"(ix)
+	end
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	dc
+	cseg
+	name	mod
+im	macro	x
+	db	x
+	endm
+l134	org	(k2 gt x'8')
+	maclib	SUB2.MAC
+	maclib	SUB2.MAC
+	include	SUB1 ; note
+	include	SUB1
+	im	5
+	include	NONE
+l543	.request
+	end
+--- SUB1.MAC
+set:	.z80
+--- SUB2.MAC
+	include	SUB1
+	im	5
+	im	<6>
+	aseg
+=== F /X
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+g646::	ds	k1,e1
+	include	SUB1
+	im	5
+	if	0
+	include	SUB1
+	endif
+	include	SUB1
+	.phase	100h
+	maclib	SUB2.MAC
+hl:	.dephase
+	rept	2
+	include	SUB1
+	endm
+	im	<6>
+l660	.radix	2
+	include
+	end
+--- SUB1.MAC
+	im	5
+--- SUB2.MAC
+	include	SUB1
+$ nop
+l504:	db	5
+l632:	.radix	10
+	end
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+g841::	.xall
+l478	title
+	db	'it''s',$,"q"
+	byte	10b lt k2
+	im	<6>
+l881	name	('mod')
+$ a:
+	.xcref	n1
+	include	SUB1 ; note
+	include
+	include	NONE
+g421::	subttl
+	end
+--- SUB1.MAC
+l374	name	('longname9')
+	include	NONE
+l453:	$eject	12
+	im	<6>
+l710:	name	('')
+--- SUB2.MAC
+l40:	dw	fwd,fwd,$
+	maclib	SUB2.MAC
+	$include	SUB1.MAC
+	include	SUB1 ; note
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+l415:	cseg
+l596:	.z80
+l352:	.lfcond
+l194	common
+	nop	; '
+$q:	byte	1010b
+g389::	org	d1+5
+	include	A:SUB2
+	$include	SUB1.MAC
+l490:	dc	'ab'+1
+	include	A:SUB2
+l288:	cseg
+	end
+--- SUB1.MAC
+l403:	.pass2
+	org	d1+5
+--- SUB2.MAC
+	if	0
+	include	SUB1
+	endif
+	include	SUB1
+	im	<6>
+	include	SUB1
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.request	1x
+	include	A:SUB2
+g142::	org	$+3
+	maclib	SUB2.MAC
+	include	A:SUB2
+	org	c1+20h
+g899::	title	long long long long long long long long long long long long long long long long long long long long 
+	$eject	12
+	rept	2
+	include	SUB1
+	endm
+	xyz
+	byte	11b
+	db	k2,'some text',"q",
+	end
+--- SUB1.MAC
+	.8080
+	dw	fwd,$,fwd
+	include	SUB1
+--- SUB2.MAC
+	.dephase
+	nop	; tab	here
+im	macro	x
+	db	x
+	endm
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	include	A:SUB2
+l666	common	/other/
+	db	,'some text',k1
+	include	SUB1
+	dw	fwd,fwd,k1 le 100000001b xor c1 - "a""b"
+	dc	'ab'+1
+l531	subttl
+n1:	.radix	16
+	include	SUB1
+l549:	dw	fwd
+	call	e1
+	org	100h
+	end
+--- SUB1.MAC
+	include	SUB1 ; note
+--- SUB2.MAC
+	rept	2
+	include	SUB1
+	endm
+l203	.request	lib1,longlibrary
+l139:	common
+	include
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	maclib	SUB2.MAC
+@z:	mvi	a,k1
+	maclib	SUB2.MAC
+	.dephase
+	dseg
+n2:	name	('longname9')
+	include
+	maclib	SUB2.MAC
+	$title('quoted')
+	include	NONE
+	nop	; comment
+	.sfcond
+	end
+--- SUB1.MAC
+	call	e1
+g26::	org	$+3
+	im	5
+alongname2:	.request	1x
+--- SUB2.MAC
+l539:	.cref
+	page	20
+=== F /C
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	include
+l459	name	('longname9')
+n3:	ds	32768 and 0ffh
+	include	A:SUB2
+im	macro	x
+	db	x
+	endm
+	maclib	SUB2.MAC
+	maclib	SUB2.MAC
+	global	a.b,alongname1
+	maclib	SUB2.MAC
+	im	<6>
+	include	NONE
+l89	common	/n1
+	end
+--- SUB1.MAC
+	.xall
+	include	A:SUB2
+l705:	.dephase
+	include	SUB1 ; note
+--- SUB2.MAC
+c1:	.phase	7
+	.phase	1010b * (hl) / nul 10
+	dc	'a','bc'
+	include
+g69::	ds	0
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+g778::	ds	3
+l711:	title	New Title
+	include	NONE
+*	nop
+	maclib	SUB2.MAC
+	include	A:SUB2
+	db	'some text',b,9 or 401o,100000001b
+	.sfcond
+g81::	dc	'ab'+1
+l79:	call	e1
+	if	0
+	include	SUB1
+	endif
+	include	SUB1
+	end
+--- SUB1.MAC
+	im	5
+g784::	.radix	16
+	ds	k1,e1
+--- SUB2.MAC
+	$include	SUB1.MAC
+	maclib	SUB2.MAC
+	dc	5
+	.xcref	n1
+g476::	.8080
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	$include	SUB1.MAC
+l423:	.phase	e1
+	if	0
+	include	SUB1
+	endif
+	.phase	d1+3
+	dw	k1,fwd,$
+	include	NONE
+l669:	org	100h
+c1:	.lfcond
+	rept	2
+	include	SUB1
+	endm
+l633	cseg
+* set	5
+	include	SUB1
+	end
+--- SUB1.MAC
+l714	.phase	100h
+	include	SUB1
+	include	SUB1
+	im	5
+--- SUB2.MAC
+	include	SUB1
+	end
+=== F /X
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+l82	byte	c1
+	dc	'text'
+$q:	ds	s1
+l765	ds	fwd
+l444	ds	2,5
+	.radix	2
+	public	d1
+g316::	dc	'text'
+	maclib	SUB2.MAC
+l414	.dephase
+	.radix	10
+im	macro	x
+	db	x
+	endm
+	end
+--- SUB1.MAC
+g183::	title	long long long long long long long long long long long long long long long long long long long long 
+l876:	org	c1+20h
+_y:	.cref
+l404:	byte	d1
+--- SUB2.MAC
+	.dephase
+	ds	k1,e1
+	end
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	maclib	SUB2.MAC
+	.dephase
+	db	,5,5
+	im	5
+	include	SUB1
+	db	
+n1##:	common
+l450:	ds	3
+	$include	SUB1.MAC
+	rept	2
+	include	SUB1
+	endm
+	im	<6>
+	if	0
+	include	SUB1
+	endif
+	end
+--- SUB1.MAC
+	.dephase
+l373:	db	5
+	byte	1000b
+--- SUB2.MAC
+	im	<6>
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	dw	s1,high high 10 shl 256,p1
+	dw	not (c2 eq 1001b),undef gt mvi mod p1 shr c2 ne 255 and e3## and (mvi),(e2 xor 5535) - x'a' 01b82h or $ shl undef,'''' an
+	dw	'abc'
+	dw	s1,undef lt 0q + p1 le (hl) xor (127)
+	dc	2
+	dw	fwd
+	db	011ah and 'a' mod x'2' + "Z" lt +0ffh - 1000000000000000b
+	db	"a""b" eq 7 eq 10 ge d2 lt hl and 0100h ne e3##,d2 eq d1 * (1) gt nop shr x'7f' eq 32768 or $
+	lxi	h,"a""b" le 77777o lt e3##
+	db	e3##,''''
+	dw	not c1,high d1 eq x'a' shr +c1 shr 32767,gt not "Z" eq mvi lt 'abc'
+	db	'a' ne undef ge -x'1900' eq 401o,b
+	dw	($) shr '',(07fh) * (e1) shl e1 gt d1,(219) - 255 ge 280 ne 128
+	dw	low ('abc' and 177777q),c1 / k1 / $ ge 9 ne 0
+	db	9,c2,('abc') and high c2 eq 1,-72663o * m1)
+	dw	type (1000b),ge c1 mod x'7fff' ge d2
+	db	x'ffff' eq '''' lt 10 eq 08h lt "a""b" or (undef),b,fwd xor 9 - '''' eq a shl -m1 and 8,m1 lt m1 / undef - x'9'
+	dw	77777o shl type low "Z"
+	db	(080h) shr e1
+	dw	(d2) / 080h le k2),199,("Z" and 32767) lt (c1 shl 8),((x'ffff') and not e3##)
+	common	/other/
+	jmp	not nul 01h le psw ge 257
+q22	equ	p1
+	dw	q22
+	db	(s1
+	db	undef
+	dw	e3## mod -($)
+	dw	32768,type low fwd and
+	dw	x'101' le 10 lt mvi / not 2 * x'101',s1,type undef / 377o - 1000000000000000b eq c2,low 32768 shr undef / 65535) or 0ah s
+	rst	(hl)
+	db	(0),(9 * 1q ne 11o lt 3o),(d1) or +10 xor e1,psw
+fwd:	nop
+	end
+=== F /X
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	dseg
+	aseg
+	lxi	h,d1 / d1 eq $ le c1
+	dw	psw,(d1 ge 'a') and 11q,'' / m1 shr 377q - 1101111000110101b,(not 127 or e2 mod $)
+	dw	e1,not (d1) eq (255) or 128 shr nop
+	dw	e1)
+	dw	a gt c1
+	dw	+k2 mod 9 le k2 lt high e2,('') ge not 32767 and e2,65535
+	dw	8 le nop * e2 * 127 ge 256 shr 255,1q,(1000b)
+	dseg
+	dw	p1 lt 1 - 255 eq s1 le k2,nul shr 'ab' le,0 gt 07h * c2 mod 29914 le 'abc',7q
+	dw	(nul e2),-d2,65535 - k1 or 1 xor k2 ne 3o lt 1 shl 401q
+	dw	fwd * e2 gt 07fffh le 11q shr undef
+	dw	$ and d1 ne (c2 lt 'ab'),400o lt x'7fff' * nul c2 mod $ ge k1 / ''
+	common	/other/
+	db	not e1 + c2 or 1000000000000000b,01h e3##,10q lt k1 or psw ge (d2)
+	dw	(c1 xor 0101h),((2) * +200q),nul 3,00h
+	db	127 shr hl * nop * k1 + (111b shr $),-'a' gt 32767 gt 257 shl 1
+	dw	b mod 9 + 1010b ne 97 xor 100000q
+	db	x'62f8' ge high 7o ne d1 xor 1000000000000000b - d2 shl d2,(((b))),fwd lt a gt k2 + 0 eq (fwd)
+	dw	(e1) / 0101h,m1 or k2 ne 11010110b mod k2 + p1 ne 07h
+	rst	10000000b
+	dw	s1,'''' xor 07fh ne nul '',(nop) lt 12q ge k1 - ($ shr (hl))
+	dw	(p1 or 'ab')
+	dw	(-(mvi)),$,x'4c'
+	db	undef - m1 eq 0q ne "Z",(1111111b) mod d1,(fwd / "Z" / $),'a'
+	db	not (k2),shr $ - p1 le a gt e2,(10000000b) / 0ah mod b * $,(10b + x'7f') shr e3##
+	common	/blk/
+	dw	(low 0f1h) shl (fwd),b + 257 le 65535 ge 257 * nul s1 and $ shl k1
+	db	257 eq 0 or 0ffffh ge '' / 'abc' shr low k2,7 + k2 shr 080h / d1 le m1
+fwd:	nop
+	end	c1
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	dw	(377o) ge 306q le d2 ne (('')),nul $ le (hl) or e2
+	dw	08000h shr x'ffff' lt 128 - $,nul 16016) ne 8,-(d2) xor mvi gt 1,d1 mod 32768 shl c2 mod m1
+	db	not 0100h ge ge "a""b"
+	jmp	65535 le high 10
+	dc	16
+	dw	'''',++(1b),-(256) xor 100000o
+	dw	low (9) eq 0100h eq c2
+	dw	(nul hl shr p1)
+	dseg
+	dw	(e1) eq high 11111111b + e3##,1 xor 32767 - a + e3## gt 9 le 0o + 11b,(x'ffff') gt a xor 177777o * not c2
+	cseg
+	dc	2
+	db	(p1) xor $ or 00h shl $ le d2,07h mod 3 or xor 255,2 - (k1 * nop),256 or 9 shl x'7f' or not '''' or 'a'
+	rst	(low $ shl 3o 377o
+q14	equ	x'0' shl d2 shr 65535 shl e1 / undef
+	dw	q14
+	dw	(m1 * 200q xor 200o)
+	cseg
+q17	equ	0o + d2 xor e2 / c1 mod 2
+	dw	q17
+	db	("a""b")
+	rst	d1
+	db	p1
+	db	a xor 0c0h + 255 or k1 ne d2,type 0,m1 gt 0 xor k2 shl x'101' xor type high d2,(-255 shr a shl k2)
+	dw	(32768),10,k1,(((psw)))
+	lxi	h,+2 shl ('a')
+	.radix	16
+	cseg
+	db	400q,(nul (''),not ('a' / c1)
+	dw	"a""b" shl $ ge e1 - 177q,low (d1 mod "a""b")
+	dw	59,-'abc'
+	dw	(undef lt "a""b") - (e2) lt (c1),'ab' hl,1b shr (c2) and low 11o
+fwd:	nop
+	end	c1
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	db	'''',c1
+	dw	b xor 0b,100000001b + c1,((10q) lt nul psw)
+	dw	b d2,('ab') ge ne 377q + high (m1),9 / "Z" and ('') + 400o shl d2 and undef - $,(k1 or d2) xor x'ffff'
+	db	b,177777o and 0 gt 1b eq m1
+	dw	d1 - high 65535 + 65535,(not 0 / p1),07h
+	db	d1 and 46432o - e2 mod c1 ge not e1,mvi,(10000000b mod e2 / 10),'' le 1 or 128
+q6	equ	100000000b eq ((0))
+	dw	q6
+	org	$+'abc'
+	dw	hl + fwd - (m1) eq b or 'ab' - undef xor 01h,(e2 shr s1) xor 0,00h
+	dw	d2 mod m1) gt 1o,7o and (nop xor),c2
+	common	/blk/
+	aseg
+	dw	((c1)),undef
+	call	p1 xor m1 ne s1 - 377q)
+	db	0
+	dw	nul ((fwd)),s1 and d1 or '' shl 255,low p1 + k2 ne 1111111111111111b * (hl)
+	dw	(fwd) ne d2 mod 11q le 9 gt 3 gt 128,+nul (c2)
+q17	equ	nul (0) ge e1
+	dw	q17
+	db	x'7'
+	call	('a' ne high 177777o)
+	dseg
+	dw	"a""b" gt (k1) mod k1 shl d1,(255 eq 'a') /
+	dw	(256) eq 11q shr c2 le e2 shl 3,0,fwd
+	db	not -10b
+	dw	d2 - $ ne 2 gt 3o + undef - (12o)
+	if	1111111111111111b * x'1' - c1 ge 32768 or 0b * "Z" - e1 mod e1
+	nop
+	endif
+	db	((0ffffh)) ge '''' mod 1000000000000000b mod 377q,p1 mod e3## or m1 lt undef,undef,(nul 128)
+	dw	c1 or 264o,c1 shl c1,('''' or 1 + x'8')
+	cseg
+	dw	111b lt x'ff' le s1 lt s1 ne 11b,(10000000b) gt e3## eq p1 gt k2 ge s1 + (p1),,p1 xor 'abc' - $ + "Z" shr p1 ne 65535
+fwd:	nop
+	end	x'2' shr b
+=== F /C
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	dc	16
+	db	c1 * -3 ne 0q,(($)) + -3 or 3 gt p1
+	org	$+2
+	db	07fh lt $ * p1 lt c2 lt ''
+	dw	k1,0e1h ge k1 - 0 or 3q lt 65535,e2,(k1 shl c1 shr x'3cb6')
+	dw	(not not e1),high (hl) and x'a',127,low (hl)
+q6	equ	c1 and ''''
+	dw	q6
+	aseg
+	dw	0ffffh gt 128 / 'abc' le p1 - (e2 shr c1),(((fwd)))
+	db	51o,(11o)
+	dw	(2) le fwd ge 1q)
+	dw	p1 lt 1q or c1 gt c2 mod ((3o)),(p1 gt d2)
+	dw	x'260d' mod 177o,e2,(nul 128 * 0ffffh * 1)
+	db	1001b,401q ge -k2 ge (c2) ge (s1),low x'126' gt 32767 le (m1),32768
+	dw	('a' gt 'a' or undef lt 10q)
+	dw	(s1 and 8 * e2),('') mod e1 mod fwd + k1 lt e3## and (hl) le k2,127
+	db	((undef) or e3##)
+	dw	-c2 or 9 * mvi
+	call	p1 + c1 ne d1 * 32767 and nul k1 eq 8
+	dw	(127),d2,low x'13' + e1,2q
+	db	(type s1 / x'1'),0100h and 0 xor p1 shl 255 mod 7 xor nul k1,s1 shl c1
+	org	$+8
+	lxi	h,fwd ge nul m1 * (12q / 377q)
+	common	/blk/
+	dw	(65535 mod 0q)
+	db	e3## or e2 + 'a' - e3## lt nop lt 9 gt m1 shl 080h,p1,(((e2))),fwd mod s1 xor e3##
+	dseg
+	dw	(257)
+	dw	m1
+q29	equ	12q xor 1001b shl 9 or 7o and 2
+	dw	q29
+fwd:	nop
+	end
+=== F /P
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	db	+type m1 + d1,07fffh,high $ - m1 shl type e1 + nul 0b,377q
+	db	'',e2,$,+c1 le high 1010b - e1
+	dw	262q, * 07fh xor 10 - x'b01a' - 7,c2 eq fwd
+	dw	"Z",k1 lt 07h * / undef,(127 or 172651o) shr 111111111111111b,m1 eq ne (11b) ge c1 gt 0 gt (111b)
+	db	10000000b
+	common	/blk/
+	dw	-undef or fwd and 028h eq (2o),7q ge (m1) or  shr (167770o),200o shl x'a' / fwd shr 2 shl (255)
+	db	nul e2 + p1 gt k2 ge 1o,(0 xor e2 and 100000001b and k1),hl
+	org	$+8
+	dw	s1
+	dw	s1,type +1 / e3##,''
+	db	undef lt 7o * 10,mvi,(s1 gt 00h)
+	org	$+16
+	dw	(k1 le 257) eq low 01h ge (100000001b)
+	db	x'7'
+	db	m1,(1) * 32767 eq 11b ge 32767),low 0100h,fwd
+	dw	100000001b,type 0100h or type 65535 * 127 mod e1 lt (nop)
+	db	11111111b,3 shl a or 120q or '' ge 26479,psw mod k2 ge m1
+	dw	e3##,(e2 shr c1) / ("a""b" ne 50q),m1 shl c1 eq 0ffffh ne 1000b,($)
+	dw	10b,() mod '',-'' + 400o shr 2077q le k1
+	dw	not (0ceh) - 3 shr e1,(nul e2) xor low undef / ('''')
+	call	low b mod d2 shl 257 shl
+	dw	('ab') shl 10 gt 2q,9,(e3##) * x'7f' gt c2 +,('abc')
+	jmp	255 - e2 xor s1
+	cseg
+	db	+type x'80',c1 le ($) lt 20068 + mvi,10
+	db	65535 le 255 shr fwd - k1 and 10 + 2,2q,c1,((0ffffh))
+	dw	'abc' shr 32767 le 9 shl hl shr 257 lt k1 le 15001,mod 3 and undef / k1,((psw)
+	db	2375 xor 201 ne 3q + 03h / "a""b" ne 3 mod -01h
+	cseg
+fwd:	nop
+	end	c1
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	dc	10
+	dw	10000000b or 'abc' mod 9 and k2 le k2 / 32767 gt 8,('a') lt x'8000' xor type d2,c2,65535
+	dw	11b or ((377q)),and (m1),a shr p1 and (32768) or +not 65535
+	dw	(fwd),-psw ne x'ffff' xor (100000000b),1010000000011101b - x'2' shr d1 lt high e2,k1 mod 1 xor not 'ab' and (128)
+	cseg
+	common	/blk/
+	dw	low x'4f' + ,177777o,$ eq ((c1))
+q7	equ	type d1 xor 2 or 128
+	dw	q7
+	dw	x'a' ne d2 eq e3## xor fwd lt (257 lt ''''),e3## gt (type 255),11111111b / 10 ge b - 'a' ge d1 shl (0ffh)
+	dw	high 8 + 2q ne c1 ne 7,00h
+	db	(65535 xor $) / d1 ge (c1)
+	dw	255 or c1 + psw,8
+	common	/other/
+	db	k2,(k1),377o ge (c2) - $ and x'80'
+	dc	2
+	db	10000000b + p1 gt (x'9') le ,(255)
+	db	'ab' ne (9) * d2 ne 0101h,x'7fff',''''
+	db	high c1 + c2 lt s1 shl c2,undef shr 256,nul $ ge e3## shr e1 /
+	.radix	c2 shr a
+	db	p1,$ shr x'ffff' gt k2 shr c2 and k1 shl b le x'2',nul m1 + 2 lt undef - ('a'),177777o
+	dw	"Z",not (k1) or $,(401q) mod psw gt nul 1764 mod 255,080h
+	db	high e3## le 10b and 128 / 256 or 1,(257 eq 32768),(fwd) ne 9
+	dw	undef - (hl) le undef eq x'ffff' / p1 ne c2,(d2)
+	dc	8
+	dc	'abc'
+	call	7
+	dw	356q and x'8000' gt e3## lt 2o),x'9',e3##,+07fffh mod b and 255 le p1 or 100000q
+q27	equ	(e1 eq 54271o + a mod 10)
+	dw	q27
+	dw	00h xor 1o shl x'7' le e3## - 128
+	adi	low low $
+fwd:	nop
+	end
+=== F 
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	db	type (x'7fff' shl 1111111111111111b),hl eq 32768 le 9 eq +1,low 0100h mod 1111111111111111b lt e2 or s1 le x'7',psw shl d
+	db	e3## lt +10 - 177q / "Z" shr c1 xor 63,02h shl shr 73q and 'abc',7 * 'ab' shr 177777o ge (+a)
+q2	equ	e2 * 11b lt '' le (1000b)
+	dw	q2
+	dw	e2 ge 401q / 2 shr 'abc',((c1)) ge 32768,x'99'
+	aseg
+	dw	(0 ge c2 eq b ge e3##),(type e3##)
+	common	/other/
+	db	(ne d2 le d1),77777q ge (7) / (77777q) - 257 - hl
+	org	$+16
+	dw	low undef,7o
+	db	nop,e1 177q
+q11	equ	+not 54527 xor c2 + 177777o shl (x'7fff')
+	dw	q11
+	dw	9
+	dc	32768
+	dw	0d6h lt d1 mod mvi ge 1010b shr 11q
+	dw	(d1 - (d1)),x'66',(e3## shr k1)
+	dw	((k1)) eq (k1)),07fffh * 401q eq 2 + -0 lt p1,128
+	dw	mvi,(8) gt nop xor 255 eq 1010b ge 3,2q shl fwd shr c1 mod d1
+	.radix	'abc'
+	db	(256 le k2 lt 377q - d1),(19491 lt e2) - 'a' shl 5045q,+d2 and 1o gt c2 12q,(e2 + 256 - 32767 eq)
+	common	/other/
+	dc	'abc'
+	lxi	h,c1
+	.radix	8
+	jmp	c2 * e2 mod (62099) le -(127)
+	dw	type k2,mvi shr fwd / 1000000000000000b lt e2 and ge 65535,nul -p1 gt e1 -
+	dw	a and 'a' ne e1 eq a gt k2,low 1001110001010101b,$
+	dw	0 ne d1 ne 128 ne d1 le "a""b",3o,c2
+	dseg
+	db	psw * undef or e1 ge (e2)
+fwd:	nop
+	end	c1
+=== F /M
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	common	/other/
+	dw	c2,((9))
+q2	equ	k2 - nul 100000001b lt d1 shl s1
+	dw	q2
+	db	(x'42') ge (x'80') / 0,(0dfh),low (177q) gt (257 / 0b)
+	dc	2
+	db	nul ((3)),(177o xor "Z" ne 400q),k1 shr 1000000000000000b * 0ffffh le x'1'
+	db	+(m1) or e2
+	db	fwd / m1,'' ge 0 * (7) shl (c2)
+	.radix	0ffh mod s1
+	db	low high 32767 ge high c2 ne 127 and 'a',9 20q,65535,e1 mod 177777o
+	lxi	h,d2
+	db	8 or (hl) lt type c2,'' - hl ge x'3' * 0ah,nul 'abc' + (m1 and $)
+	db	high mvi mod x'8329' ne mvi xor (hl) mod 0afcbh,undef
+	dw	(type 07fh gt d2,k1 xor  ge (type undef)
+	dc	2
+	dw	(0q),undef
+	org	$+2
+	db	('''' mod 08h lt hl),(hl) shr 080h and 111111111111111b ne e1 + d2,'abc' $
+	.radix	2
+	db	nul undef and (200o) mod ((p1))
+	dw	s1 shl k1 shr e3## * s1 le undef,00h,(256) shr 127 and d1 ge low d1 - e1,65535 ge and m1 eq 1b
+	dw	e2,type m1 mod e1,(127 xor d2 or c1 * 1),('')
+	dw	2 shl 9 / k1 shr "Z" gt (e1),9 le 177q shl 400q gt ("a""b"),nul p1
+	db	d2,(c1 - k1 mod 11111111b shr ''''),-p1 - 127 or 2o,2 ne c2 * 'ab' shl 7 xor (400o) ge k2 shr 65535
+	db	fwd ge 8 le (p1)
+	dw	s1 + type "a""b" ne d2,fwd,77777q le undef ge (d2) gt c1 + '' * 8,k1
+	db	d2 - hl or 'a' - 07fffh * 426q le fwd,nul p1
+	dw	e3## shr e3##,(hl) eq d1 + fwd / d1 / k2 or 3
+	db	e2
+	db	+k2 ge 188 shr (psw 0100h),(d2 and x'7fff' - e1 mod $)
+fwd:	nop
+	end	c1
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	dw	not (d2) - "Z" ge 9 and e3## xor 127,1,(-255 eq 8 gt b)
+	dw	1000000000000000b ne 256 gt undef ge hl gt (0ffffh) le 401q + 8,e3## lt 65535),$
+q2	equ	-177o ne d2 shr x'100' lt low p1 shl e3##
+	dw	q2
+	dw	c1 + x'1250' ge d2 / c2,(e2)
+	dw	1b,c1 or ("a""b") * 128 eq 0ffh,32768
+	dw	(127)
+	dw	e1 xor p1 ge ((hl)),b * e3## xor 32768 shl e2 / p1 + psw ne 1000b
+	db	mvi shr 07fffh / (undef) xor ,d2 shl 32767 + k1 + x'7fff' or type fwd le 0b ge d1,256
+	dw	11b xor 32767 shl k1 ge 255,s1,(d1 - 09h shr 10)
+	dw	$ or high $ or d1,100000q ge hl gt 3 and (x'ffff' lt 1000000000000000b),nul (e2 eq c2),-$ le $ ge e1
+	dw	x'1' shl p1 or s1 shl m1,e3##
+	dw	(),(d2),(((d1)))
+	db	d2 + mvi shl 127 gt 111111111111111b
+	org	$+'abc'
+	dw	m1, shl 127,((10q))
+	db	not x'0' mod e3##,3
+	org	$+16
+	common	/other/
+	dc	8
+	dw	+k1 and c2 shr (e1) or 03h 127,(nul 255) and 256 gt e3## shl '''',((d2)) / (k1 or e1),(p1) shl (65535 or $)
+	db	10
+	dw	((a / b)),('ab')
+	dw	2
+	jmp	234 ge e2 ge c2 shl (7
+	db	e2,high 401q xor c1 - (-d1),(b / 7o + 0o)
+q25	equ	b 0f79dh
+	dw	q25
+	jmp	psw ge nul c2 le d2
+	dw	127
+	db	c1,(9) + p1,or mvi 080h,256
+	db	((242q) ne (e1)),(s1),k1,nop shr "Z" xor 128 xor undef
+fwd:	nop
+	end
+=== F /L
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	db	undef,(e2) + high 12q gt undef and d2 ne e1 le e3##,m1,1001b lt 3q * (d2) or '''' gt b * 256 xor 0e8h
+	dw	not ("a""b") eq +'''' xor 255
+	dw	psw,08000h,k2
+q3	equ	not +((hl))
+	dw	q3
+	db	hl eq "Z" + psw le ,undef),a
+	db	(256),high mvi * b ne 03h * 8 eq 257 / e3## and 7,d2
+	dw	0,111b
+	dw	type 104 shr (hl) eq (d2) and not fwd,100000q,(not m1 - 'ab')
+	dw	(('ab') and 12o * c1),177o,p1
+	rst	type k2 + 177o shl 1111111111111111b xor m1
+	dw	128
+	db	
+q12	equ	m1
+	dw	q12
+	dw	(mvi),x'80' le c1 lt 43698 mod a + (257) mod (0),'a' ge not 200o,fwd ge not $
+	dw	k2 xor (127) xor $,256 * fwd mod c2 lt 1 xor 10q shr +k1
+	org	$+8
+	dw	c2 / 'a',high (177q or e1)
+	db	65535
+	dw	(c2 xor $),m1 + (32768 gt 10),(x'1'),low c2
+	dw	('' lt 128) ne ''
+	dc	16
+	dw	10q ge (-fwd),(0100h),(401o) / (d1) lt x'3',32768
+	db	not 244
+	db	+8 ne 'abc',high 7 eq d2 - ((c2)
+	.radix	2
+	dw	(k2 lt 9 gt 10b)
+	dw	e1,k2,d2 ne 630q ge 257 and c1 shr (k2)
+	.radix	10
+	dw	(0101h * 9 / (256)),k1,+s1 gt 0100h and (('''')),1000b eq 'abc' or 'a' lt x'101'
+	db	k1
+fwd:	nop
+	end	0101h mod e2
+=== F /M
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	db	113354q * e2 ge fwd shl "a""b" or -11q / 32767
+	dw	27,((1)) shr psw or 1,b / high e1 / p1
+	db	(a ne 11q ge d1),$,p1 ne undef le 3 shr p1 or 9,+m1 ge (8) / (10) ge x'ffff' eq 080h
+	dw	k2,(e2 and undef or 'abc'),not k1 eq m1 + undef / 400q
+q4	equ	(s1 and 127) shl (x'2') and s1
+	dw	q4
+	dw	,+nul 257 and c1,(7)
+	dw	fwd eq undef + p1 +,(e1 lt '''') or 9 + 9 xor (s1)
+	dw	not a shl 10o or psw gt 377q
+	db	gt (hl) eq 1000000000000000b and "Z" gt 11b,e3## ge (x'7fff' ge "a""b"
+	dw	(257),(high e3## mod $ / 10o),(s1),080h
+	db	196,e1 * (e2) shl 0,low d1 shl 87 gt not "Z" shr undef,low +7
+	db	(11q),(p1 ge x'da') mod (nop),"Z" le k1 ne mvi or c1
+	db	((psw)) or e2 shl 127 mod (256),(k1 or -2)
+	common	/other/
+	dw	(3o le '' xor k1 - m1,d1 and 16254 xor (hl) gt high 1001b xor 401q,(((32768))),76 eq nul nul 1000000000000000b
+q15	equ	high (x'3')
+	dw	q15
+	dw	(x'2' xor 3 le k1),1b shr not (10q)
+	cseg
+	dw	'a',111111111111111b mod c1,low 111111111111111b
+	dw	255,(hl),((x'0')) * 2,07fh / 1 shl "Z" ge 0b
+	jmp	((m1))
+	db	(hl)
+	db	177q,(m1),-3 mod 9)
+	dw	(10) ne x'9' mod undef / $ * (0ah),+13879 shl 080h * 400q,32767 / 32768 shl '' gt 49453
+	common	/other/
+	db	09h
+q26	equ	(s1)
+	dw	q26
+	db	d1,p1
+	db	(c2 shr 32768 + p1 and 257),+10o * 2 shl p1,8
+	dw	and -"Z" gt 111b,fwd shr k2 xor 08h shl 257 mod 0101h,32768 - e1 / "Z" / fwd lt
+fwd:	nop
+	end
+=== F /L
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	di	$-126
+	ora	(nc),7
+	ini	p
+	cpd	d
+	rrca	(iy-nul 128),de
+	cpl	p
+	scf	
+	push	
+	sub	
+	cpir	m,$+126
+	xor	9,r
+	inc	3 - ''
+	bit	(z),psw
+	ini	(iy-e1 gt mvi)
+	xor	
+	halt	a,a
+	ldi	d,(af')
+	indr	('ab')
+	ini	bc
+	sub	
+	halt	l
+	rlc	nc
+	srl	af
+	rrc	
+	sla	pe,af
+	sla	$+126,3 / b
+	otir	l,b
+	cpi	bc,3
+	adc	af
+	halt	0,c
+	sub	2
+	retn	'abc',l
+	cp	((00h)),z
+	ind	(ix)
+	nop	psw,d
+	ccf	4,z
+	indr	+127,hl
+	outd	m1,(ix+x'8' ge 1)
+	rr	c,b
+	reti	(nz),bc
+	outd	a,de
+	ex	po,iy
+	otdr	(bc+le e1),pe
+	cpl	p,pe
+	cpl	i,(i)
+fwd:	nop
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	ret	r
+	sub	psw
+	lxi	bc,h
+	nop	0,ix,(af)
+	ora	de,hl
+	lxi	h
+	ldax	i,8
+	rim	(49968 * p1)
+	ora	sp,(fwd le e1)
+	rim	z
+	hlt	(h),4
+	ori	(iy-(undef)),p
+	ret	
+	cpo	7,m
+	pop	ix,pe,c
+	cp	h
+	rc	l,i
+	cz	nz
+	cnz	(p)
+	cpe	5,10990 shr s1
+	nop	(r),sp
+	ldax	h
+	jnz	nc,$-2
+	rlc	'abc',(z)
+	ei	(c2 ne 0b),(p)
+	call	z,r
+	pop	d2 gt 7,127 - nop
+	rm	(bc-d2 shr $)
+	mov	m1,e
+	add	(hl+'''')
+	jc	a,iy
+	call	
+	jmp	(af),de
+	jnz	(z),b
+	or	(hl+(0ah)),h
+	cmp	af,1
+	inx	af,6
+	dcr	e,6
+	call	r
+	mvi	p,a
+	dcr	
+	hlt	(d),7
+	rc	(h)
+	ldax	de,m
+	cpi	
+fwd:	nop
+	end
+=== F /M
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	jm	
+	sim	(mvi),a shl s1
+	rpe	
+	ora	d,3
+	lhld	(iy+128),af'
+	ana	(iy),$+2
+	hlt	
+	cnz	(ix-65535)
+	sbi	(bc+(undef))
+	sim	c,sp,(bc-255 lt 'ab')
+	cmc	nc,de
+	di	de,bc
+	mov	p,7
+	cm	(e1)
+	sphl	i,(i)
+	cnz	a,sp
+	lxi	z
+	sphl	af
+	lda	c
+	mvi	
+	aci	
+	hlt	z,af'
+	daa	8,b
+	jpe	
+	rnc	d,(hl-+60988)
+	rst	(hl-$),nul 11b
+	dcr	
+	jnc	nc,256
+	add	l,hl
+	stc	nc,(z)
+	lda	$-5,(af')
+	sphl	(iy+b or 257)
+	jnz	3,(bc-2 shl "Z")
+	lxi	(hl+(111b))
+	cnz	(bc+(undef)),((hl))
+	out	(ix-x'7' lt 2)
+	jmp	(c1 mod 51503o),(bc-(177777q))
+	rp	(pe),ix
+	stax	
+	adi	c,m
+	rpe	e,de
+	daa	(e2),m
+	rnz	pe
+	jm	(nc)
+	cm	x'9' ge c2,h
+fwd:	nop
+	end
+=== F /M
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	otir	((c2))
+	ora	
+	otdr	
+	srl	l,h
+	cpir	(e)
+	otdr	hl,p
+	cpd	
+	dad	$+126,(sp)
+	out	(32767 / k2)
+	indr	$+5,m
+	djnz	(h)
+	cp	
+	ccf	
+	ldd	af',4
+	rlc	m,sp
+	in	
+	add	nc
+	lddr	h,z
+	outi	6,pe
+	add	ix,(x'ff' xor 1)
+	ind	$ eq mvi,$-131
+	set	h,ix,r
+	neg	(hl+255 * hl),100000001b
+	ex	
+	ldd	e,(ix-1010b eq 104)
+	indr	not 10,po
+	ldi	nc,sp
+	rr	ix,fwd xor 8
+	add	
+	di	a
+	xor	(pe)
+	ldd	af'
+	ldd	nz,ix
+	rld	((11o))
+	exx	l,(c)
+	rst	hl,$ + fwd
+	ret	257 + k2,00h
+	lddr	
+	rla	e,r
+	rl	
+	otir	psw,iy
+	call	po
+	sub	c,nc
+	sra	(02h ge 0),psw
+	sub	
+fwd:	nop
+	end
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	jm	(iy--$),nc
+	jpe	
+	lda	af,0 shr b
+	rrc	r,i
+	ral	af',ix
+	cp	
+	rnz	(iy-p1),nc
+	stax	d
+	cp	c1,(ix+k1 gt 11111111b)
+	rst	nop le k2
+	stax	hl,$-126
+	nop	fwd mod c1
+	xri	$-130,psw
+	cm	h
+	rp	(af),(nz)
+	cm	nc
+	cpi	
+	call	0,po
+	jpe	((hl))
+	xthl	p
+	push	e
+	sta	(m),(c1 - '''')
+	rpe	l,type 00h
+	call	hl,r
+	cnc	(pe),h
+	daa	z,iy
+	xri	$-130
+	ana	m,a shl mvi
+	xthl	(257),(nc)
+	jc	d,i
+	cpi	
+	mvi	9,af
+	dcx	(nz),(ix-'a' shl m1)
+	jnz	(32767)
+	cz	257,po
+	rm	l,d
+	jm	(ix)
+	sbb	
+	lxi	(h)
+	inir	p
+	ral	($ ne 32767)
+	xthl	l
+	stax	m,po
+	ana	(x'80' shr 12o),-07fffh
+	rp	5,3
+fwd:	nop
+	end
+=== F /L
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	rlc	
+	nop	ix,d
+	ei	z,0
+	daa	c,d
+	exx	
+	call	l
+	rl	af
+	ret	$-5,pe
+	cpdr	0ah or 69,$-5
+	rlc	nc,af'
+	scf	h,$+126
+	rr	(hl-15 + d1)
+	inir	(low 7),pe
+	indr	nc
+	cpi	(9),(hl-e3##)
+	im	
+	cp	de,5
+	scf	m
+	nop	p,(iy-d1 shr mvi)
+	halt	$+0,5
+	dad	4,(de)
+	add	128,$+126
+	cpir	nz
+	outi	pe
+	nop	4,b
+	scf	
+	set	$+131,i
+	retn	(ix-8),i
+	bit	p,(iy+"a""b" * p1)
+	ld	z,ix
+	push	p,1b
+	jnc	d
+	rp	po,de
+	adc	
+	call	(400o ne 8),c
+	scf	l,c
+	ini	d,(pe)
+	ldir	psw
+	rla	pe,de
+	rlca	sp,('a')
+	cpe	e
+	ldi	ix,bc
+	im	h
+	ind	(),7
+	res	
+fwd:	nop
+	end
+=== F /X
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	rst	5,nc
+	sra	ix
+	inir	((32767)),l
+	neg	d
+	adc	a
+	rra	$+131,psw
+	rrd	$-0
+	lddr	i
+	out	a,z
+	halt	nz,not s1
+	call	de,psw
+	halt	l,b
+	inc	(not e1),pe
+	rst	l
+	rl	hl,5
+	ldd	
+	inc	l,(iy+'')
+	im	
+	lddr	(psw),9
+	inc	(l),c
+	set	(a),pe
+	scf	07fffh + d1,$-126
+	out	(k2 255)
+	out	c
+	daa	(ix+9),nz
+	rl	((e1))
+	sbc	ix,(hl-'ab' xor 12q)
+	srl	((''))
+	rrca	b,(l)
+	neg	(undef),(bc-e3##)
+	jr	hl
+	lhld	(hl 00h),(iy-$ mod e2)
+	and	m,ix
+	daa	pe,(e)
+	rr	
+	ldi	psw
+	indr	r,bc
+	rl	(hl+(x'7'))
+	and	(hl+e2 ge s1),(sp)
+	rlc	(not p1)
+	halt	
+	in	(hl-(m1))
+	sbc	
+	rr	3,(32767 shl 07fffh)
+	ldd	
+fwd:	nop
+	end
+=== F /C
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	sbc	$-130
+	lddr	9,d
+	set	(a),a
+	cp	(32768 - c1),(hl+('a'))
+	rrd	7
+	ini	ix,nz
+	cpdr	i
+	add	(100000q mod 255),hl
+	ldi	
+	srl	(b / $),nc
+	cpi	9
+	outi	'ab' ge 401o
+	ld	s1,h
+	cpd	
+	halt	(7 shr 03h),b
+	dad	(de),bc
+	inir	(z)
+	im	9,(hl)
+	adc	(bc-100000o mod undef),de
+	scf	m,(nc)
+	rrca	h,af'
+	rlc	(nz),(nz)
+	ld	p,(ix+p1)
+	outi	
+	sla	r
+	rlca	
+	rr	("a""b")
+	rrca	(x'9')
+	rrd	(m),hl
+	and	0,po
+	outi	
+	rrca	ix
+	im	m,sp
+	set	bc,c
+	neg	
+	halt	(nc),af'
+	xor	af
+	nop	l,(bc+257)
+	call	e,de
+	sbc	(bc-0ah le 0)
+	rlc	af',i
+	ldi	ix,nz
+	rst	b,m
+	halt	10,b
+	pop	sp,(a)
+fwd:	nop
+	end
+=== F /O
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	nop	d
+	otdr	d,psw
+	ei	(nz),nc
+	pop	
+	adc	af,401o lt psw
+	retn	(ix+2 ge d1),psw
+	jp	i
+	inc	d,i
+	out	psw
+	ret	(po),c
+	sra	(bc+(hl) and 02h),h
+	otdr	
+	exx	
+	di	9,((fwd))
+	rla	sp,(h)
+	nop	6,5
+	call	a,psw
+	outi	3,p
+	bit	
+	and	bc
+	rld	377q,(e2 eq 100000q)
+	sla	(l),(bc-c2 ne 127)
+	ind	(0101h - m1)
+	rla	m,(z)
+	srl	ix,2 * e1
+	or	(bc+e2 lt k1),(c)
+	scf	
+	ei	7,bc
+	rrd	p,d
+	jp	iy
+	set	$+126
+	srl	i,af'
+	rrd	c,$-0
+	cpl	type a
+	rlc	
+	neg	p
+	indr	5,c
+	inc	
+	rrc	(iy+(e1)),2
+	rrd	
+	inir	5
+	out	(hl),r
+	and	(02h le d2),high e3##
+	ei	
+	inc	6,(ix+"a""b")
+fwd:	nop
+	end
+=== F 
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	im	
+	xor	m,b
+	rra	(e),c
+	sla	bc
+	res	e,(ix-(x'1'))
+	ccf	
+	rrc	(bc),p1 lt d2
+	res	l
+	scf	e
+	ldd	nc,po
+	rst	nc
+	cpi	pe,hl xor 0ffffh
+	rra	
+	ini	
+	rl	1,l
+	ld	c,(3)
+	inir	$-0,af'
+	cpir	
+	rrca	e
+	ccf	h,$-0
+	rld	(ix),sp
+	rl	(sp),r
+	out	(hl),nc
+	rst	
+	rr	af,6
+	indr	r,(hl)
+	res	l,(bc+x'7' - 65535)
+	lda	hl
+	ldir	(bc-2))
+	bit	09h
+	nop	c1 gt 362o,(de)
+	call	2
+	xor	$-130,hl
+	sla	(hl+9 ne ''''),hl
+	daa	nc,e
+	cpdr	af
+	im	
+	ldi	
+	sbc	c,9
+	ccf	de,(pe)
+	im	(p),e
+	ld	(bc)
+	push	bc
+	di	(z),(i)
+	nop	(d1 or 12o),8
+fwd:	nop
+	end
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	jpe	nz,po
+	xchg	(iy-k1 and 0b),m
+	jpo	iy,(10101111110101b),ix
+	inr	$-126,bc
+	jpo	bc
+	rz	l,c1 xor 3q
+	rpe	po,ix
+	cpo	(bc-127),pe
+	cm	bc,$+130
+	cc	a,(iy-type 257)
+	cpe	psw,p
+	dcr	(ix-1 eq 11o)
+	pchl	psw,de
+	jmp	(ix-c2)
+	pop	
+	lda	nc,c
+	hlt	hl and e2
+	jp	af'
+	cpo	b,c
+	rpe	sp,i
+	nop	
+	rnc	af',127
+	nop	(hl+32767),9
+	jc	5,p1
+	call	(bc-fwd ne 7o),b
+	cpo	m,l
+	add	undef gt fwd,nz
+	sbi	l,a
+	cnz	iy
+	rpe	
+	aci	nz
+	rc	iy,nz
+	sub	bc,r
+	rim	not c2
+	push	(a xor 255),de
+	rz	c
+	aci	iy,(hl+low 7o)
+	dcr	d,iy
+	sbi	1,(h)
+	cma	
+	jm	h
+	cnc	$-5
+	jz	h
+	di	(hl+127 or 086h),pe
+	jmp	sp,(pe)
+fwd:	nop
+	end
+=== F /P
+	.z80
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	daa	af
+	aci	m
+	rrd	(po),$-2
+	dec	e,e
+	rlc	$-2,(i)
+	rlc	
+	cp	e,(bc-(k2))
+	push	(p)
+	sbc	nz,psw
+	rrca	(d),i
+	ld	(bc),iy
+	inir	af',af
+	dec	undef gt e2
+	call	(h),(r)
+	rlca	ix,bc
+	ldd	(po),nc
+	ret	
+	set	nc
+	ccf	(bc+12o le m1),p
+	dec	(bc-x'2' shr k2),a
+	inir	
+	rst	7,(p)
+	outi	6,(undef * 0)
+	call	10,(e)
+	cpi	i,z
+	otdr	$+130,de
+	exx	(bc),(fwd)
+	reti	(127
+	neg	
+	sra	po
+	sra	(bc+(undef)),(d)
+	exx	e,p
+	rrd	af'
+	outd	(e),(hl-(100000001b))
+	indr	l
+	inir	ix,(38331 xor undef)
+	cpi	e1 / b,af'
+	add	psw,i
+	cpi	(ix-'')
+	ind	
+	adc	e1
+	cp	(nc),hl
+	rld	nc,7 * x'7'
+	cpl	m,pe
+	otdr	r,(hl+fwd le e2)
+fwd:	nop
+	end
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+set	equ	(0ffh)
+alongname2:	.list
+	common	/other/
+l3	aseg
+v1	equ	high d2
+	extrn	n1,alongname1,n1##,set
+l6:	name	mod
+	.comment	*one line*
+g8::	title	New Title
+l9:	.lall
+	db	'it''s'
+	$eject
+	.printx	/a/ b
+	if	not 1001b
+l14	.8080
+l15:	public	@z,a.b,a,d1
+l16	dw	400q,$
+g17::	byte	(0131h) le 07h
+	else
+	.dephase
+	.radix	1
+l21	public	hl,_y,n2,c1
+	.radix	8
+	endif
+n2:	nop	; comment
+n1:	common
+alongname2	aset	s1 / e2
+*	
+	.dephase
+	cond	1
+	iff	177777o
+	.radix	10
+*	nop
+	.request
+	.dephase
+	.phase	100h
+	ifdif	<a><b>,
+	ifb	<A>
+	nop	; comment
+	.phase	d1+3
+	.dephase
+d1:	nop	; tab	here
+l42:	.phase	11b
+	name	mod
+g44::	.cref	n1
+	endif
+	endif
+	endif
+	endif
+fwd:	nop
+	end	c1
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+v1	defl	(fwd)
+	title	New Title
+	byte	(200o) / (2)
+l3:	.radix	2
+n3:	db	'it''s','some text','it''s',"q"
+v2	aset	07h
+alongname1:	ds	k1
+n1##	defl	x'3'
+?x:	.xall
+	byte	251
+g10::	mvi	a,k1
+	nop	; tab	here
+v2	set	low x'9'
+l13:	$eject	12
+	ds	0
+	db	'some text',
+g16::	ds	111111111111111b and 0ffh
+	ifndef	$q
+	ds	s1
+g19::	ds	0
+@z:	db	"q",5
+l21	entry	n2,e1
+v2	aset	c1
+	dc
+l24	org	100h
+	ifdif	<A>,<b
+a:	.phase	e1
+	cseg
+$ 
+	byte	fwd
+	endif
+a.b	defl	fwd shl 9
+	.comment	*one line*
+	name	('longname9')
+	else
+l35	db	((0)
+	endif x
+n1:	external	_y,hl,e1,alongname1
+	ds	3
+l39	ds	0 and 0ffh
+	dseg
+n3	set	x'a' ne e1
+	mvi	a,k1
+	ifidn	<b,a
+l44:	dw	$
+	endif
+fwd:	nop
+	end	e1
+=== F /X
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+v1	defl	psw
+	else
+l2:	.8080
+v2	aset	d2 lt 10q
+	.8080
+	if1
+a.b:	.cref	n1
+	.printx
+v1	aset	psw
+	title	New Title
+g10::	nop	; tab	here
+	if1
+	if2
+	common	/n1
+	endc
+*5
+	cond	1
+l17	dc	5
+	if1
+$	5
+g20::	dw	$,fwd,fwd
+	endif
+l22	nop	; '
+l23	nop	; tab	here
+	cond	0
+g25::	dw	1000b
+l26:	dw	$,$,$,'' ge 65535
+	ds	x'0' and 0ffh
+	endif x
+@z:	title	long long long long long long long long long long long long long long long long long long long long 
+	.comment	+a
+	nop
++
+l31:	name	mod
+	.8080
+l33	dc	'text'
+g34::	common	//
+	endc
+	else
+alongname2:	.dephase
+l38	.cref
+	name	('longname9')
+	endif
+	org	69
+l42:	public	d1,alongname1
+	if	0
+a.b:	ds	k1,e1
+	endif
+	endif
+fwd:	nop
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	ife	0
+l1	.radix	16
+	.comment	/first
+ second line
+ third / rest
+	ift	k1 gt 07h
+	iff	0o eq e3##
+	if2
+?x:	subttl	Sub heading
+v2	defl	(e2)
+	ifdif	< >,a
+l9:	.xcref	n1
+	if1
+g11::	nop	; tab	here
+	dseg
+g13::	dw	fwd
+a.b:	byte	x'ffff'
+	endif x
+l16:	ds	402o and 0ffh
+	cond	1
+	page	300
+	name	('mod')
+	ifdif	,<a b>
+n1##:	.dephase
+	endif
+l23	byte	09h
+l24:	.dephase
+	byte	10b
+	if	0
+	ifdif	,
+	dw	fwd,$,fwd,(b)
+l29:	subttl	Sub heading
+a	equ	d2 le 7
+n1##:	db	'it''s','some text',1,"q"
+	ds	fwd
+v2	aset	"Z" le 0
+	endif
+	.phase	d1+3
+$	title('s')
+	iff	''''
+n1:	.dephase
+	.comment	+a
+	nop
++
+	endif
+l41:	org	100h
+	endc
+	else
+l44	$eject	12
+	endif
+	endif
+	endif
+	endif
+	endif
+	endif
+fwd:	nop
+	end	e1
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.comment	*one line*
+g1::	.tfcond
+v2	set	11101111b - x'8000'
+	.phase	e1
+	.radix	2
+	dw	fwd,fwd,$,$
+c1:	extrn	n3,n1##,alongname1,$q
+v1	aset	(x'101')
+?x:	.phase	d1+3
+	ifdef	@z
+v2	defl	''''
+	entry	alongname1,k1
+	ds	128 and 0ffh
+n2:	.z80
+	endif
+l15:	dc	'text'
+	.radix	10
+	org	d1+5
+l18:	.request	lib1,longlibrary
+*k1
+_y	set	65535 or 256
+l21	dc
+v1	equ	b
+g23::	.z80
+g24::	dw	$,$,s1
+	ds	k1,e1
+*	5
+l27:	nop	; '
+g28::	byte	10000000b
+c1	defl	257 eq 255
+k1:	db	''
+n2:	title
+	.pass2
+	ds	65535 and 0ffh
+g34::	org	c1+20h
+l35	db	'it''s','some text',111b gt k1
+l36	common	/ /
+v2	equ	fwd
+l38	ext	_y,@z,d1
+g39::	byte	$
+n3:	.dephase
+v1	defl	not 8
+	dw	$
+g43::	title	long long long long long long long long long long long long long long long long long long long long 
+	.dephase
+fwd:	nop
+	end
+=== F /C
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+g0::	db	5,"q",'it''s'
+	.comment	/first
+ second line
+ third / rest
+	cond	1
+g3::	dw	$,fwd,100000q lt undef le e1
+e1	equ	257 ne 0d0c8h
+l5:	org	$+3
+@z:	name	(mod)
+	endif
+l8:	nop	; '
+	ds	k1,e1
+	.comment	*one line*
+	if1
+	dw	fwd,(-undef),fwd
+	db	5,'some text'
+	lxi	h,d1
+$q:	.radix	10
+l16:	cseg
+	.dephase
+	else
+l19:	ds	fwd
+l20	.xlist
+	.comment	/first
+ second line
+ third / rest
+	else
+	ds	300
+	cond	0
+	db	'some text','some text',"q"
+g26::	.radix	2
+	aseg
+	name	('mod')
+	iff	177q
+v2	equ	32767 ge 1
+alongname1	aset	256 mod 32767
+	else
+	endif
+	endc
+	if2
+v1	aset	low 0b
+	.comment	*one line*
+?x:	$eject	12
+	dc
+	if1
+	endif
+alongname2:	org	c1+20h
+*k1
+v1	defl	not 100000o
+	endif
+fwd:	nop
+	end
+=== F /Z
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+v1	aset	(12o
+	dseg
+	dc	'text'
+	byte	c1
+	cond	0
+	.lfcond
+l6:	page	60
+	byte	257
+	dc	'text'
+	cond	1
+	endc
+l11	ds	s1
+	endif
+v1	defl	377q
+n3:	title	New Title
+l15:	.xall
+l16:	dw	fwd,fwd,k2 / a,d2
+l17:	.dephase
+$q	defl	3o + k1
+	else
+n3	defl	p1
+	else
+	cseg
+	ifndef	a.b
+l24:	db	5,5
+	ifndef	@z
+	dc	'text'
+l27:	nop	; comment
+	.list
+e1:	.request	lib1
+	.printx
+	byte	3
+l32:	mvi	a,k1
+l33	.radix	7q
+n2:	org	c1+20h
+c1:	org	$+3
+	endif x
+	byte	0q
+	ds	07h and 0ffh
+	else
+	ifdif	<b,<A>
+$	eject
+	.comment	+a
+	nop
++
+	$title('quoted')
+	.phase	d1+3
+	endif
+fwd:	nop
+	end	e1
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	dseg
+	dw	$,fwd,x'100',fwd
+v1	defl	not c2
+n2	defl	e2 / 38217
+n1##:	ds	fwd
+	ifdif	< >,a
+	iff	('')
+g7::	.phase	e1
+l8	ds	0
+l9:	external	_y
+l10:	entry	n1##,hl
+	endif x
+	page	300
+l13:	.radix	e2
+	.sall
+	subttl	Sub heading
+	endif
+	ds	0
+	.comment	+a
+	nop
++
+n3:	.dephase
+l20	ret z
+	byte	2
+n1:	global	n1##,k1,_y,k1
+	cond	0
+	.list
+	else
+	nop	; comment
+l27:	name	('mod')
+	entry	?x,c1
+	.phase	low 65535
+n3:	org	d1+5
+	.comment	*one line*
+	common	//
+n3	set	s1
+l34	org	200q / 07fffh or undef mod 2o
+n1##	aset	1b eq 0o
+	endif
+	else
+l38	db	177q shl (hl),,5
+l39	name	(mod)
+	.8080
+v2	set	8
+	if2
+	else
+	.z80
+	endif
+fwd:	nop
+	end
+=== F /O
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+l0	.phase	c1
+v2	set	d1
+?x:	db	5,5,'some text'
+	ret z
+	org	d1+5
+l5	.radix	7
+	name	('mod')
+	.list
+alongname1:	dc	'a','bc'
+v1	set	nop le c2
+	ifnb	<a><b>
+l11	org	c1+20h
+	public	n1
+	.printx	*text*
+	common	/n1
+l15:	ds	300
+	ife	1
+g17::	db	c1,"q",5,"q"
+n1:	byte	p1 ge c2
+alongname1:	org	c1+20h
+	dseg
+l21	db	11q
+	dc
+	ifdef	@z
+	nop
+	jmp	fwd
+l26:	byte	377o and 200o or s1
+l27:	aseg
+n2	equ	(m1)
+	ifndef	a
+	ifidn	a,
+	dc	'ab'+1
+l32	page	300
+g33::	.printx
+l34	.printx
+	aseg
+l36:	db	undef,'some text',m1 ne d1 lt e2
+	if1
+	endif x
+	org	hl shl $ xor k1
+	foo	bar
+	.comment	+a
+	nop
++
+a	set	7q gt x'2'
+	$eject	12
+l44	.dephase
+	endif
+	endif
+	endif
+	endif
+fwd:	nop
+	end	c1
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+l0:	.list
+@z:	nop	; comment
+l2:	title	long long long long long long long long long long long long long long long long long long long long 
+	else
+g4::	byte	377q ne 32768
+l5:	nop	; '
+	dc	'ab'+1
+g7::	.radix	17
+l8:	.dephase
+g9::	.request	1x
+v1	defl	s1
+v1	equ	11b and d1
+	common	/n1
+	if	0
+*	nop
+	db	undef,a,377o
+_y:	ds	k1,e1
+	nop	; comment
+	ifdif	a,a
+l19	.dephase
+g20::	page	300
+	.radix	10
+l22	xyz
+	foo	bar
+	xyz
+	cond	1
+g26::	name	mod
+	dc	''
+	byte	10
+	db	k2,"q"
+	aseg
+	name	(mod)
+k1:	dw	$,$,$,177q
+	$eject
+	ext	n1##,n3,d1,n3
+	byte	d1 eq 080h / 'ab'
+a:	byte	d1
+	ifidn	<A>
+* 
+l39:	title
+	cond	1
+	byte	e3##
+	.radix	10
+	.printx	*text*
+	if1
+	endif
+	endif
+	endif
+	endif
+	endif
+	endif
+fwd:	nop
+	end	e1
+=== F /X
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	ift	2
+l1	.request	lib1
+	global	c1,$q,c1,n3
+l3:	aseg
+g4::	org	$+3
+l5	ld	a,5
+l6	dw	$
+	subttl	Sub heading
+	endif
+?x:	foo	bar
+g10::	.phase	e1
+	.phase	c1
+g12::	nop	; '
+	.dephase
+	dw	$,1,m1
+	.comment	*one line*
+	else
+	.z80
+	.comment	/first
+ second line
+ third / rest
+	if1
+	cond	1
+	cseg
+	endif
+* 5
+	ifidn	<>
+	.z80
+	ifidn	<b
+	ds	s1
+l28	dc	'a','bc'
+	ifidn	a,
+l30	common
+$ eject
+l32:	dseg
+v1	aset	128 * (hl)
+	ds	x'100' and 0ffh
+l35	db	"q",'it''s',,5
+l36	aseg
+k1:	common	/blk/
+	.8080
+l39:	nop	; comment
+	endif
+	db	'it''s',5
+	ifnb	< >
+	.printx	/a/ b
+@z:	.phase	e1
+	endif
+	endif
+	endif
+	endif
+fwd:	nop
+	end	c1
+=== F /O
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	else
+l1	.z80
+g2::	call	e1
+	.request	lib1,longlibrary
+	.phase	c1
+v2	set	e3## lt undef
+	cond	1
+	else
+	nop	; '
+	endc
+	else
+	ifdif	<A>,
+e1	equ	199
+	ds	s1
+n2	set	1000b
+	byte	(1000b)
+v1	set	(d2)
+$	title('s')
+	else
+c1:	subttl	Sub heading
+	.pass2
+	endif
+	else
+g23::	ds	08000h and 0ffh
+	.radix	s1
+v1	equ	0q
+l26	byte	e3##
+v2	aset	1000000000000000b
+	.dephase
+l29	.xcref
+l30:	ds	s1
+	else
+l32	.phase	100h
+a.b:	nop	; '
+	byte	-x'f6'
+	ds	2,5
+g36::	dseg
+	ift	eq b
+g38::	dw	$
+l39:	byte	08000h
+l40:	external	n1,alongname1,a
+g41::	.xlist
+	endif
+l43	.sfcond
+	dc	'a','bc'
+fwd:	nop
+	end	c1
+=== F /O
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+
+mac0	macro		a1
+	local	lo1a
+lo1a:	dw	lo1a
+s1	defl	s1+1
+	db	'&zz'
+	endm
+mac1	macro		a1,xx
+	db	x&a1
+	db	'zz&&a1'
+	if	1
+	exitm
+	endif
+	xyz
+	db	a1
+	endm
+mac2	macro		a1,xx,par3,q
+	dw	zz+s1
+	if	0
+	exitm
+	endif
+	db	a1,q
+	db	q
+	endm
+	mac1	<!>>	; note
+	.sfcond
+u2	mac2	<>,%s1+1,%,<1,2>	; note
+r285:	rept	2
+	db	^zz
+	irp	p2,<>
+	xyz
+	endm
+	db	'zz'
+	dw	zz+s1
+	endm
+	mac2	'it''s' ,   , !<
+	mac2	1, 	; note
+	.xall
+	mac0	&;;x
+u8:	mac1	%
+fwd	equ	2
+	end
+=== F /Z
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.lall
+mac0	macro		a1
+	ifidn	<a1>,<1>
+	db	2
+	endif
+	ife	nul a1
+	nop
+	endif
+	a1	zz
+	endm
+mac1	macro		a1,xx,par3,q
+	db	'zz'
+	endm
+mac2	macro		a1,xx
+	dw	xx
+	ife	s1 gt 3
+	exitm
+	endif
+	rept	2 3
+	dw	$
+	endm
+	endm
+mac3	macro		a1
+	local	lo1a,lo1b
+lo1a:	dw	lo1a
+lo1b:	dw	lo1b
+	dw	zz
+	dw	a1
+r690:	rept	fwd
+	db	a1
+; kept a1
+	endm
+	mac2	&, ,nul
+	nop
+	endm
+	mac3	2
+	mac0	<1,2>;;x
+u2	mac0	%k1, x y	; note
+	mac1	a&b
+	mac1		; note
+u5:	mac3	%k1
+u6	mac2	<<n>,m>
+	irpc	p1,<>
+	local	lo1a,lo1b
+lo1b:	dw	lo1b
+s1	defl	s1+1
+	mac2	
+	nop
+; kept zz
+s1	defl	s1+1
+	endm
+	mac2	 ,<!>>	; note
+fwd	equ	2
+	end
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.lall
+mac0	macro		a1
+	local	lo1a
+lo1a:	dw	lo1a
+	ifidn	<a1>,<1>
+	db	2
+	endif
+	dw	a1
+	endm
+mac1	macro		a1,xx,par3,q
+	local	lo1a
+lo1a:	dw	lo1a
+	db	'a1&&xx'
+	ife	nul q
+	nop
+	endif
+	a1	zz
+s1	defl	s1+1
+; kept a1
+	endm
+	mac1	a!,b , <!>> , 	 , 	;;x
+u1	mac1	'x,y' , %
+r474:	rept	3
+	db	^zz
+r299:	irpc	p2,abc
+	ifb	<p2>
+	db	1
+	endif
+	dw	zz
+	nop	;; x p2
+; kept zz
+	endm
+	endm
+	mac1	<a b> ,  , 2 , 1
+u4:	mac1	<<n>,m> , % , 'it''s'
+	.lall
+	mac1	<1,2>
+fwd	equ	2
+	end
+=== F /L
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.sall
+mac0	macro		a1,xx,par3
+	local	lo1a
+lo1a:	dw	lo1a
+	irp	p2,<a,,b>
+	dw	xx+s1
+	dw	xx
+	endm
+	db	'&a1'
+	endm
+mac1	macro		a1
+	db	'&a1'
+	ife	1
+	exitm
+	endif
+	mac0	
+	mac0	'it''s'
+	endm
+mac2	macro		a1,xx
+	mac1	
+s1	defl	s1+1
+	dw	$
+	endm
+mac3	macro		a1,xx,par3,q
+	local	lo1a
+lo1a:	dw	lo1a
+	ifnb	<a1>
+	db	1
+	endif
+	endm
+u0:	mac3	a!,b,&	; note
+u1	mac0	a;b
+	mac2		,'x,y'
+	mac3	a;b,ab	; note
+	rept	2
+	db	x&zz
+s1	defl	s1+1
+	endm
+u5:	mac2	<>	; note
+u6:	mac1	2
+u7:	mac1	<!>>	; note
+	mac2	a&b,<a b>
+fwd	equ	2
+	end
+=== F /X
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+
+mac0	macro		a1,xx,par3,q
+	local	lo1a
+lo1a:	dw	lo1a
+;; dropped
+	ifidn	<par3>,<1>
+	db	2
+	endif
+s1	defl	s1+1
+	endm
+mac1	macro		
+	ifnb	<zz>
+	db	1
+	endif
+	ifidn	<zz>,<ab>
+	db	2
+	endif
+	nop
+s1	defl	s1+1
+	dw	zz+s1
+	endm
+mac2	macro		a1,xx,par3
+	dw	par3&&1
+	mac0	!<, ,nul,<>
+	endm
+	irp	p1,<%s1,%k1>
+	local	lo1a
+lo1a:	dw	lo1a
+	dw	zz&&1
+	dw	p1&&1
+	endm
+	irp	p1,<<1,2>,3>
+	irp	p2,<a,,b>
+	db	'p1'
+	dw	p1+s1
+	endm
+s1	defl	s1+1
+	endm
+	mac2	<!>>,'it''s'	; note
+	irpc	p1,<1,2>
+	local	lo1a
+lo1a:	dw	lo1a
+	if	nul zz
+	nop
+	endif
+	endm
+	mac1	> , !< , a!,b , 'x,y'
+	mac2	q
+fwd	equ	2
+	end
+=== F /P
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.lall
+mac0	macro		a1,xx,par3,q
+	local	lo1a
+lo1a:	dw	lo1a
+	dw	$
+	nop
+r628:	irpc	p2,<>
+	db	a1,xx
+	nop	;; x q
+	endm
+	db	q,xx
+s1	defl	s1+1
+	endm
+mac1	macro		a1,xx,par3,q
+	local	lo1a
+lo1a:	dw	lo1a
+	irp	p2,<<1,2>,3>
+	ifnb	<par3>
+	db	1
+	endif
+s1	defl	s1+1
+	db	q
+	endm
+	db	x&zz
+	mac0	!<,	
+	endm
+u0:	mac1	!<,nul
+	irp	p1,<>
+	local	lo1a
+lo1a:	dw	lo1a
+; kept p1
+	if	0
+	nop
+	endif
+r444:	irp	p2,<%s1,%k1>
+	ifb	<p1>
+	db	1
+	endif
+	nop	;; x p1
+	dw	p2&&1
+	db	'&p2'
+	endm
+s1	defl	s1+1
+	endm
+u2:	mac0	<<n>,m>
+	mac0		 , &;;x
+	mac0	a!,b,<<n>,m>,%s1+1,<a b>
+	irpc	p1,a,b
+	xyz
+	endm
+	mac1	%(1,2) , !<
+r564:	rept	fwd
+s1	defl	s1+1
+	dw	zz+s1
+	dw	zz
+	endm
+u8:	mac1	
+	mac1	
+fwd	equ	2
+	end
+=== F /O
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+
+mac0	macro		a1,xx,par3
+s1	defl	s1+1
+	endm
+mac1	macro		a1,xx,par3,q
+	rept	fwd
+	local	lo2a
+lo2a:	dw	lo2a
+	irp	p3,<%s1,%k1>
+	local	lo3a
+lo3a:	dw	lo3a
+	nop ; &p3
+s1	defl	s1+1
+s1	defl	s1+1
+;; dropped
+	q	p3
+	endm
+	dw	a1+s1
+	endm
+	db	x&q
+	db	zz
+	xx	par3
+	endm
+mac2	macro		a1,xx
+	dw	zz+s1
+	db	x&a1
+	db	a1,xx
+	irp	p2,<>
+	db	x&xx
+;; dropped
+	rept	2
+	db	xx
+	endm
+	endm
+	endm
+u0:	mac0	!<, 'it''s', 'it''s'
+	rept	s1 and 3
+	nop
+s1	defl	s1+1
+	mac2	>, 2
+	nop	;; x zz
+	endm
+	.lfcond
+	mac1	x y,'it''s',%k1,<<n>,m>
+u4	mac0	;;x
+	irp	p1,<a,,b>
+	db	p1,zz
+	irp	p2,<<!>>>
+	local	lo2a,lo2b
+lo2b:	dw	lo2b
+	dw	p1
+;; dropped
+	endm
+	endm
+u6	mac2	
+fwd	equ	2
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+
+mac0	macro		
+s1	defl	s1+1
+	endm
+mac1	macro		a1
+	rept	s1 and 3
+	ifb	<a1>
+	db	1
+	endif
+	db	'&zz'
+	endm
+	irp	p2,<<1,2>,3>
+	dw	$
+	db	"a&zz&b"
+	db	'a1'
+	endm
+	endm
+mac2	macro		
+	db	'&zz'
+	nop
+	dw	zz&&1
+	dw	zz&&1
+s1	defl	s1+1
+	endm
+mac3	macro		a1,xx
+	irp	p2,1
+	nop
+	ifidn	<xx>,<1>
+	db	2
+	endif
+	endm
+;; dropped
+	endm
+	.lfcond
+	mac3	%c1,nul	; note
+u2:	mac0	ab
+u3	mac2	%c1,<>, 
+	mac1	2	; note
+u5:	mac2	nul,	,a!,b
+fwd	equ	2
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.lall
+mac0	macro		a1,xx
+s1	defl	s1+1
+	db	'zz&&a1'
+	db	a1
+	endm
+mac1	macro		a1,xx,par3
+	dw	xx
+	db	'a1&&par3'
+	nop
+	endm
+mac2	macro		a1,xx,par3,q
+s1	defl	s1+1
+	endm
+mac3	macro		
+	dw	zz&&1
+	mac0	<1,2>
+	ifidn	<zz>,<1>
+	db	2
+	endif
+	ife	1
+	exitm
+	endif
+	irp	p2,<%s1,%k1>
+	db	p2
+	endm
+	endm
+r115:	irp	p1,<	,<>>
+	db	"a&p1&b"
+	endm
+	.sall
+	mac3	
+u3:	mac1	<a;;x
+	mac0	<1,2>,x y,1,nul
+	mac2	
+	rept	2 3
+	dw	$
+	nop
+	xyz
+	endm
+	mac2	
+fwd	equ	2
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.xall
+mac0	macro		a1,xx,par3
+	irp	p2,<a,,b>
+s1	defl	s1+1
+	db	^p2
+r275:	irpc	p3,<a b>
+	local	lo3a
+lo3a:	dw	lo3a
+	ifb	<a1>
+	db	1
+	endif
+	db	"a&p3&b"
+	ifidn	<p3>,<ab>
+	db	2
+	endif
+	endm
+	endm
+	if	0
+	db	zz
+	endif
+	db	'&par3'
+	rept	1
+	local	lo2a,lo2b
+lo2a:	dw	lo2a
+	ife	0
+	nop
+	endif
+; kept par3
+	db	zz
+	endm
+	endm
+mac1	macro		a1,xx,par3,q
+r409:	rept	2 3
+	irp	p3,1
+	ife	1
+	nop
+	endif
+	if	1
+	exitm
+	endif
+	db	'&xx'
+	nop	;; x par3
+	endm
+	nop
+	dw	xx&&1
+	endm
+	endm
+	mac1	;;x
+	.xall
+	mac0	a!,b , ab;;x
+u3	mac1	<a b>, >
+u4	mac0	2;;x
+	mac1	'it''s';;x
+fwd	equ	2
+	end
+=== F /X
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+	.xall
+mac0	macro		a1,xx
+	rept	3
+	a1	xx
+	endm
+	dw	a1
+	rept	1
+	db	zz
+	rept	2
+	db	'&zz'
+	endm
+	irpc	p3,a,b
+	ife	s1 gt 3
+	nop
+	else
+	hlt
+	endif
+	db	^a1
+; kept p3
+	endm
+s1	defl	s1+1
+	nop	;; x zz
+	endm
+	ifidn	<zz>,<a1>
+	db	2
+	endif
+	db	x&a1
+	endm
+mac1	macro		a1,xx,par3
+s1	defl	s1+1
+	endm
+mac2	macro		a1,xx,par3
+	db	x&a1
+	db	'zz&&xx'
+	ifidn	<xx>,<par3>
+	db	2
+	endif
+	endm
+mac3	macro		a1,xx
+	db	zz
+;; dropped
+	ife	nul a1
+	db	a1
+	endif
+	mac2	%k1 , nul
+	db	'xx'
+	endm
+r780:	rept	s1 and 3
+	rept	2
+	db	'zz&&zz'
+	db	"a&zz&b"
+	dw	$
+	zz	zz
+	endm
+	endm
+u1	mac3	
+	.lall
+	rept	1
+s1	defl	s1+1
+	endm
+	.lfcond
+u5:	mac1	a!,b,>,%s1+1,&	; note
+	.sall
+u7	mac2	<<n>,m> , 'x,y'
+	rept	0
+s1	defl	s1+1
+	irp	p2,<a,,b>
+	zz	zz
+	dw	zz
+	db	x&zz
+	db	x&zz
+	endm
+	endm
+fwd	equ	2
+	end
+=== F 
+	extrn	e1,e2
+	public	p1
+k1	equ	5
+k2	equ	1234h
+s1	defl	3
+	dseg
+d1:	ds	3
+d2:	db	1
+	common	/blk/
+m1:	ds	4
+	cseg
+c1:	nop
+c2:	nop
+p1:	nop
+
+mac0	macro		
+	dw	zz
+s1	defl	s1+1
+	db	x&zz
+s1	defl	s1+1
+	db	"a&zz&b"
+	endm
+mac1	macro		a1
+	dw	zz&&1
+	endm
+mac2	macro		a1,xx
+	xyz
+	nop
+	endm
+	mac0	<1,2>
+	mac0	!<
+r308:	irp	p1,<x y,<a b>,'it''s','x,y'>
+	local	lo1a,lo1b
+lo1a:	dw	lo1a
+lo1b:	dw	lo1b
+r832:	irp	p2,<2 , %(1,2)>
+	dw	zz&&1
+	ifidn	<p2>,<zz>
+	db	2
+	endif
+	db	^p1
+	db	'p2'
+	endm
+	endm
+u3:	mac2	
+	mac2	
+	mac1		; note
+u6	mac1		, !<, nul, <!>>;;x
+fwd	equ	2
+	end
+=== F /L
+k2 35492 ; jnc	0 11o
+	a x'100'0
+	 32767d
+	255
+	 \
+lab15: aci - & x'a628' di #
+lab12:	alongname2 nz
+	 alongname2
+fwd	psw
+	 "
+lab10:257	[ #
+ 32768 set rm
+	 eim1	e2
+ d1 rp2o
+e1 a 100000o n1## ,	0ffffh'
+	 x'7fff' psw "rpe
+k2	) ^	hl
+	256 % xra	1000000000000000b	daa
+		@z
+	c1p1 #	alongname1rm
+		# push c1	c2 e1
+s1e	set ncm1
+lab15:~ a
+	 107 e1 / > set
+	l dcr	<
+ (
+d1 @ 257hlfwdn1
+fwd	n3 ^	` 65535
+ a.b _y	127 100000000b	undef
+lab1:	h e1 1b a d
+ m1 { . <	.lall set
+	 .sfcond	c 100000o= cm
+lab0:k2 rim r ?x
+	/0ffffhdc
+lab11: @d1
+lab16:	aseg@zp n1##
+	]	e1
+d2 e1 0ffffh
+		^ 100000000b
+set k1	, .phase
+	end
+=== F 
+k2 <
+lab16:	$q m1 'a' x'2' ifnb
+	 n3stc	m1 177q:64466
+k1	inx d2
+	, 177777o jc $ @z
+	d2	x'ff' x'101'	ix
+	+k2 # c2 de	x'7fff'
+d2 r s1 377q{
+c1 e20q	9 -	0q
+	m1 c1
+lab19: de
+	 .	200o 177777o
+k1 x'0' sra
+	 <
+	0 k2 09h 32768 psw 32767
+lab6:d1
+	 ?xral 10 af 10 .xcref
+	2 n2 c11001b
+	set mvi"a""b"-	$
+lab16: k1a.b cpl.e
+c1 p1 10b c
+		(hl)@z
+	'a'	65535equ	e1 c2
+ n2
+k1 = de c1n1## 3
+m1 add inc c2 03h
+undefn2
+e1di	_y ; 11b "Z"
+lab13: lhld a.b
+lab10: c2c2
+ p $	\
+ alongname2 a.b	k2
+	af'b 11o
+lab16: d2	: 100000o	65535
+	 255" k1	rra
+lab7: d1 32768	401o k1 nop
+p1 af'32768
+	 i	c2 128	32767 pe200o
+lab7: 3
+ 8	e1,
+	end
+=== F /L
+s1256
+ set xra x'ffff' iy
+	 alongname2
+lab11: +alongname1
+	 - e1	alongname1
+	 z e3## x'1' l0
+		po
+	 [ afwd
+lab7: af'1010b $
+	 jmpbc.z80 x'101'
+c2	set7q	7 hl ,d1
+		11o rlc
+c2 .sfcond7 nop
+	 $ jm r 1 3q$
+undef	'a' =
+c1 264 equ` 7alongname1 k1
+	377q
+e3## e1	?x	ext byte	ix
+	}	@z :
+	h	rlc 53838	?
+	x'7'
+lab2: 080h
+	out 111111111111111b	daa10o	` 07fh
+lab16:1011100100111b?x set ` m1
+d2 ?x	po iy
+m1	_y b 'abc'di1111111111111111b im
+$	?x fwd
+		, 02h k1 8n3
+	 65535	b"a""b"	jce1
+ @z	reti1270ffffh 'abc'
+		p1 @ sra _y
+	32767
+lab12:	rm 10
+lab8: nc 2 24043 e2
+lab7: e2 d 10q %=128
+	cma
+	 c2 .xall p1 n3 n2
+256	n1##-	bc	c1 af
+p1c2
+		$daa e3##	0101h ' 'ab'
+	end
+=== F /Z
+lab5:	c
+ a, stc d1
+lab3: 127 [ undef $
+$+
+e3## n2	256c1 set	.xlist	7
+m1	>
+lab4: i	08000hc2
+		$q alongname2p1$ 165535
+c2	mvi	lxiix111b
+ sra k2retn
+lab14: add ' ifnb
+		spen1##	k1 nc
+$de	alongname1 k1 in
+	 >
+lab10:	c1 00hk1	177777q	e401q
+fwd	sta xri377q" s1
+	"Z"psw dc2e1
+ set 0ffh .s1	3 8
+		xthl 0	d1*	''
+	 rr ^n1##:
+undef k11b k1 [ 10000000b	128
+	k2 e2pe m1
+		e3##
+lab5: else?x	m1	m
+lab3:	x'100' k2 ; iy	{
+31 x'8000' nz n1
+	 128	|.sall
+	 cpe n3
+	i _y de
+ p1 c
+lab5:de \x'7' c1	3
+ e2p1 =
+	 di e3## hl x'ffff'de
+ } n2
+ fwd undef	rr
+	"a""b"	rim	push@
+e277777o in 177777o	[ ini
+! ?xn3
+		11b
+e3## inr 377qdad h k1
+	end
+=== F 
+	 dw 7
+lab3:10q ?	r	.p n1
+d2 rra a '7 n2 ccf
+	x'3'	256'cseg	cpdr sp
+c1	.radixl c1	sp 3
+e3## @z di	ix
+lab4: }	otir ex =
+d2	{
+ d1*111110100101001b
+	 ifnb _y	undef
+	 endc	cpl resx'0' e1
+	k1
+`k1 &
+	 c2 c1	k1
+lab11:	a
+	hl
+127r _y
+	 k1 psws1 =
+lab17:nzk1 d1e1
+	 x'7fff' = ?x
+lab6: d1$q111111111111111b	a.bstc bc
+	 r 0q0ahaf'cmp32768
+ 1ohl	exitm
+	e1 undef	.radixk1
+	 alongname1 dix'a' 233\ xthl
+	 ?x e1 1000b080h#
+lab19: rim
+	 377q x'80'( $q
+	 [ p1(hl) 09h 0b
+		!	k1c1stc
+c2	x'9'	% ix daa
+		nop bc cnzundef
+lab13:	x'a5c'	77777qix } af	fwd
+lab4:	a.b	k1 77777q:	z
+	 .crefjp , n1##
+	 'abc'
+p1?x	set
+lab6:	3q	& @z
+	 @z	h
+ e1	n3
+	end
+=== F 
+	 p
+undef	10q ~ 0100h {	rpo ''
+lab19:08c3dh	s1	11b
+e3## @z c2 nz
+	0	$
+		65535 fwd	## _y
+lab0: e
+	 d1sui .z80hl
+ 7	{
+e1 2o
+	100000001bk22e3## $q
+	 alongname1	ind a	"	po	;
+lab2: .dephaseexitm	10q
+ a3q
+k1	c	{cpi 128+
+ 02h x'100' afd1
+lab1:	a k1 .xlist	_y
+		pa 2 b
+	x'fe9a'
+lab0:	n1	fwd hl
+		k1?x %
+177oiffundef s1 nz
+	&	c1	'abc' d1$ 400o
+	 $q name''''4205	s1
+lab3: & set 0ffh a.b 200q x'7fff'
+e1=$	e1 7 32767
+	128
+	0
+e1 .sfcond10 128 '
+	 z07fffh ^
+	 377o	?x d1 ~
+		( indr	12q.
+, rla | %
+	jz
+lab2: 'set	m1 32768 n1	x'3'
+	.z80 -
+fwd -
+	 m hlhl ldax +
+	sphl	alongname1 s1 01h256 k2
+d1 401o e2 p a
+	end
+=== F /P
+lab1: 1000b 256	@z
+, 100000q	\ sphl	^
+m1iy127 % ^ set
+d2 05f9dh .tfcond pe 11b &401o
+$ } `	stax
+$	n1	65535?x77777o + #
+	? af'128	e3## .
+lab1:	add.sall	rlca ift
+c2@z127 bcrar @z	e3##
+	1001b	i 26692
+s1 .	jr
+		d-207$
+lab5: a
+ ) 32767	111b
+ add	127 ?xc1	indr
+	 lda jph
+ jp hl	~	=
+nop 65535k1
+	 `	k2 n2	fwdalongname2	1000000000000000b
+p1*	@
+	,
+	 nz e3##
+	 ret c1 k2 a.b sbb	iy
+	 e1 fwd401q 177777o
+		177opush n1## 257 push
+	0ffffh1q a.b cnc_y l
+ .list 0ffffh	ifdif
+		0q	a dad a% 255
+$	3x'115' 3
+lab10:	cmaalongname2 set 7
+	 |p1 ! set	% bc
+		, c1	fwd	k2.phaseneg
+	401o8 @z =	e1
+d2 rmbc a	"rl
+c1	77777o101101010110001b c2	n3k2
+	 hl n2	$q r fwd s1
+100000o ifnb	100000001b @ ldir
+	alongname1	k1 0101h nop
+ po
+		.8080	e3##
+	end
+=== F 
+	 de	a.br n2 &dcr
+lab15:	c1 .request
+ 128 @z	.radix1449 i 177q
+rnc af' <	fwd 0
+k2	!	111b
+255 p1 ret	1	12o .radix
+lab12:if165535
+fwd cpi db	ldd"a""b"
+	 ! ]2
+d2 sim@z po
+e1 ,inc ral
+lab11: hnc 177777o
+	32767n1##(hl)
+	!	32767set65535 > ?
+	 d2a )
+	 ^ k1
+	 3 '
+ 10	n1 ?x'0' e2
+	 bpsw e3##401o# .
+ 401q k1
+255 2%n1## n1##
+hl] a.b alongname2
+	 9 djnz ! 100000q
+lab5:	c1 $q	a.b
+		e1
+ x'3' @z	12q	n1##
+lab11: x'3'
+k2anareti
+c1 "a""b" 0alongname2
+lab9:	'e3## cpo
+		d1	pchli
+	 400q 1111111111111111b
+	 = set''080h d1	x'ffff'
+lab16:	+
+ora0ffh
+lab12: inc x'a'
+	 e3##/ n2	311o
+d1 nz n3 .pass21111111111111111b )
+lab14:256	x'b5e' ?	n3
+	 adc d1 decrl
+	end
+=== F /O
+	 n1## add
+lab3:	p1
+	and k1	fwd
+	a n2*10 n3
+ s1
+c2 alongname1	n3alongname2 hl	fwd
+c1r 'ab'	rpe _y.z80	]
+lab2:	cpd	1111111111111111b
+lab1:	$q 0	7 9
+	 } af' hl p
+m1ix	e1
+lab16:	&	x'0' 07hc1
+		k1 257	n1##
+lab12:( ; 128	1	srl
+lab17:_y $q	03h
+set	,	hle c2 "a""b"
+ e1
+	 >! @
+	rnz rextp
+e2 ; fwd d1 ifidn	e1
+	 ld 080hk1
+		"a""b"e3##401q k1
+k1 mvi	.sfcond alongname1
+lab11:	177777q
+		7 d2 (hl) $set	e3##
+	c1	$q i dseg
+d2	( af' @z in e
+		10
+d1xra	d1 255
+	setnop [
+lab2:	org	m1 acpe 1000000000000000b 400o
+k1 %	+ s1 set
+	 12q	\00h	n3	3q
+ ,+:	a
+ p1$ 1
+		rz
+	 k2	iniralongname1 :
+lab0: dad % e3## , 111b
+ ~127	alongname2k1 *.cref
+e3## $q bc	145o
+	end
+=== F 
+ d1k1
+d2set .pass2 cmc
+	 ix3q	,	ana	0100hrla
+undef01h	lddr ei
+	 ^extrnifidn nzc1
+		cp # 00h _y n2
+	 alongname2 c1	x'7f' \ ind
+lab6:	n1	9~ h
+	 # c2
+d1equ
+		e1 ] ?x
+lab8:	if2\	x'1'
+	 hl
+fwd	8 $ %
+lab8:x'7' c1400qim
+	 k1?x e	}alongname2
+lab3: / cmpz e1
+lab3: % a.b
+cz e3## &	@z
+lab4:	$q org	128	ped
+		* n3	?
+	 :	title b'a'
+	x'100'rlc2o 1111111b
+	psw256	d2rlc
+	 setd1257 fwd
+	rrc; anae1
+		rlc 2
+lab4:45701001b af' bc
+lab0: de
+d1 285	x'100' > ]
+m1 32767k2
+ x'3'
+	d2 .c2 .tfcond xri
+undef	?200q	32767 { e3##
+		res pe 0101h 03h
+ x'ff' ifdef ~add alongname1
+p1	n2 n2k110
+lab12:	. ?	?x	c1
+ 65535 d {	n2
+p103h	c1x'7f' af' 255	65535
+	end
+=== F /Z
+		e3## ,= rrca _y	{
+ 32768 12o e2 10c2128
+		256 r128undefalongname1 400q
+	 "67653o1	pe
+lab6: *
+	1287
+ x'7fff'0a4h	and 1000000000000000b
+lab11: 2o	<cm
+	$ 0 36162 e1 ^2
+k1 hl
+d1,$q
+	 10bin
+c2 title	232768
+ af' e	cp
+a.b mhl	/	.dephase
+	sui k1 1jz &	$q
+		1001b .xall extjm
+	 d1iy	z
+	 k1ife retn `	ds	:
+lab9: s1	0 .lall defb	e |
+lab11: c1	ral 1
+		fwd	fwdn1## *alongname1	hl
+	 in ] fwd
+	 ;
+lab19: r	_y	n207fh a call
+ $l
+	 e2 0101h
+sta rnz	a.b257
+lab9:fwd 65535s1 x'80'	hl
+ <
+	 7byte	d1	rim 177777o
+lab16:128 02h	hl
+lab9:m e2 neg x'9'b
+undef@z'
+		- rst `
+$200q	e3##
+ 401q	rra
+e1 k1	n17*defb c2
+c232768
+		09e6h nc	p1 jm n3
+	end
+=== F /O
+e3##)	a 1
+undef	32768	rr0 alongname2	a
+lab19:bit-7 $q
+lab2:	c2sui	k1 |
+lab4:c1sp # _y
+	 db ] 10 c2 377o
+	`psw n2	n2	e2
+lab19: " c1 be1
+	 ?x%1111111111111111b 7o \ '
+	 *	'	nz 1000000000000000b n2257
+	 37810 x'8d' sui # add
+ >	128 m1	alongname1
+e1psw10bc1	d	256 n2
+		22736 p1 cpi p1
+ 1000b
+ hl,e3## 256	subttl
+lab17:af'[
+	 256
+	 nc	p1	hladi >	nz
+rpo1111111b - + d1
+lab9: exitm
+ $ psw/	hl xor
+		128	*
+lab12:	~rrc a call ret
+lab3: 3_y c1 d1 ori	,
+		@z ` ( cmc	x'9'
+s1	org	subttl
+lab0: 256 ? 0101h	32768 stax
+fwd?	cm	d2
+		mvi
+lab11:	rlca d2 0o	.list !
+	 po '
+		cp x'a'
+k2 po #
+	 ,
+		a d2	e3##
+	 0q,	c2 \ if1 d1
+ 7	alongname2	~ 7q "a""b"
+		c	de rlc
+	 (	m	if2	7 po
+	end

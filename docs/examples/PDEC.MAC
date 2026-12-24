@@ -1,0 +1,20 @@
+	TITLE	PDEC - DECIMAL OUTPUT
+; Print the number in HL in decimal.
+PDEC::	LXI	D,-10
+	LXI	B,-1
+DIVIDE:	INX	B		;BC = HL / 10
+	DAD	D
+	JC	DIVIDE
+	LXI	D,10
+	DAD	D		;HL = remainder
+	MOV	A,L
+	ADI	'0'
+	PUSH	PSW
+	MOV	H,B
+	MOV	L,C
+	MOV	A,H
+	ORA	L
+	CNZ	PDEC		;leading digits first
+	POP	PSW
+	JMP	PCHAR##
+	END

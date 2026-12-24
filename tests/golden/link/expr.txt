@@ -1,0 +1,198 @@
+--- E1.MAC
+	extrn	x,y,z
+	public	p1,p2
+p1:	dw	x+y,x-y,x*y,x/y,x mod y
+	db	low x,high y,low(x+3),high(y*2)
+	dw	not x,-x,x+4,y-4,x+p1,p1-x,d1+x,(x+1)*(y-2)
+	lxi	h,x+p2
+	mvi	a,low(p2+y)
+	dseg
+d1:	dw	x+d1,p1,d1,x+2,x-2,z
+	db	high(d1+y)
+	cseg
+p2:	dw	z+1,z-1,p2,d1
+	common	/com/
+c1:	dw	c1+x,p2,x+1
+	dw	c1,z
+	end
+--- E2.MAC
+	public	x,y,z
+x	equ	1234h
+y:	dw	z
+	dseg
+	dw	y
+z:	dw	y+1
+	common	/com/
+	dw	y,z+5
+	ds	10
+	end
+--- E3.MAC
+	public	x,y,z
+x	equ	0
+y	equ	0
+z	equ	0ffffh
+	end
+--- S1.REL
+2 STAK
+4 A 08
+bytes 00 00
+14 A 0000
+15
+--- S2.REL
+4 A 0c
+14 A 0000
+15
+--- S3.REL
+2 STAK
+bytes 01 02 03
+4 C 00 05 00
+4 A 01
+bytes 00
+4 C 00 34 12
+14 A 0000
+15
+--- S4.REL
+2 STAK
+10 A 0004
+13 P 0006
+4 C 02 02 00
+4 A 03
+4 C 01 01 00
+4 A 08
+4 A 02
+bytes 00 00
+4 C 00 05 00
+4 A 0a
+4 A 01
+bytes 00
+14 A 0000
+15
+--- S5.REL
+2 STAK
+13 P 0006
+4 C 00 07 00
+4 C 00 00 00
+4 A 0a
+4 A 02
+bytes 00 00
+4 C 00 07 00
+4 C 00 00 00
+4 A 0b
+4 A 02
+bytes 00 00
+4 C 00 07 00
+4 C 00 02 00
+4 A 0f
+4 A 02
+14 A 0000
+15
+--- S6.REL
+2 STAK
+13 P 0006
+4 C 00 07 00
+4 C 00 03 00
+4 A 0b
+4 A 02
+bytes 00 00
+4 C 00 07 00
+4 A 06
+4 A 05
+4 A 02
+bytes 00 00
+4 C 00 34 12
+4 A 04
+4 A 02
+bytes 00 00
+14 A 0000
+15
+--- X1.REL
+4 X
+14 A 0000
+15
+--- F1.REL
+2 FIX
+bytes 00 00 01 00
+word P 0000
+word P 0002
+12 P 0004
+13 P 0008
+14 A 0000
+15
+--- F2.REL
+2 FIX
+10 A 0004
+11 D 0000
+bytes 00 00 11 22
+11 P 0000
+word P 0000
+11 P 0000
+bytes 12 34
+word D 0002
+13 P 0006
+14 P 0001
+15
+--- M1.REL
+2 MULT
+3 NOLIB
+7 P 0000 AA
+7 P 0001 AA
+7 D 0001 SEVENAB
+7 P 0001 a#b
+bytes 00
+13 P 0004
+14 A 0000
+15
+--- M2.REL
+2 HASH
+7 P 0000 #ONE
+7 P 0001 #TWO
+6 A 0000 AA
+13 P 0004
+14 A 0000
+15
+--- T1.REL
+2 TRUNC
+bytes 01 02 03
+--- N1.REL
+2 NEG
+1 NOCOM
+14 A 0000
+15
+--- O1.REL
+2 OVER
+bytes c9
+11 P ffff
+word P fff0
+14 A 0000
+15
+$ L80 E1,E2,O/N/Y/E
+$ L80 E2,E1,O/N/Y/E
+$ L80 E1,E3,O/N/Y/E
+$ L80 E3,E1,O/N/X/E
+$ L80 E1/M
+$ L80 E1,O/N/E
+$ L80 /P:200,/D:100,E1,E2,O/N/X/Y/E
+$ L80 /P:200,/D:1000,E2,E1,O/N/X/Y/E
+$ L80 S1,O/N/E
+$ L80 S2,O/N/E
+$ L80 S3,O/N/E
+$ L80 S4,O/N/E
+$ L80 /D:300,S4,O/N/E
+$ L80 S5,O/N/E
+$ L80 S6,O/N/E
+$ L80 X1,O/N/E
+$ L80 F1,O/N/E
+$ L80 /P:1000,/D:1200,F1,O/N/E
+$ L80 F2,O/N/E
+$ L80 /O,F2,O/N/E
+$ L80 /P:1000,/D:1200,F2,F1,O/N/E
+$ L80 M1,O/N/Y/E
+$ L80 M1/M
+$ L80 M2,M1/M
+$ L80 M2,M1,S4,O/N/Y/E
+$ L80 T1,O/N/E
+$ L80 T1/S,O/N/E
+$ L80 N1,O/N/E
+$ L80 O1,O/N/E
+$7006 L80 E1,E2,F2,O/N/Y/E
+$3506 L80 E1,E2,O/N/Y/E

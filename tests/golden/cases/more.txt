@@ -1,0 +1,1607 @@
+=== DOLLAR
+$eject
+*eject
+$ title('x')
+$	title('Sub y')
+*title('z')
+$include	NONE
+$5
+*
+$
+$foo
+* comment
+$: nop
+$a:	nop
+*a	equ	5
+$macro
+$ $
+$LLLLLLLLLLLLLLLLLL
+$ LLLLLLLLLLLLLLLLLL
+	dw	$a
+	end
+=== DOLLAR2 /Z
+$title('one)
+$title(x)
+$title('a'b)
+$title('tttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttttt')
+	page
+$set
+$ set	5
+	end
+=== SHIFT
+	extrn	e
+c:	dw	8 shr 1,1 shl 15,1 shl 16,8000h shr 15,8000h shr 16,1 shl -1,5 shr 0,c shr 1,e shl 1,1 shr c
+	end
+=== QUOTES
+	dw	'''','''a','a''','a''b','''''','abc
+	dw	'a'b,"''","""",'''
+	mvi	a,''''
+	dc	'it''s',"q"""
+	db	''''
+	db	'''',''''''
+	db	'ab''
+	dc	'ab
+	dc	''
+	end
+=== BYTES
+	byte	ext	x1
+	byte	extrn	x2,x3
+	byte	external x4
+	byte	x5
+	byte
+	byte	5
+	byte	public x6
+	mvi	a,x1
+	db	x2,x3+1
+	dw	x4
+	end
+=== XCREF /C
+	.xcref
+n1:	nop
+	.cref
+n2:	nop
+	.xcref	n1,n2
+	jmp	n1
+	jmp	n2
+	.xcref	n3
+	.xcref	n1,5
+	.xcref	n1,
+m	macro
+	endm
+	.xcref	m
+	m
+	.z80
+	jp	n1
+	ld	a,n2
+	end
+=== MODES
+	.z80
+	ld	a,5
+	set	1,a
+x	defl	3
+x	aset	4
+	.8080
+	mvi	a,5
+x	set	5
+	set	1
+	cpi	5
+	.z80
+	cpi
+	jp	x
+	cp	5
+	.8080
+	jp	x
+	cp	5
+	end
+=== OPERAND
+	db	add b,adi 5,adi,mov a,mov,jmp,(jmp),(jmp 5),call x,rst 1,rst,inr m,dcx sp,pop psw,push,ldax b,stax,nop,(lxi),lxi,lxi sp,in,out 5
+	db	(mvi a),mvi m,(add),add 9,ret,cma x
+	dw	cma,(nop),add b,mov m a
+	end
+=== LISTS
+	public	a1
+	extrn
+	extrn	5,x
+	extrn	x,,y
+	public	a1 a2
+a1:	nop
+a2:	nop
+	.request
+	.request	a,
+	.request	abcdefghij
+	name
+	name	('a
+	name	('ab'
+	title
+	subttl
+	.radix
+	page	-1
+	page	x
+	end
+=== CONDS
+	if
+	nop
+	endif
+	if	5,
+	nop
+	endif
+	ifb
+	nop
+	endif
+	ifb	<
+	nop
+	endif
+	ifidn	<a>
+	nop
+	endif
+	ifidn	<a>,
+	nop
+	endif
+	ifidn	<a>,<A>
+	nop
+	endif
+	ifidn	a,a
+	nop
+	endif
+	ifidn	<a><a>
+	nop
+	endif
+	ifdif	<a b>,<a  b>
+	nop
+	endif
+	ifdef	5
+	nop
+	endif
+	ifdef	q r
+	nop
+	endif
+	ifndef
+	nop
+	endif
+	end
+=== IFDEEP
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	0
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	0
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	0
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	0
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	0
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	0
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	0
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	1
+	if	0
+	if	1
+	if	1
+	if	1
+	if	1
+	else
+	db	0
+	endif
+	else
+	db	1
+	endif
+	else
+	db	2
+	endif
+	else
+	db	3
+	endif
+	else
+	db	4
+	endif
+	else
+	db	5
+	endif
+	else
+	db	6
+	endif
+	else
+	db	7
+	endif
+	else
+	db	8
+	endif
+	else
+	db	9
+	endif
+	else
+	db	10
+	endif
+	else
+	db	11
+	endif
+	else
+	db	12
+	endif
+	else
+	db	13
+	endif
+	else
+	db	14
+	endif
+	else
+	db	15
+	endif
+	else
+	db	16
+	endif
+	else
+	db	17
+	endif
+	else
+	db	18
+	endif
+	else
+	db	19
+	endif
+	else
+	db	20
+	endif
+	else
+	db	21
+	endif
+	else
+	db	22
+	endif
+	else
+	db	23
+	endif
+	else
+	db	24
+	endif
+	else
+	db	25
+	endif
+	else
+	db	26
+	endif
+	else
+	db	27
+	endif
+	else
+	db	28
+	endif
+	else
+	db	29
+	endif
+	else
+	db	30
+	endif
+	else
+	db	31
+	endif
+	else
+	db	32
+	endif
+	else
+	db	33
+	endif
+	else
+	db	34
+	endif
+	else
+	db	35
+	endif
+	else
+	db	36
+	endif
+	else
+	db	37
+	endif
+	else
+	db	38
+	endif
+	else
+	db	39
+	endif
+	else
+	db	40
+	endif
+	else
+	db	41
+	endif
+	else
+	db	42
+	endif
+	else
+	db	43
+	endif
+	else
+	db	44
+	endif
+	else
+	db	45
+	endif
+	else
+	db	46
+	endif
+	else
+	db	47
+	endif
+	else
+	db	48
+	endif
+	else
+	db	49
+	endif
+	else
+	db	50
+	endif
+	else
+	db	51
+	endif
+	else
+	db	52
+	endif
+	else
+	db	53
+	endif
+	else
+	db	54
+	endif
+	else
+	db	55
+	endif
+	else
+	db	56
+	endif
+	else
+	db	57
+	endif
+	else
+	db	58
+	endif
+	else
+	db	59
+	endif
+	nop
+	end
+=== COMM
+	.comment
+	nop
+	.comment	 
+	nop
+	.comment	xabcx nop
+	.comment	;abc
+def; ghi
+	nop
+	end
+=== SYMS
+s000:	db	0 and 255
+s219:	db	1 and 255
+s438:	db	2 and 255
+s657:	db	3 and 255
+s176:	db	4 and 255
+s395:	db	5 and 255
+s614:	db	6 and 255
+s133:	db	7 and 255
+s352:	db	8 and 255
+s571:	db	9 and 255
+s090:	db	10 and 255
+s309:	db	11 and 255
+s528:	db	12 and 255
+s047:	db	13 and 255
+s266:	db	14 and 255
+s485:	db	15 and 255
+s004:	db	16 and 255
+s223:	db	17 and 255
+s442:	db	18 and 255
+s661:	db	19 and 255
+s180:	db	20 and 255
+s399:	db	21 and 255
+s618:	db	22 and 255
+s137:	db	23 and 255
+s356:	db	24 and 255
+s575:	db	25 and 255
+s094:	db	26 and 255
+s313:	db	27 and 255
+s532:	db	28 and 255
+s051:	db	29 and 255
+s270:	db	30 and 255
+s489:	db	31 and 255
+s008:	db	32 and 255
+s227:	db	33 and 255
+s446:	db	34 and 255
+s665:	db	35 and 255
+s184:	db	36 and 255
+s403:	db	37 and 255
+s622:	db	38 and 255
+s141:	db	39 and 255
+s360:	db	40 and 255
+s579:	db	41 and 255
+s098:	db	42 and 255
+s317:	db	43 and 255
+s536:	db	44 and 255
+s055:	db	45 and 255
+s274:	db	46 and 255
+s493:	db	47 and 255
+s012:	db	48 and 255
+s231:	db	49 and 255
+s450:	db	50 and 255
+s669:	db	51 and 255
+s188:	db	52 and 255
+s407:	db	53 and 255
+s626:	db	54 and 255
+s145:	db	55 and 255
+s364:	db	56 and 255
+s583:	db	57 and 255
+s102:	db	58 and 255
+s321:	db	59 and 255
+s540:	db	60 and 255
+s059:	db	61 and 255
+s278:	db	62 and 255
+s497:	db	63 and 255
+s016:	db	64 and 255
+s235:	db	65 and 255
+s454:	db	66 and 255
+s673:	db	67 and 255
+s192:	db	68 and 255
+s411:	db	69 and 255
+s630:	db	70 and 255
+s149:	db	71 and 255
+s368:	db	72 and 255
+s587:	db	73 and 255
+s106:	db	74 and 255
+s325:	db	75 and 255
+s544:	db	76 and 255
+s063:	db	77 and 255
+s282:	db	78 and 255
+s501:	db	79 and 255
+s020:	db	80 and 255
+s239:	db	81 and 255
+s458:	db	82 and 255
+s677:	db	83 and 255
+s196:	db	84 and 255
+s415:	db	85 and 255
+s634:	db	86 and 255
+s153:	db	87 and 255
+s372:	db	88 and 255
+s591:	db	89 and 255
+s110:	db	90 and 255
+s329:	db	91 and 255
+s548:	db	92 and 255
+s067:	db	93 and 255
+s286:	db	94 and 255
+s505:	db	95 and 255
+s024:	db	96 and 255
+s243:	db	97 and 255
+s462:	db	98 and 255
+s681:	db	99 and 255
+s200:	db	100 and 255
+s419:	db	101 and 255
+s638:	db	102 and 255
+s157:	db	103 and 255
+s376:	db	104 and 255
+s595:	db	105 and 255
+s114:	db	106 and 255
+s333:	db	107 and 255
+s552:	db	108 and 255
+s071:	db	109 and 255
+s290:	db	110 and 255
+s509:	db	111 and 255
+s028:	db	112 and 255
+s247:	db	113 and 255
+s466:	db	114 and 255
+s685:	db	115 and 255
+s204:	db	116 and 255
+s423:	db	117 and 255
+s642:	db	118 and 255
+s161:	db	119 and 255
+s380:	db	120 and 255
+s599:	db	121 and 255
+s118:	db	122 and 255
+s337:	db	123 and 255
+s556:	db	124 and 255
+s075:	db	125 and 255
+s294:	db	126 and 255
+s513:	db	127 and 255
+s032:	db	128 and 255
+s251:	db	129 and 255
+s470:	db	130 and 255
+s689:	db	131 and 255
+s208:	db	132 and 255
+s427:	db	133 and 255
+s646:	db	134 and 255
+s165:	db	135 and 255
+s384:	db	136 and 255
+s603:	db	137 and 255
+s122:	db	138 and 255
+s341:	db	139 and 255
+s560:	db	140 and 255
+s079:	db	141 and 255
+s298:	db	142 and 255
+s517:	db	143 and 255
+s036:	db	144 and 255
+s255:	db	145 and 255
+s474:	db	146 and 255
+s693:	db	147 and 255
+s212:	db	148 and 255
+s431:	db	149 and 255
+s650:	db	150 and 255
+s169:	db	151 and 255
+s388:	db	152 and 255
+s607:	db	153 and 255
+s126:	db	154 and 255
+s345:	db	155 and 255
+s564:	db	156 and 255
+s083:	db	157 and 255
+s302:	db	158 and 255
+s521:	db	159 and 255
+s040:	db	160 and 255
+s259:	db	161 and 255
+s478:	db	162 and 255
+s697:	db	163 and 255
+s216:	db	164 and 255
+s435:	db	165 and 255
+s654:	db	166 and 255
+s173:	db	167 and 255
+s392:	db	168 and 255
+s611:	db	169 and 255
+s130:	db	170 and 255
+s349:	db	171 and 255
+s568:	db	172 and 255
+s087:	db	173 and 255
+s306:	db	174 and 255
+s525:	db	175 and 255
+s044:	db	176 and 255
+s263:	db	177 and 255
+s482:	db	178 and 255
+s001:	db	179 and 255
+s220:	db	180 and 255
+s439:	db	181 and 255
+s658:	db	182 and 255
+s177:	db	183 and 255
+s396:	db	184 and 255
+s615:	db	185 and 255
+s134:	db	186 and 255
+s353:	db	187 and 255
+s572:	db	188 and 255
+s091:	db	189 and 255
+s310:	db	190 and 255
+s529:	db	191 and 255
+s048:	db	192 and 255
+s267:	db	193 and 255
+s486:	db	194 and 255
+s005:	db	195 and 255
+s224:	db	196 and 255
+s443:	db	197 and 255
+s662:	db	198 and 255
+s181:	db	199 and 255
+s400:	db	200 and 255
+s619:	db	201 and 255
+s138:	db	202 and 255
+s357:	db	203 and 255
+s576:	db	204 and 255
+s095:	db	205 and 255
+s314:	db	206 and 255
+s533:	db	207 and 255
+s052:	db	208 and 255
+s271:	db	209 and 255
+s490:	db	210 and 255
+s009:	db	211 and 255
+s228:	db	212 and 255
+s447:	db	213 and 255
+s666:	db	214 and 255
+s185:	db	215 and 255
+s404:	db	216 and 255
+s623:	db	217 and 255
+s142:	db	218 and 255
+s361:	db	219 and 255
+s580:	db	220 and 255
+s099:	db	221 and 255
+s318:	db	222 and 255
+s537:	db	223 and 255
+s056:	db	224 and 255
+s275:	db	225 and 255
+s494:	db	226 and 255
+s013:	db	227 and 255
+s232:	db	228 and 255
+s451:	db	229 and 255
+s670:	db	230 and 255
+s189:	db	231 and 255
+s408:	db	232 and 255
+s627:	db	233 and 255
+s146:	db	234 and 255
+s365:	db	235 and 255
+s584:	db	236 and 255
+s103:	db	237 and 255
+s322:	db	238 and 255
+s541:	db	239 and 255
+s060:	db	240 and 255
+s279:	db	241 and 255
+s498:	db	242 and 255
+s017:	db	243 and 255
+s236:	db	244 and 255
+s455:	db	245 and 255
+s674:	db	246 and 255
+s193:	db	247 and 255
+s412:	db	248 and 255
+s631:	db	249 and 255
+s150:	db	250 and 255
+s369:	db	251 and 255
+s588:	db	252 and 255
+s107:	db	253 and 255
+s326:	db	254 and 255
+s545:	db	255 and 255
+s064:	db	256 and 255
+s283:	db	257 and 255
+s502:	db	258 and 255
+s021:	db	259 and 255
+s240:	db	260 and 255
+s459:	db	261 and 255
+s678:	db	262 and 255
+s197:	db	263 and 255
+s416:	db	264 and 255
+s635:	db	265 and 255
+s154:	db	266 and 255
+s373:	db	267 and 255
+s592:	db	268 and 255
+s111:	db	269 and 255
+s330:	db	270 and 255
+s549:	db	271 and 255
+s068:	db	272 and 255
+s287:	db	273 and 255
+s506:	db	274 and 255
+s025:	db	275 and 255
+s244:	db	276 and 255
+s463:	db	277 and 255
+s682:	db	278 and 255
+s201:	db	279 and 255
+s420:	db	280 and 255
+s639:	db	281 and 255
+s158:	db	282 and 255
+s377:	db	283 and 255
+s596:	db	284 and 255
+s115:	db	285 and 255
+s334:	db	286 and 255
+s553:	db	287 and 255
+s072:	db	288 and 255
+s291:	db	289 and 255
+s510:	db	290 and 255
+s029:	db	291 and 255
+s248:	db	292 and 255
+s467:	db	293 and 255
+s686:	db	294 and 255
+s205:	db	295 and 255
+s424:	db	296 and 255
+s643:	db	297 and 255
+s162:	db	298 and 255
+s381:	db	299 and 255
+s600:	db	300 and 255
+s119:	db	301 and 255
+s338:	db	302 and 255
+s557:	db	303 and 255
+s076:	db	304 and 255
+s295:	db	305 and 255
+s514:	db	306 and 255
+s033:	db	307 and 255
+s252:	db	308 and 255
+s471:	db	309 and 255
+s690:	db	310 and 255
+s209:	db	311 and 255
+s428:	db	312 and 255
+s647:	db	313 and 255
+s166:	db	314 and 255
+s385:	db	315 and 255
+s604:	db	316 and 255
+s123:	db	317 and 255
+s342:	db	318 and 255
+s561:	db	319 and 255
+s080:	db	320 and 255
+s299:	db	321 and 255
+s518:	db	322 and 255
+s037:	db	323 and 255
+s256:	db	324 and 255
+s475:	db	325 and 255
+s694:	db	326 and 255
+s213:	db	327 and 255
+s432:	db	328 and 255
+s651:	db	329 and 255
+s170:	db	330 and 255
+s389:	db	331 and 255
+s608:	db	332 and 255
+s127:	db	333 and 255
+s346:	db	334 and 255
+s565:	db	335 and 255
+s084:	db	336 and 255
+s303:	db	337 and 255
+s522:	db	338 and 255
+s041:	db	339 and 255
+s260:	db	340 and 255
+s479:	db	341 and 255
+s698:	db	342 and 255
+s217:	db	343 and 255
+s436:	db	344 and 255
+s655:	db	345 and 255
+s174:	db	346 and 255
+s393:	db	347 and 255
+s612:	db	348 and 255
+s131:	db	349 and 255
+s350:	db	350 and 255
+s569:	db	351 and 255
+s088:	db	352 and 255
+s307:	db	353 and 255
+s526:	db	354 and 255
+s045:	db	355 and 255
+s264:	db	356 and 255
+s483:	db	357 and 255
+s002:	db	358 and 255
+s221:	db	359 and 255
+s440:	db	360 and 255
+s659:	db	361 and 255
+s178:	db	362 and 255
+s397:	db	363 and 255
+s616:	db	364 and 255
+s135:	db	365 and 255
+s354:	db	366 and 255
+s573:	db	367 and 255
+s092:	db	368 and 255
+s311:	db	369 and 255
+s530:	db	370 and 255
+s049:	db	371 and 255
+s268:	db	372 and 255
+s487:	db	373 and 255
+s006:	db	374 and 255
+s225:	db	375 and 255
+s444:	db	376 and 255
+s663:	db	377 and 255
+s182:	db	378 and 255
+s401:	db	379 and 255
+s620:	db	380 and 255
+s139:	db	381 and 255
+s358:	db	382 and 255
+s577:	db	383 and 255
+s096:	db	384 and 255
+s315:	db	385 and 255
+s534:	db	386 and 255
+s053:	db	387 and 255
+s272:	db	388 and 255
+s491:	db	389 and 255
+s010:	db	390 and 255
+s229:	db	391 and 255
+s448:	db	392 and 255
+s667:	db	393 and 255
+s186:	db	394 and 255
+s405:	db	395 and 255
+s624:	db	396 and 255
+s143:	db	397 and 255
+s362:	db	398 and 255
+s581:	db	399 and 255
+s100:	db	400 and 255
+s319:	db	401 and 255
+s538:	db	402 and 255
+s057:	db	403 and 255
+s276:	db	404 and 255
+s495:	db	405 and 255
+s014:	db	406 and 255
+s233:	db	407 and 255
+s452:	db	408 and 255
+s671:	db	409 and 255
+s190:	db	410 and 255
+s409:	db	411 and 255
+s628:	db	412 and 255
+s147:	db	413 and 255
+s366:	db	414 and 255
+s585:	db	415 and 255
+s104:	db	416 and 255
+s323:	db	417 and 255
+s542:	db	418 and 255
+s061:	db	419 and 255
+s280:	db	420 and 255
+s499:	db	421 and 255
+s018:	db	422 and 255
+s237:	db	423 and 255
+s456:	db	424 and 255
+s675:	db	425 and 255
+s194:	db	426 and 255
+s413:	db	427 and 255
+s632:	db	428 and 255
+s151:	db	429 and 255
+s370:	db	430 and 255
+s589:	db	431 and 255
+s108:	db	432 and 255
+s327:	db	433 and 255
+s546:	db	434 and 255
+s065:	db	435 and 255
+s284:	db	436 and 255
+s503:	db	437 and 255
+s022:	db	438 and 255
+s241:	db	439 and 255
+s460:	db	440 and 255
+s679:	db	441 and 255
+s198:	db	442 and 255
+s417:	db	443 and 255
+s636:	db	444 and 255
+s155:	db	445 and 255
+s374:	db	446 and 255
+s593:	db	447 and 255
+s112:	db	448 and 255
+s331:	db	449 and 255
+s550:	db	450 and 255
+s069:	db	451 and 255
+s288:	db	452 and 255
+s507:	db	453 and 255
+s026:	db	454 and 255
+s245:	db	455 and 255
+s464:	db	456 and 255
+s683:	db	457 and 255
+s202:	db	458 and 255
+s421:	db	459 and 255
+s640:	db	460 and 255
+s159:	db	461 and 255
+s378:	db	462 and 255
+s597:	db	463 and 255
+s116:	db	464 and 255
+s335:	db	465 and 255
+s554:	db	466 and 255
+s073:	db	467 and 255
+s292:	db	468 and 255
+s511:	db	469 and 255
+s030:	db	470 and 255
+s249:	db	471 and 255
+s468:	db	472 and 255
+s687:	db	473 and 255
+s206:	db	474 and 255
+s425:	db	475 and 255
+s644:	db	476 and 255
+s163:	db	477 and 255
+s382:	db	478 and 255
+s601:	db	479 and 255
+s120:	db	480 and 255
+s339:	db	481 and 255
+s558:	db	482 and 255
+s077:	db	483 and 255
+s296:	db	484 and 255
+s515:	db	485 and 255
+s034:	db	486 and 255
+s253:	db	487 and 255
+s472:	db	488 and 255
+s691:	db	489 and 255
+s210:	db	490 and 255
+s429:	db	491 and 255
+s648:	db	492 and 255
+s167:	db	493 and 255
+s386:	db	494 and 255
+s605:	db	495 and 255
+s124:	db	496 and 255
+s343:	db	497 and 255
+s562:	db	498 and 255
+s081:	db	499 and 255
+s300:	db	500 and 255
+s519:	db	501 and 255
+s038:	db	502 and 255
+s257:	db	503 and 255
+s476:	db	504 and 255
+s695:	db	505 and 255
+s214:	db	506 and 255
+s433:	db	507 and 255
+s652:	db	508 and 255
+s171:	db	509 and 255
+s390:	db	510 and 255
+s609:	db	511 and 255
+s128:	db	512 and 255
+s347:	db	513 and 255
+s566:	db	514 and 255
+s085:	db	515 and 255
+s304:	db	516 and 255
+s523:	db	517 and 255
+s042:	db	518 and 255
+s261:	db	519 and 255
+s480:	db	520 and 255
+s699:	db	521 and 255
+s218:	db	522 and 255
+s437:	db	523 and 255
+s656:	db	524 and 255
+s175:	db	525 and 255
+s394:	db	526 and 255
+s613:	db	527 and 255
+s132:	db	528 and 255
+s351:	db	529 and 255
+s570:	db	530 and 255
+s089:	db	531 and 255
+s308:	db	532 and 255
+s527:	db	533 and 255
+s046:	db	534 and 255
+s265:	db	535 and 255
+s484:	db	536 and 255
+s003:	db	537 and 255
+s222:	db	538 and 255
+s441:	db	539 and 255
+s660:	db	540 and 255
+s179:	db	541 and 255
+s398:	db	542 and 255
+s617:	db	543 and 255
+s136:	db	544 and 255
+s355:	db	545 and 255
+s574:	db	546 and 255
+s093:	db	547 and 255
+s312:	db	548 and 255
+s531:	db	549 and 255
+s050:	db	550 and 255
+s269:	db	551 and 255
+s488:	db	552 and 255
+s007:	db	553 and 255
+s226:	db	554 and 255
+s445:	db	555 and 255
+s664:	db	556 and 255
+s183:	db	557 and 255
+s402:	db	558 and 255
+s621:	db	559 and 255
+s140:	db	560 and 255
+s359:	db	561 and 255
+s578:	db	562 and 255
+s097:	db	563 and 255
+s316:	db	564 and 255
+s535:	db	565 and 255
+s054:	db	566 and 255
+s273:	db	567 and 255
+s492:	db	568 and 255
+s011:	db	569 and 255
+s230:	db	570 and 255
+s449:	db	571 and 255
+s668:	db	572 and 255
+s187:	db	573 and 255
+s406:	db	574 and 255
+s625:	db	575 and 255
+s144:	db	576 and 255
+s363:	db	577 and 255
+s582:	db	578 and 255
+s101:	db	579 and 255
+s320:	db	580 and 255
+s539:	db	581 and 255
+s058:	db	582 and 255
+s277:	db	583 and 255
+s496:	db	584 and 255
+s015:	db	585 and 255
+s234:	db	586 and 255
+s453:	db	587 and 255
+s672:	db	588 and 255
+s191:	db	589 and 255
+s410:	db	590 and 255
+s629:	db	591 and 255
+s148:	db	592 and 255
+s367:	db	593 and 255
+s586:	db	594 and 255
+s105:	db	595 and 255
+s324:	db	596 and 255
+s543:	db	597 and 255
+s062:	db	598 and 255
+s281:	db	599 and 255
+s500:	db	600 and 255
+s019:	db	601 and 255
+s238:	db	602 and 255
+s457:	db	603 and 255
+s676:	db	604 and 255
+s195:	db	605 and 255
+s414:	db	606 and 255
+s633:	db	607 and 255
+s152:	db	608 and 255
+s371:	db	609 and 255
+s590:	db	610 and 255
+s109:	db	611 and 255
+s328:	db	612 and 255
+s547:	db	613 and 255
+s066:	db	614 and 255
+s285:	db	615 and 255
+s504:	db	616 and 255
+s023:	db	617 and 255
+s242:	db	618 and 255
+s461:	db	619 and 255
+s680:	db	620 and 255
+s199:	db	621 and 255
+s418:	db	622 and 255
+s637:	db	623 and 255
+s156:	db	624 and 255
+s375:	db	625 and 255
+s594:	db	626 and 255
+s113:	db	627 and 255
+s332:	db	628 and 255
+s551:	db	629 and 255
+s070:	db	630 and 255
+s289:	db	631 and 255
+s508:	db	632 and 255
+s027:	db	633 and 255
+s246:	db	634 and 255
+s465:	db	635 and 255
+s684:	db	636 and 255
+s203:	db	637 and 255
+s422:	db	638 and 255
+s641:	db	639 and 255
+s160:	db	640 and 255
+s379:	db	641 and 255
+s598:	db	642 and 255
+s117:	db	643 and 255
+s336:	db	644 and 255
+s555:	db	645 and 255
+s074:	db	646 and 255
+s293:	db	647 and 255
+s512:	db	648 and 255
+s031:	db	649 and 255
+s250:	db	650 and 255
+s469:	db	651 and 255
+s688:	db	652 and 255
+s207:	db	653 and 255
+s426:	db	654 and 255
+s645:	db	655 and 255
+s164:	db	656 and 255
+s383:	db	657 and 255
+s602:	db	658 and 255
+s121:	db	659 and 255
+s340:	db	660 and 255
+s559:	db	661 and 255
+s078:	db	662 and 255
+s297:	db	663 and 255
+s516:	db	664 and 255
+s035:	db	665 and 255
+s254:	db	666 and 255
+s473:	db	667 and 255
+s692:	db	668 and 255
+s211:	db	669 and 255
+s430:	db	670 and 255
+s649:	db	671 and 255
+s168:	db	672 and 255
+s387:	db	673 and 255
+s606:	db	674 and 255
+s125:	db	675 and 255
+s344:	db	676 and 255
+s563:	db	677 and 255
+s082:	db	678 and 255
+s301:	db	679 and 255
+s520:	db	680 and 255
+s039:	db	681 and 255
+s258:	db	682 and 255
+s477:	db	683 and 255
+s696:	db	684 and 255
+s215:	db	685 and 255
+s434:	db	686 and 255
+s653:	db	687 and 255
+s172:	db	688 and 255
+s391:	db	689 and 255
+s610:	db	690 and 255
+s129:	db	691 and 255
+s348:	db	692 and 255
+s567:	db	693 and 255
+s086:	db	694 and 255
+s305:	db	695 and 255
+s524:	db	696 and 255
+s043:	db	697 and 255
+s262:	db	698 and 255
+s481:	db	699 and 255
+	dw	s000
+	dw	s050
+	dw	s100
+	dw	s150
+	dw	s200
+	dw	s250
+	dw	s300
+	dw	s350
+	dw	s400
+	dw	s450
+	dw	s500
+	dw	s550
+	dw	s600
+	dw	s650
+mc0	macro
+	db	0 and 255
+	endm
+	mc0
+mc1	macro
+	db	1 and 255
+	endm
+	mc1
+mc2	macro
+	db	2 and 255
+	endm
+	mc2
+mc3	macro
+	db	3 and 255
+	endm
+	mc3
+mc4	macro
+	db	4 and 255
+	endm
+	mc4
+mc5	macro
+	db	5 and 255
+	endm
+	mc5
+mc6	macro
+	db	6 and 255
+	endm
+	mc6
+mc7	macro
+	db	7 and 255
+	endm
+	mc7
+mc8	macro
+	db	8 and 255
+	endm
+	mc8
+mc9	macro
+	db	9 and 255
+	endm
+	mc9
+mc10	macro
+	db	10 and 255
+	endm
+	mc10
+mc11	macro
+	db	11 and 255
+	endm
+	mc11
+mc12	macro
+	db	12 and 255
+	endm
+	mc12
+mc13	macro
+	db	13 and 255
+	endm
+	mc13
+mc14	macro
+	db	14 and 255
+	endm
+	mc14
+mc15	macro
+	db	15 and 255
+	endm
+	mc15
+mc16	macro
+	db	16 and 255
+	endm
+	mc16
+mc17	macro
+	db	17 and 255
+	endm
+	mc17
+mc18	macro
+	db	18 and 255
+	endm
+	mc18
+mc19	macro
+	db	19 and 255
+	endm
+	mc19
+mc20	macro
+	db	20 and 255
+	endm
+	mc20
+mc21	macro
+	db	21 and 255
+	endm
+	mc21
+mc22	macro
+	db	22 and 255
+	endm
+	mc22
+mc23	macro
+	db	23 and 255
+	endm
+	mc23
+mc24	macro
+	db	24 and 255
+	endm
+	mc24
+mc25	macro
+	db	25 and 255
+	endm
+	mc25
+mc26	macro
+	db	26 and 255
+	endm
+	mc26
+mc27	macro
+	db	27 and 255
+	endm
+	mc27
+mc28	macro
+	db	28 and 255
+	endm
+	mc28
+mc29	macro
+	db	29 and 255
+	endm
+	mc29
+mc30	macro
+	db	30 and 255
+	endm
+	mc30
+mc31	macro
+	db	31 and 255
+	endm
+	mc31
+mc32	macro
+	db	32 and 255
+	endm
+	mc32
+mc33	macro
+	db	33 and 255
+	endm
+	mc33
+mc34	macro
+	db	34 and 255
+	endm
+	mc34
+mc35	macro
+	db	35 and 255
+	endm
+	mc35
+mc36	macro
+	db	36 and 255
+	endm
+	mc36
+mc37	macro
+	db	37 and 255
+	endm
+	mc37
+mc38	macro
+	db	38 and 255
+	endm
+	mc38
+mc39	macro
+	db	39 and 255
+	endm
+	mc39
+mc40	macro
+	db	40 and 255
+	endm
+	mc40
+mc41	macro
+	db	41 and 255
+	endm
+	mc41
+mc42	macro
+	db	42 and 255
+	endm
+	mc42
+mc43	macro
+	db	43 and 255
+	endm
+	mc43
+mc44	macro
+	db	44 and 255
+	endm
+	mc44
+mc45	macro
+	db	45 and 255
+	endm
+	mc45
+mc46	macro
+	db	46 and 255
+	endm
+	mc46
+mc47	macro
+	db	47 and 255
+	endm
+	mc47
+mc48	macro
+	db	48 and 255
+	endm
+	mc48
+mc49	macro
+	db	49 and 255
+	endm
+	mc49
+mc50	macro
+	db	50 and 255
+	endm
+	mc50
+mc51	macro
+	db	51 and 255
+	endm
+	mc51
+mc52	macro
+	db	52 and 255
+	endm
+	mc52
+mc53	macro
+	db	53 and 255
+	endm
+	mc53
+mc54	macro
+	db	54 and 255
+	endm
+	mc54
+mc55	macro
+	db	55 and 255
+	endm
+	mc55
+mc56	macro
+	db	56 and 255
+	endm
+	mc56
+mc57	macro
+	db	57 and 255
+	endm
+	mc57
+mc58	macro
+	db	58 and 255
+	endm
+	mc58
+mc59	macro
+	db	59 and 255
+	endm
+	mc59
+mc60	macro
+	db	60 and 255
+	endm
+	mc60
+mc61	macro
+	db	61 and 255
+	endm
+	mc61
+mc62	macro
+	db	62 and 255
+	endm
+	mc62
+mc63	macro
+	db	63 and 255
+	endm
+	mc63
+mc64	macro
+	db	64 and 255
+	endm
+	mc64
+mc65	macro
+	db	65 and 255
+	endm
+	mc65
+mc66	macro
+	db	66 and 255
+	endm
+	mc66
+mc67	macro
+	db	67 and 255
+	endm
+	mc67
+mc68	macro
+	db	68 and 255
+	endm
+	mc68
+mc69	macro
+	db	69 and 255
+	endm
+	mc69
+mc70	macro
+	db	70 and 255
+	endm
+	mc70
+mc71	macro
+	db	71 and 255
+	endm
+	mc71
+mc72	macro
+	db	72 and 255
+	endm
+	mc72
+mc73	macro
+	db	73 and 255
+	endm
+	mc73
+mc74	macro
+	db	74 and 255
+	endm
+	mc74
+mc75	macro
+	db	75 and 255
+	endm
+	mc75
+mc76	macro
+	db	76 and 255
+	endm
+	mc76
+mc77	macro
+	db	77 and 255
+	endm
+	mc77
+mc78	macro
+	db	78 and 255
+	endm
+	mc78
+mc79	macro
+	db	79 and 255
+	endm
+	mc79
+mc80	macro
+	db	80 and 255
+	endm
+	mc80
+mc81	macro
+	db	81 and 255
+	endm
+	mc81
+mc82	macro
+	db	82 and 255
+	endm
+	mc82
+mc83	macro
+	db	83 and 255
+	endm
+	mc83
+mc84	macro
+	db	84 and 255
+	endm
+	mc84
+mc85	macro
+	db	85 and 255
+	endm
+	mc85
+mc86	macro
+	db	86 and 255
+	endm
+	mc86
+mc87	macro
+	db	87 and 255
+	endm
+	mc87
+mc88	macro
+	db	88 and 255
+	endm
+	mc88
+mc89	macro
+	db	89 and 255
+	endm
+	mc89
+mc90	macro
+	db	90 and 255
+	endm
+	mc90
+mc91	macro
+	db	91 and 255
+	endm
+	mc91
+mc92	macro
+	db	92 and 255
+	endm
+	mc92
+mc93	macro
+	db	93 and 255
+	endm
+	mc93
+mc94	macro
+	db	94 and 255
+	endm
+	mc94
+mc95	macro
+	db	95 and 255
+	endm
+	mc95
+mc96	macro
+	db	96 and 255
+	endm
+	mc96
+mc97	macro
+	db	97 and 255
+	endm
+	mc97
+mc98	macro
+	db	98 and 255
+	endm
+	mc98
+mc99	macro
+	db	99 and 255
+	endm
+	mc99
+	end	s070
+=== EMPTYP
+	.phase	100h
+	.phase
+	.dephase
+	.dephase
+	org
+	ds
+	ds	,5
+	equ
+x	equ
+x	set
+	db
+	dw
+	dw	,
+	db	,
+	db	5,
+	end	,
+=== RADIX
+	.radix	16
+	dw	10,0ffff,1b,1d,0b,0d,10d,10b,10h,10o,10q
+	.radix	12
+	dw	10,1b,1d,1a
+	.radix	8
+	dw	10,19,17,1d
+	.radix	2
+	dw	101,3,101h,12d
+	.radix	10
+	dw	65535,65536,99999,0fffffh,177777q,277777q
+	end
+=== MACMISC
+m	macro	p1,p1,
+	db	p1
+	endm
+	m	1,2
+m	macro	x
+	db	'x'
+	endm
+	m	<a,b>
+n	macro	5
+	endm
+q	macro	x y
+	db	x
+	endm
+	q	7
+	local	z
+r	macro	nop
+	nop
+	endm
+	r	cma
+mvi	macro	a,b
+	db	a,b
+	endm
+	mvi	1,2
+l:	m	5
+l2:	macro
+	endm
+	rept	0
+	foo
+	endm
+	rept	-1
+	exitm
+	endm
+	irp
+	nop
+	endm
+	irp	x
+	nop
+	endm
+	irp	x,
+	db	x
+	endm
+	irp	x y
+	nop
+	endm
+	irpc	x
+	endm
+	end

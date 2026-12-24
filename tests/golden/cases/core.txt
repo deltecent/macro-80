@@ -1,0 +1,208 @@
+=== T1
+	extrn	ee
+	cseg
+c1:	dw	1
+	dseg
+d1:	dw	2
+	dw	c1+d1
+	dw	ee
+	dw	ee*2
+	dw	ee+5
+	dw	c1+ee
+	mvi	a,ee+1
+	dw	c1*2
+	dw	2*c1
+	dw	high c1
+	mvi	a,low d1
+	end	c1
+=== T2
+	public	x1
+x1:	nop
+y1:	nop
+	end
+=== T3
+	common	/blk/
+	ds	10
+b1:	dw	b1
+	common	//
+b2:	dw	b1
+	aseg
+	org	100h
+	jmp	b2
+	.phase	200h
+q:	jmp	q
+	.dephase
+	cseg
+	dc	'abc','x'
+	db	'it''s','ab''c'
+	db	''
+	name	('hello1x')
+	end
+=== E1
+	title	My Title
+	subttl	sub one
+; expressions
+a1	equ	5
+a2	equ	a1 shl 3 or 2
+a3	set	-a1
+a3	set	a3/2
+	dw	a1+a2*3-(4 mod 3), not a1, a1 xor 3, high 1234h, low 1234h
+	dw	a1 eq 5, a1 ne 5, a1 lt 6, a1 gt 6, a1 le 5, a1 ge 5
+	dw	type a1, type c1, type zz, nul , nul x
+	dw	0ffh, 101b, 17q, 17o, 99d, x'1F', 'a', 'ab', '', 'abc'
+	dw	-7/2, -7 mod 3, 7/-2, 5/0, 5 mod 0, 1/0+1
+	dw	((((1)))),(1,1),),()
+	dw	1 2, +5, -5, - -5, not not 5, 3 not 4, * 4, 4 *
+	db	1,2,3,'abc',4,'d','e''f'
+	db	300, -5, 256, 'ab'
+c1:	mvi	a,(jmp)
+	mvi	b,mvi
+	db	mov a,b
+	db	(mov a,b)
+	db	dad h, (inr c), ldax d, xra a, lxi h
+	mov	m,m
+	mov	a,9
+	lxi	b,c1+1
+	lxi	c,2
+	push	psw
+	ldax	h
+	inr	a+1
+	jmp	nowhere
+	foo	3
+	xyz
+nowhere2 ds 3
+	ds	3,5
+	ds	c1
+	$
+	$eject
+	page	30
+	page	5
+	.radix	16
+	dw	10,0ff,1d,1b,12d
+	.radix	2
+	dw	101,12,111h
+	.radix	10
+	.radix	1
+	.radix	17
+	.radix	0
+	org	c1+100h
+	org	50h
+	org	xx
+x'':	nop
+c1:	nop
+	end	c1
+=== S1
+	extrn	e1,e2,e1
+	public	p1,p2,e2
+	entry	p3
+p1	equ	5
+p2:	call	e1
+	call	e1
+	call	e2
+	call	e1+3
+	lxi	h,e2-1
+	lxi	h,e1-e2
+	mvi	a,e1
+	mvi	a,low e1
+	lxi	h,e9##
+	lxi	h,p2##
+p3::	dw	p2-p3, p3-p2, p2+p3, p2-e1
+	dseg
+d1:	ds	5
+	dw	d1-p2, p2 and 1, d1/2, d1*2, 2*d1, not d1, -d1
+	common	/cc/
+q1:	ds	4
+	common	/dd/
+q2:	dw	q1,q2,q1-q2,q1 eq q2
+	org	2
+	db	low q1
+	dseg
+	org	3
+	aseg
+	cseg
+	aseg
+	nop
+	org	20h
+	dseg
+	org	p2
+	jmp	d1
+	.request	foo,verylongname
+	.printx	*hello*
+	name	('zork')
+	name	('zork2')
+	.comment	*
+this is not * seen
+	nop
+	else
+	endif
+	.pass2
+	.depha
+	.dephase
+	end
+=== N1 /O
+	nop
+	jmp	1234h
+	db	1,2,3,4,5,6,7
+	dw	1,2,3
+q	equ	77
+=== N2 /X/M
+	if	0
+	nop
+	else
+	hlt
+	endif
+	if	1
+	nop
+	else
+	hlt
+	endif
+	ds	3
+	.lfcond
+	if1
+	nop
+	endif
+	if2
+	rar
+	endif
+	.sfcond
+	ifdef	zz
+	nop
+	else
+	nop
+	endif
+	.tfcond
+	ifndef	zz
+	nop
+	if	0
+	rar
+	if	1
+	ral
+	endif
+	else
+	hlt
+	endif
+	endif
+	ifb	<>
+	db	1
+	endif
+	ifnb	<a>
+	db	2
+	endif
+	ifidn	<a>,<a>
+	db	3
+	endif
+	ifdif	<a>,<b>
+	db	4
+	endif
+	ifidn	<>,<>
+	db	5
+	endif
+	ifb	a
+	endif
+	if	zzz
+	endif
+	ife	0
+	db	6
+	endif
+	if	1
+	end

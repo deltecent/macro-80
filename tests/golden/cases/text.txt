@@ -1,0 +1,532 @@
+=== LONG
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	1	;xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx
+	db	'aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa'
+	db	12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12,12
+LLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLLL:	nop
+	nop
+	end
+=== PAGE1
+	title	A title
+	dw	0
+	dw	1
+	dw	2
+	dw	3
+	dw	4
+	dw	5
+	dw	6
+	dw	7
+	dw	8
+	dw	9
+	dw	10
+	dw	11
+	dw	12
+	dw	13
+	dw	14
+	dw	15
+	dw	16
+	dw	17
+	dw	18
+	dw	19
+	dw	20
+	dw	21
+	dw	22
+	dw	23
+	dw	24
+	dw	25
+	dw	26
+	dw	27
+	dw	28
+	dw	29
+	dw	30
+	dw	31
+	dw	32
+	dw	33
+	dw	34
+	dw	35
+	dw	36
+	dw	37
+	dw	38
+	dw	39
+	dw	40
+	dw	41
+	dw	42
+	dw	43
+	dw	44
+	dw	45
+	dw	46
+	dw	47
+	dw	48
+	dw	49
+	dw	50
+	dw	51
+	dw	52
+	dw	53
+	dw	54
+	dw	55
+	dw	56
+	dw	57
+	dw	58
+	dw	59
+	dw	60
+	dw	61
+	dw	62
+	dw	63
+	dw	64
+	dw	65
+	dw	66
+	dw	67
+	dw	68
+	dw	69
+	subttl	Sub
+s0	equ	0
+s1	equ	1
+s2	equ	2
+s3	equ	3
+s4	equ	4
+s5	equ	5
+s6	equ	6
+s7	equ	7
+s8	equ	8
+s9	equ	9
+s10	equ	10
+s11	equ	11
+s12	equ	12
+s13	equ	13
+s14	equ	14
+s15	equ	15
+s16	equ	16
+s17	equ	17
+s18	equ	18
+s19	equ	19
+s20	equ	20
+s21	equ	21
+s22	equ	22
+s23	equ	23
+s24	equ	24
+s25	equ	25
+s26	equ	26
+s27	equ	27
+s28	equ	28
+s29	equ	29
+s30	equ	30
+s31	equ	31
+s32	equ	32
+s33	equ	33
+s34	equ	34
+s35	equ	35
+s36	equ	36
+s37	equ	37
+s38	equ	38
+s39	equ	39
+s40	equ	40
+s41	equ	41
+s42	equ	42
+s43	equ	43
+s44	equ	44
+s45	equ	45
+s46	equ	46
+s47	equ	47
+s48	equ	48
+s49	equ	49
+s50	equ	50
+s51	equ	51
+s52	equ	52
+s53	equ	53
+s54	equ	54
+s55	equ	55
+s56	equ	56
+s57	equ	57
+s58	equ	58
+s59	equ	59
+s60	equ	60
+s61	equ	61
+s62	equ	62
+s63	equ	63
+s64	equ	64
+s65	equ	65
+s66	equ	66
+s67	equ	67
+s68	equ	68
+s69	equ	69
+s70	equ	70
+s71	equ	71
+s72	equ	72
+s73	equ	73
+s74	equ	74
+s75	equ	75
+s76	equ	76
+s77	equ	77
+s78	equ	78
+s79	equ	79
+s80	equ	80
+s81	equ	81
+s82	equ	82
+s83	equ	83
+s84	equ	84
+s85	equ	85
+s86	equ	86
+s87	equ	87
+s88	equ	88
+s89	equ	89
+s90	equ	90
+s91	equ	91
+s92	equ	92
+s93	equ	93
+s94	equ	94
+s95	equ	95
+s96	equ	96
+s97	equ	97
+s98	equ	98
+s99	equ	99
+s100	equ	100
+s101	equ	101
+s102	equ	102
+s103	equ	103
+s104	equ	104
+s105	equ	105
+s106	equ	106
+s107	equ	107
+s108	equ	108
+s109	equ	109
+s110	equ	110
+s111	equ	111
+s112	equ	112
+s113	equ	113
+s114	equ	114
+s115	equ	115
+s116	equ	116
+s117	equ	117
+s118	equ	118
+s119	equ	119
+s120	equ	120
+s121	equ	121
+s122	equ	122
+s123	equ	123
+s124	equ	124
+s125	equ	125
+s126	equ	126
+s127	equ	127
+s128	equ	128
+s129	equ	129
+	end
+=== PAGE2 /C
+	page	12
+sy0:	db	1,1,1,1,1,1,1,1,1
+sy1:	db	1,1,1,1,1,1,1,1,1
+sy2:	db	1,1,1,1,1,1,1,1,1
+sy3:	db	1,1,1,1,1,1,1,1,1
+sy4:	db	1,1,1,1,1,1,1,1,1
+sy5:	db	1,1,1,1,1,1,1,1,1
+sy6:	db	1,1,1,1,1,1,1,1,1
+sy7:	db	1,1,1,1,1,1,1,1,1
+sy8:	db	1,1,1,1,1,1,1,1,1
+sy9:	db	1,1,1,1,1,1,1,1,1
+sy10:	db	1,1,1,1,1,1,1,1,1
+sy11:	db	1,1,1,1,1,1,1,1,1
+sy12:	db	1,1,1,1,1,1,1,1,1
+sy13:	db	1,1,1,1,1,1,1,1,1
+sy14:	db	1,1,1,1,1,1,1,1,1
+sy15:	db	1,1,1,1,1,1,1,1,1
+sy16:	db	1,1,1,1,1,1,1,1,1
+sy17:	db	1,1,1,1,1,1,1,1,1
+sy18:	db	1,1,1,1,1,1,1,1,1
+sy19:	db	1,1,1,1,1,1,1,1,1
+	page
+	nop
+	$eject
+	end
+=== PAGE3
+	title	long title long title long title long title long title long title long title long title long title 
+	subttl	sub sub sub sub sub sub sub sub sub sub sub sub sub sub sub sub sub sub sub sub 
+	nop
+	page
+	nop
+	title	new
+	page
+	nop
+	end
+=== LINENO
+°°°±°	nop
+°°°²°	db 1,2,3,4,5,6
+°°°³°	foo
+°°°´°	rept 2
+°°°µ°	nop
+°°°¶°	endm
+°°°·°	if 0
+°°°¸°	nop
+°°°¹°	endif
+°°¹¹¹	end
+=== FF
+	nop
+	nop
+	nop
+	db	'ab'
+
+	end
+=== CTLZ
+	nop
+	nop
+	foo
+	end
+=== NOEND
+	nop
+last:	db	1
+=== AFTER
+	nop
+	end
+	this is ignored
+x:
+=== EMPTY
+
+=== BLANK
+
+
+
+	end
+=== CTRL
+	db	''
+	nop
+	nop
+	db	''
+	end
+=== HIGH
+	db	'café'
+	nop	; ±²
+	end
+=== CASES
+Lab:	NoP
+lAB2:	Jmp	LAB
+	Db	'aB',0FfH,0ffH
+	EnD	lab
+=== NAMES
+abcdefghijklmnop:	nop
+abcdefghijklmnopq:	nop
+abcdefghijklmnopqrstuv	equ	5
+abcdefg::	nop
+abcdefh::	nop
+	dw	abcdefghijklmnopzz
+	extrn	verylongexternal
+	dw	verylongexternal
+	end
+=== BIG
+	ds	28672
+	ds	28672
+	ds	8191
+	ds	1
+	ds	1
+	nop
+	end
+=== CHAIN
+	extrn	x1,x2
+	call	x1
+	dw	x1+0
+	call	x2
+	dw	x1+1
+	call	x1
+	dw	x1+2
+	call	x2
+	dw	x1+3
+	call	x1
+	dw	x1+4
+	call	x2
+	dw	x1+5
+	call	x1
+	dw	x1+6
+	call	x2
+	dw	x1+7
+	call	x1
+	dw	x1+8
+	call	x2
+	dw	x1+9
+	call	x1
+	dw	x1+10
+	call	x2
+	dw	x1+11
+	call	x1
+	dw	x1+12
+	call	x2
+	dw	x1+13
+	call	x1
+	dw	x1+14
+	call	x2
+	dw	x1+15
+	call	x1
+	dw	x1+16
+	call	x2
+	dw	x1+17
+	call	x1
+	dw	x1+18
+	call	x2
+	dw	x1+19
+	call	x1
+	dw	x1+20
+	call	x2
+	dw	x1+21
+	call	x1
+	dw	x1+22
+	call	x2
+	dw	x1+23
+	call	x1
+	dw	x1+24
+	call	x2
+	dw	x1+25
+	call	x1
+	dw	x1+26
+	call	x2
+	dw	x1+27
+	call	x1
+	dw	x1+28
+	call	x2
+	dw	x1+29
+	call	x1
+	dw	x1+30
+	call	x2
+	dw	x1+31
+	call	x1
+	dw	x1+32
+	call	x2
+	dw	x1+33
+	call	x1
+	dw	x1+34
+	call	x2
+	dw	x1+35
+	call	x1
+	dw	x1+36
+	call	x2
+	dw	x1+37
+	call	x1
+	dw	x1+38
+	call	x2
+	dw	x1+39
+	end
+=== TREE
+nm5	equ	550
+zm5	equ	610
+am5	equ	485
+bm5	equ	490
+.m5	equ	230
+$m5	equ	180
+?m5	equ	315
+@m5	equ	320
+_m5	equ	475
+nq5	equ	550
+zq5	equ	610
+aq5	equ	485
+bq5	equ	490
+.q5	equ	230
+$q5	equ	180
+?q5	equ	315
+@q5	equ	320
+_q5	equ	475
+na5	equ	550
+za5	equ	610
+aa5	equ	485
+ba5	equ	490
+.a5	equ	230
+$a5	equ	180
+?a5	equ	315
+@a5	equ	320
+_a5	equ	475
+nm2	equ	220
+zm2	equ	244
+am2	equ	194
+bm2	equ	196
+.m2	equ	92
+$m2	equ	72
+?m2	equ	126
+@m2	equ	128
+_m2	equ	190
+nq2	equ	220
+zq2	equ	244
+aq2	equ	194
+bq2	equ	196
+.q2	equ	92
+$q2	equ	72
+?q2	equ	126
+@q2	equ	128
+_q2	equ	190
+na2	equ	220
+za2	equ	244
+aa2	equ	194
+ba2	equ	196
+.a2	equ	92
+$a2	equ	72
+?a2	equ	126
+@a2	equ	128
+_a2	equ	190
+nm8	equ	880
+zm8	equ	976
+am8	equ	776
+bm8	equ	784
+.m8	equ	368
+$m8	equ	288
+?m8	equ	504
+@m8	equ	512
+_m8	equ	760
+nq8	equ	880
+zq8	equ	976
+aq8	equ	776
+bq8	equ	784
+.q8	equ	368
+$q8	equ	288
+?q8	equ	504
+@q8	equ	512
+_q8	equ	760
+na8	equ	880
+za8	equ	976
+aa8	equ	776
+ba8	equ	784
+.a8	equ	368
+$a8	equ	288
+?a8	equ	504
+@a8	equ	512
+_a8	equ	760
+nm1	equ	110
+zm1	equ	122
+am1	equ	97
+bm1	equ	98
+.m1	equ	46
+$m1	equ	36
+?m1	equ	63
+@m1	equ	64
+_m1	equ	95
+nq1	equ	110
+zq1	equ	122
+aq1	equ	97
+bq1	equ	98
+.q1	equ	46
+$q1	equ	36
+?q1	equ	63
+@q1	equ	64
+_q1	equ	95
+na1	equ	110
+za1	equ	122
+aa1	equ	97
+ba1	equ	98
+.a1	equ	46
+$a1	equ	36
+?a1	equ	63
+@a1	equ	64
+_a1	equ	95
+	end
+=== CTLZ2
+	nop
+	foo
+	end
+=== TABS
+     nop
+ a:	 	mvi a , 5 ; x
+ b :nop
+c: d: nop
+	end

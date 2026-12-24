@@ -1,0 +1,19 @@
+--- C5.MAC
+	common	/aa/
+	ds	1
+	common	/bb/
+	ds	2
+	common	/cc/
+	ds	3
+	common	/dd/
+	ds	4
+	common	/ee/
+	ds	5
+	public	p1,p2,p3,p4
+p1:
+p2:
+p3:
+p4:
+	end
+$ L80 C5/M
+$ L80 C5/M/O

@@ -1,0 +1,576 @@
+=== RP1
+	rept	3
+	db	1,2
+l	set	5
+	endm
+	rept	0
+	db	9
+	endm
+n	set	0
+	rept	4
+n	set	n+1
+	db	n
+	if	n eq 2
+	exitm
+	endif
+	db	0ffh
+	endm
+	rept	2	; comment
+	rept	2 junk
+	db	n
+	endm
+	db	0
+	endm
+	rept	2
+	endm
+	rept	zz
+	nop
+	endm
+	rept
+	nop
+	endm
+	endm
+	end
+=== IR1
+	irp	x,<1,2,3>
+	db	x
+	endm
+	irp	x,<a,<b,c>,d e,'q,r',,7>
+	db	'&x&'
+	db	'x&x'
+	endm
+	irpc	c,abc
+	db	'&c'
+	mvi	c,1
+	endm
+	irpc	c,<a b>
+	db	'&c'
+	endm
+	irp	reg,<b,d,h>
+	push	reg
+	endm
+	irp	x,<1,2>	junk
+	db	x	;; hidden
+	db	x	; shown x
+	endm
+	end
+=== IR2
+	irp	x,<l1,l2,l3>
+x:	nop
+	db	1
+	endm
+	irp	x,<mm,nn>
+x	equ	1
+	endm
+	irp	verylongname,<1,2>
+	db	verylongname
+	endm
+	irp	x <1,2>
+	db	x
+	endm
+	irp	x,1,2
+	db	x
+	endm
+	irp	x,<1,2
+	db	x
+	endm
+	irp	1,<2>
+	irp
+	db	1
+	endm
+	irpc	x
+	db	1
+	endm
+	irpc	x,<ab
+	db	'&x'
+	endm
+	irpc	x,<a<b>c>
+	db	'&x'
+	endm
+	irp	x, <1,2>
+	db	x
+	endm
+	end
+=== IR4
+	irp	x,<1,2>
+	nop
+	;; second
+	db	x
+	endm
+	irpc	q,ab
+	db	'&q'
+;; second
+	  ;; third
+	db	1	  ;;  trailing
+	endm
+	end
+=== IRL
+	irpc	x,0123456789012345678901234567890123456789012345678901234567890123456789
+	db	'&x'
+	endm
+	end
+=== MA1
+mov2	macro	a1,a2,a3
+	mvi	a,a1
+	mvi	b,a2
+	ifnb	<a3>
+	mvi	c,a3
+	endif
+	endm
+	mov2	1,2,3
+	mov2	1,2
+	mov2	1
+	mov2
+	mov2	1,2,3,4
+	mov2	1 2 3
+	mov2	1 , 2
+	mov2	<1>,<2>	; comment
+lab:	mov2	4,5,6
+lab2	mov2	4,5,6
+	mov2	',','a','""'
+	mov2	!1,2;c
+	mov2	1)2
+	end
+=== MA2
+loc	macro	x
+	local	a,b
+a:	jmp	b
+b:	jmp	a
+	db	x
+	endm
+	loc	1
+	loc	2
+one	macro
+	local
+	nop
+	endm
+	one
+two	macro	p
+	nop
+	local	q
+q:	dw	q
+	endm
+	two	1
+	two	2
+three	macro
+	local	verylong1,ab,cd
+verylong1: nop
+ab:	nop
+cd:	nop
+	endm
+	three
+	three
+	local	zz
+	endm
+	exitm
+	end
+=== MA3
+.lall
+cat	macro	x,y
+x&y:	db	'&x&y'
+	db	"x&y"
+p&x&q	equ	1
+	db	x&&y
+	db	'x&x&' ; &x x&y
+	db	'& x','&zz','a&x'
+1x:	nop
+	endm
+	cat	a,b
+	cat	c,d
+	cat	,e
+	cat	f,
+	end
+=== MA4
+	.lall
+	.radix	10
+v	set	12
+pct	macro	x,y
+	db	'&x','&y'
+	endm
+	pct	%v,%v+1
+	pct	%0,%65535
+	pct	%undef,1
+	.radix	16
+	pct	%0ab,%12
+	pct	%0,%1000
+	.radix	8
+	pct	%177,%0
+	pct	%177777,%10
+	.radix	2
+	pct	%101,%11
+	.radix 10
+	pct	<%v>,'%v'
+	pct	%v x
+	pct	<a,<b>>,c>d
+	pct	<ab
+	pct	'ab
+	pct	!<,!>
+	pct	a!
+	pct	<!>>,!!
+	end
+=== MA5
+fact	macro	n
+	db	n
+	if	n
+	fact	%n-1
+	endif
+	endm
+	fact	3
+mk	macro	nam,val
+nam	macro	q
+	db	val,q
+	endm
+	endm
+	mk	foo,7
+	foo	1
+	mk	foo,8
+	foo	2
+re	macro
+re	macro
+	db	2
+	endm
+	db	1
+	endm
+	re
+	re
+	end
+=== MA6
+ex	macro	n
+	rept	5
+	db	n
+	if	n gt 3
+	exitm
+	if	1
+	db	4
+	else
+	db	5
+	endif
+	endif
+	db	6
+	endm
+	db	7
+	exitm
+	rept	3
+	nop
+	endm
+	irp	x,<1>
+	endm
+	db	8
+	endm
+	ex	2
+	ex	4
+	db	10
+	end
+=== LI0
+	.sall
+mm	macro	x
+	db	x
+; comment
+y	set	x
+	if	x
+	nop
+	else
+	hlt
+	endif
+	db	1,2,3,4,5,6
+	badop	(
+	endm
+	mm	1
+	mm	0
+	rept	2
+	mm	1
+	endm
+	.list
+	mm	0
+	end
+=== LI1
+	.lall
+mm	macro	x
+	db	x
+; comment
+y	set	x
+	if	x
+	nop
+	else
+	hlt
+	endif
+	db	1,2,3,4,5,6
+	badop	(
+	endm
+	mm	1
+	mm	0
+	rept	2
+	mm	1
+	endm
+	.list
+	mm	0
+	end
+=== LI2
+	.xall
+mm	macro	x
+	db	x
+; comment
+y	set	x
+	if	x
+	nop
+	else
+	hlt
+	endif
+	db	1,2,3,4,5,6
+	badop	(
+	endm
+	mm	1
+	mm	0
+	rept	2
+	mm	1
+	endm
+	.list
+	mm	0
+	end
+=== LI3
+	.xlist
+mm	macro	x
+	db	x
+; comment
+y	set	x
+	if	x
+	nop
+	else
+	hlt
+	endif
+	db	1,2,3,4,5,6
+	badop	(
+	endm
+	mm	1
+	mm	0
+	rept	2
+	mm	1
+	endm
+	.list
+	mm	0
+	end
+=== LIX /X
+	.xlist
+mm	macro	x
+	db	x
+; comment
+y	set	x
+	if	x
+	nop
+	else
+	hlt
+	endif
+	db	1,2,3,4,5,6
+	badop	(
+	endm
+	mm	1
+	mm	0
+	rept	2
+	mm	1
+	endm
+	.list
+	mm	0
+	end
+=== UN1
+m1	macro	a
+	db	a
+=== UN2
+	rept	2
+	nop
+	end
+=== UN3
+m1	macro
+	if	1
+	end
+	endm
+	m1
+=== MA7
+macro
+	macro	a
+x	macro	1a,b
+	db	b
+	endm
+	x	1,2
+y	macro	a b
+	db	a
+	endm
+	y	1
+y	macro	a,,c
+	db	c
+	endm
+	y	1,2,3
+z	macro	longparameter,a,longerstill,b,c
+	db	longparameter
+	db	a
+	db	longerstill
+	db	b,c
+	endm
+	z	1,2,3,4,5
+nop	macro
+	db	0eeh
+	endm
+	nop
+db	macro
+	dw	1
+	endm
+	db
+	db	3
+	end
+=== LLN
+	.lall
+w	macro	x
+	db	'&x&x&x&x'
+	db	'&x&x&x'	; tail &x
+	endm
+	w	<abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqrstuvwxyz>
+	w	<abcdefghijklmnopqrstuvwxyzabcdefghijklmnopqr>
+	end
+=== NST
+	.lall
+o	macro	x,y
+	irp	z,<x,y>
+	irpc	w,z
+	db	'&w'
+	endm
+	db	z
+	endm
+	endm
+	o	1,23
+	irp	longname1,<1,2>
+	irp	longname2,<3,4>
+	db	longname1,longname2
+	endm
+	endm
+oo	macro	a
+	irp	longname2,<3,4>
+	db	longname2
+	endm
+	db	a
+	endm
+	oo	5
+	end
+=== CND
+m1	macro	x
+	ifb	<x>
+	db	1
+	else
+	db	2
+	endif
+	ifidn	<x>,<abc>
+	db	3
+	endif
+	ifdif	<x>,<abc>
+	db	4
+	endif
+	ifdef	x
+	db	5
+	endif
+	endm
+	m1
+	m1	abc
+	m1	ABC
+	m1	m1
+	if	0
+	m1
+k	macro
+	db	1
+	endm
+	rept	3
+	nop
+	endm
+	endif
+	k
+	end
+=== CRF /C
+m1	macro	x
+	local	l
+l:	jmp	x
+	endm
+s:	m1	s
+	m1	s
+	end
+=== COM
+m1	macro
+	.comment *
+ inside
+	* tail
+	nop
+	endm
+	m1
+	rept	2
+	.comment /
+	endm
+	/
+	nop
+	endm
+	end
+=== R72
+r	macro	n
+d	set	d+1
+	if	n
+	r	%n-1
+	endif
+	endm
+d	set	0
+	r	72
+	dw	d
+	end
+=== R73
+r	macro	n
+d	set	d+1
+	if	n
+	r	%n-1
+	endif
+	endm
+d	set	0
+	r	73
+	dw	d
+	end
+=== P98 /P
+r	macro	n
+d	set	d+1
+	if	n
+	r	%n-1
+	endif
+	endm
+d	set	0
+	r	98
+	dw	d
+	end
+=== P99 /P
+r	macro	n
+d	set	d+1
+	if	n
+	r	%n-1
+	endif
+	endm
+d	set	0
+	r	99
+	dw	d
+	end
+=== I32
+r	macro	n
+	irp	x,<1>
+d	set	d+1
+	if	n
+	r	%n-1
+	endif
+	endm
+	endm
+d	set	0
+	r	32
+	dw	d
+	end
+=== I33
+r	macro	n
+	irp	x,<1>
+d	set	d+1
+	if	n
+	r	%n-1
+	endif
+	endm
+	endm
+d	set	0
+	r	33
+	dw	d
+	end

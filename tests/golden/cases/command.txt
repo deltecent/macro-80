@@ -1,0 +1,927 @@
+=== F $=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F.MAC
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F.ASM
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+--- F.ASM
+	hlt
+	end
+=== F $F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F.OBJ,F.LST=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,TTY:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $TTY:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F/L
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F/R
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,=F/R
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,=F/L
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,F=F/R/L
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/N
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F/C
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,=F/C
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,X=F/C
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,X.YYY=F/C
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F/L=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F/O=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F/Z,F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F /L /O
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $ F , F = F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/L/O/Z
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $f,f=f
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $A:F,A:F=A:F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/Q
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/LO
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F,F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F,F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,=
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=NONE
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F.
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $LONGNAME1,LONGNAME2=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F.LONG,F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F.MACX
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $AB:F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $TTYX:F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $1:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/Z/I
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/I/Z
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/X/X
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/P/P/P/P
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/M/M
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/L/R
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F$=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F-X,F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F;X
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $/L=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $/O,=F/L
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F/O/L
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F/3
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=/L
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $A:,A:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $A:=A:F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,A:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $TTY:,TTY:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $CON:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $RDR:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $LST:X=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,,=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F==F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F=F X
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $G H,F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F.,=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $A:B:F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $:F,:F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=:F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $TT:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $TTYX:,=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $,TTYA:=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F/L/
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F/,F=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F,F/=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $A:/L=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $=F.M
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F1234567890,G=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end
+=== F $F.A.B=F
+	nop
+	ds	2
+	if	0
+	hlt
+	endif
+x:	jmp	x
+	rept	2
+	nop
+	endm
+	end

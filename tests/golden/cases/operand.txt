@@ -1,0 +1,120 @@
+=== XA
+	ifdef
+	db	1
+	endif
+	ifndef
+	db	2
+	endif
+	ifdef	;
+	db	3
+	endif
+	end
+=== XB
+	.lall
+m	macro	x
+	ifdef	x
+	db	1
+	endif
+	ifdef	x	;
+	db	2
+	endif
+	ifdef	x&x
+	db	3
+	endif
+	ifndef	x
+	db	4
+	endif
+	endm
+	m
+	m	q
+	end
+=== XC
+	ifdef	&
+	db	1
+	endif
+	ifdef	&zz
+	db	2
+	endif
+	ifdef	1
+	db	3
+	endif
+	end
+=== XD
+	/
+	*3
+	mod
+	/2
+	nop /
+	+
+	shl
+=== XE
+	db	1
+	db	/
+	db	2,/
+lab:	/
+	/
+	end
+=== OA
+	dw	/
+	dw	*
+	dw	-
+	dw	mod
+	dw	shl
+	dw	not
+	dw	low
+	dw	4 mod
+	dw	4 shl
+	dw	4 /
+	dw	4 -
+	dw	4 +
+	dw	4 or
+	dw	4 and
+	dw	or
+	dw	eq
+	dw	(/)
+	dw	(*)
+	dw	(mod)
+	dw	(4 mod)
+	dw	(4 /)
+	dw	(
+	dw	()
+	dw	3+(not)
+	dw	- -
+	dw	not not
+	dw	nul
+	dw	type
+	db	and
+	db	not
+	db	4 xor
+	db	4 *
+	mvi	a,/
+	mvi	a,mod
+	end
+=== YA
+fact	macro	n
+	db	n
+	if	n
+	fact	%n-1
+	endif
+	endm
+	fact	3
+	end
+=== YC
+re	macro
+re	macro
+	db	2
+	endm
+	db	1
+	endm
+	re
+	re
+	end
+=== YE
+	/
+	db	/
+	dw	/
+	dw	/4
+	dw	4/
+	dw	mod
+	dw	*
+	end

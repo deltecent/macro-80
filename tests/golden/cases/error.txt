@@ -1,0 +1,258 @@
+=== ERRA
+	common	blk
+	dc	5
+	.printx
+	name	x
+	lxi	a,5
+	ldax	h
+	.phase	e1##
+	end
+=== ERRC
+	else
+	endif
+	nop
+	if	1
+	nop
+=== ERRC2
+	if	1
+	else
+	else
+	endif
+	endif
+	end
+=== ERRD
+x:	nop
+x	equ	5
+x	set	6
+y	set	1
+y	equ	2
+y:	nop
+z	equ	1
+z	equ	1
+z	equ	2
+	dw	x,y,z
+	end
+=== ERRE
+	extrn	e1,e2
+	db	e1*2
+	org	e1
+	ds	e1
+	if	e1
+	endif
+q	equ	e1
+	dw	e1/e2,e1 and 5
+	mvi	a,e1+300
+	end	e1
+=== ERRM
+x:	nop
+x:	nop
+	jmp	x
+	extrn	x
+	public	x
+	common	/x/
+x	macro
+	endm
+	x
+	end
+=== ERRN
+	dw	12x,9q,0ffg,102b,x'zz',x'12,1ah,19o
+	.radix	2
+	dw	3
+	.radix	16
+	dw	12h,0ah,10d
+	end
+=== ERRO
+	dw	#5
+	dw	5!
+	mvi	a,mvi b
+	include
+	endm
+	exitm
+	local	x
+	endm
+	rept
+	equ	5
+	set
+	macro
+	end
+=== ERRP
+	if1
+x	equ	1
+	else
+x	equ	2
+	endif
+	if1
+	nop
+	endif
+y:	nop
+	jmp	y
+	.phase	100h
+	cseg
+	org	5
+	.phase	5
+	dseg
+	common	//
+	end
+=== ERRQ
+	nop	5
+	dw	5 6
+	cseg	x
+	end
+
+=== ERRR
+	dseg
+d:	nop
+	cseg
+c:	nop
+	dw	d+c,d*c,d-c,not c,-c
+	org	d
+	jr	d
+	db	c
+	.z80
+	jr	d
+	jr	c
+	djnz	$+200
+	jr	$-126
+	jr	$-127
+	jr	$+129
+	jr	$+130
+	end
+=== ERRU
+	jmp	none
+	foo
+	foo	5,6
+bar baz
+	ds	later
+	org	later
+	if	later
+	endif
+later	equ	5
+	end	none
+=== ERRV
+	ds	lat
+	org	lat
+	rept	lat
+	endm
+	mvi	a,256
+	mvi	a,-256
+	mvi	a,-257
+	rst	8
+	db	1000h
+	.radix	1
+	page	5
+	page	300
+lat	equ	2
+	.z80
+	bit	8,a
+	im	3
+	ld	(ix+128),1
+	ld	(ix-129),1
+	out	(300),a
+	end
+=== ERRX
+	rept	2
+	nop
+=== ERRX2
+m	macro
+	nop
+	end
+=== ERRX3
+	.comment	*
+	nop
+	end
+=== FIRST
+	foo	12x
+	mvi	a,none+12x
+	dw	12x+none
+x:
+x:	dw	none
+	end
+=== PASS2
+	nop
+	if1
+	.pass2
+	endif
+	dw	fwd
+fwd:	nop
+	end
+=== PASS2B
+x:	nop
+	.pass2
+y:	nop
+z::	nop
+	jmp	z
+	extrn	e
+	call	e
+	end
+=== INCL
+	include	DEFS.MAC
+	dw	k
+	maclib	MORE
+	m	3
+	$include	MORE.MAC
+	if	0
+	include	NONE.MAC
+	endif
+	include	NONE.MAC
+	include	DEFS.MAC ; again
+	include	DEFS.MAC,x
+	end
+--- DEFS.MAC
+k	equ	5
+	db	1,2,3,4,5
+--- MORE.MAC
+m	macro	x
+	db	x
+	endm
+	m	9
+	include	DEFS.MAC
+	m	8
+=== INCEND
+	nop
+	include	E.MAC
+	hlt
+	end
+--- E.MAC
+	daa
+	end
+	ral
+=== INCMAC
+m	macro	f
+	nop
+	include	f
+	hlt
+	endm
+	m	E.MAC
+	nop
+	rept	2
+	include	E.MAC
+	endm
+	nop
+	end
+--- E.MAC
+	daa
+	rept	2
+	ral
+	endm
+	cma
+=== INCCOND
+	if	1
+	include	E.MAC
+	nop
+	endif
+	nop
+	end
+--- E.MAC
+	daa
+	endif
+	if	0
+	ral
+=== INCDEF
+	include	E.MAC
+	nop
+	endm
+	m
+	end
+--- E.MAC
+m	macro
+	daa

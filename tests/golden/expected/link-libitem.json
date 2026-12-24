@@ -1,0 +1,107 @@
+[
+{
+"case": "$ LIB80 NAMED/L",
+"console": "\n\nModule LONGNAM   of NAMED   REL\n\nLength of Program       291\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     16      BLK2    4       \n\nEntry point(s):\n\nENT1    FFFF    ENT2    0002!   \n\nExternal reference(s):\n\nEXT1    0001'   \n\nModule SECOND    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nNOMOD   0001'   \n\nExternal reference(s):\n\nENT1    0003\"   \n\nModule AGAIN     of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\nCommon block(s):\n\nBLK     32      \n\nEntry point(s):\n\nENT1    0002'   \n\nExternal reference(s):\n\nENT1    0002'   \n\nModule FOURTH    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nLAST    0000'   \n\nExternal reference(s):\n\nNOMOD   0002'   \n\nModule $5        of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nSymbol  Value   Defined Referenced\n\nEXT1                    LONGNAM \nENT1    FFFF    LONGNAM \nENT1    0002'   AGAIN   SECOND  AGAIN   \nENT2    0002!   LONGNAM \nNOMOD   0001'   SECOND  \n                        FOURTH  \nLAST    0000'   FOURTH  \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 NAMED/L/O",
+"console": "\n\nModule LONGNAM   of NAMED   REL\n\nLength of Program       291\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     16      BLK2    4       \n\nEntry point(s):\n\nENT1    177777  ENT2    000002! \n\nExternal reference(s):\n\nEXT1    000001' \n\nModule SECOND    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nNOMOD   000001' \n\nExternal reference(s):\n\nENT1    000003\" \n\nModule AGAIN     of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\nCommon block(s):\n\nBLK     32      \n\nEntry point(s):\n\nENT1    000002' \n\nExternal reference(s):\n\nENT1    000002' \n\nModule FOURTH    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nLAST    000000' \n\nExternal reference(s):\n\nNOMOD   000002' \n\nModule $5        of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nSymbol  Value   Defined Referenced\n\nEXT1                    LONGNAM \nENT1    177777  LONGNAM \nENT1    000002' AGAIN   SECOND  AGAIN   \nENT2    000002! LONGNAM \nNOMOD   000001' SECOND  \n                        FOURTH  \nLAST    000000' FOURTH  \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 ITEMS/U",
+"console": "\n\nUnsatisfied external request(s):\nNOMOD   ENT1    \n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=ITEMS/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u0081\u0011S\u0095\f`DT\u00e5C(]1=9\u001d9\u00056\u000bBLK\u0087\u0093\u0012P\u0094\u0091Tb$\u00108\u0091\f\u0004\u00d0J( \u0000\u00d0\u0093\u0012\u00e2\u00e0\u0080\u0011\t1,\u00ca@\u0004\u0001\u0004\u0004\u0000\u0094\u0002\u0080K@\u0000f `\u0013B0\u0011\b\u0001\u0092\u00ff\u00a0\u00a0\u0018\u00d0K\u0080\u0080F@@\"*\u00c2\u00a1\u008ct\u0000\u0002\"\u00a7*\u0018\u00c0\u00c0\u0080\"*r\u00a1\u0094s\u00ff\u00fe\"\u00a7*\u0018\u00ce@\u0000@\u009a\u0081\u0000G@@*rzjz$h\f\u0002\"\u00a7*\u0018\u00ce\u0000\u0000\u0000\u0085PQ\u00d0RS\u00a3\u00a0\u0000\u0011\u00159P\u00c62\u0004\u0001\u0011S\u0095\fb\u0084\u0000\r\t1.p\u0000\u0000\u0085PQ\u00d0RS\u00a3\u00a0\u0000\u00111\u0005MR2\u0004\u0001S\u0093\u00d3S\u00d1'\u0000\u0000\u0000\u009e0\u0011\b\u0001\u0092\u00ff\u00a0\u00a0\u0018\u00d0K\u0080\u0080F@@\"*\u00c2\u00a1\u008ct\u0000\u0002\"\u00a7*\u0018\u00c0\u00c0\u0080\"*r\u00a1\u0094s\u00ff\u00fe\"\u00a7*\u0018\u00ce@\u0000@\u009a\u0081\u0000G@@*rzjz"
+}
+},
+{
+"case": "$ LIB80 NAMED<AGAIN>/L",
+"console": "\n\nModule AGAIN     of NAMED   REL\n\nLength of Program       0\nLength of Data area     0\n\n\nCommon block(s):\n\nBLK     32      \n\nEntry point(s):\n\nENT1    0002'   \n\nExternal reference(s):\n\nENT1    0002'   \n\nSymbol  Value   Defined Referenced\n\nENT1    0002'   AGAIN   AGAIN   \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 NAMED<SECOND>/L",
+"console": "\n\nModule SECOND    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nNOMOD   0001'   \n\nExternal reference(s):\n\nENT1    0003\"   \n\nSymbol  Value   Defined Referenced\n\nNOMOD   0001'   SECOND  \nENT1                    SECOND  \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 NAMED<+2>/L",
+"console": "\n\nModule SECOND    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nNOMOD   0001'   \n\nExternal reference(s):\n\nENT1    0003\"   \n\nSymbol  Value   Defined Referenced\n\nNOMOD   0001'   SECOND  \nENT1                    SECOND  \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 NAMED<+4,+2,+1>/L",
+"console": "\n\nModule FOURTH    of NAMED   REL\n\nLength of Program       0\nLength of Data area     0\n\n\n\nEntry point(s):\n\nLAST    0000'   \n\nExternal reference(s):\n\nNOMOD   0002'   \n\nModule SECOND    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nNOMOD   0001'   \n\nExternal reference(s):\n\nENT1    0003\"   \n\nModule LONGNAM   of NAMED   REL\n\nLength of Program       291\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     16      BLK2    4       \n\nEntry point(s):\n\nENT1    FFFF    ENT2    0002!   \n\nExternal reference(s):\n\nEXT1    0001'   \n\nSymbol  Value   Defined Referenced\n\nLAST    0000'   FOURTH  \nNOMOD   0001'   SECOND  FOURTH  \nENT1    FFFF    LONGNAM SECOND  \nEXT1                    LONGNAM \nENT2    0002!   LONGNAM \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 NAMED<+2..AGAIN>/L",
+"console": "\n\nModule SECOND    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nNOMOD   0001'   \n\nExternal reference(s):\n\nENT1    0003\"   \n\nModule AGAIN     of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\nCommon block(s):\n\nBLK     32      \n\nEntry point(s):\n\nENT1    0002'   \n\nExternal reference(s):\n\nENT1    0002'   \n\nSymbol  Value   Defined Referenced\n\nNOMOD   0001'   SECOND  \nENT1    0002'   AGAIN   SECOND  AGAIN   \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 NAMED,NAMED<+1>/L",
+"console": "\n\nModule LONGNAM   of NAMED   REL\n\nLength of Program       291\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     16      BLK2    4       \n\nEntry point(s):\n\nENT1    FFFF    ENT2    0002!   \n\nExternal reference(s):\n\nEXT1    0001'   \n\nModule SECOND    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nNOMOD   0001'   \n\nExternal reference(s):\n\nENT1    0003\"   \n\nModule AGAIN     of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\nCommon block(s):\n\nBLK     32      \n\nEntry point(s):\n\nENT1    0002'   \n\nExternal reference(s):\n\nENT1    0002'   \n\nModule FOURTH    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nLAST    0000'   \n\nExternal reference(s):\n\nNOMOD   0002'   \n\nModule $5        of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nModule LONGNAM   of NAMED   REL\n\nLength of Program       291\nLength of Data area     5\n\n\n\nSymbol  Value   Defined Referenced\n\nEXT1                    LONGNAM \nENT1    FFFF    LONGNAM \nENT1    0002'   AGAIN   SECOND  AGAIN   \nENT2    0002!   LONGNAM \nNOMOD   0001'   SECOND  \n                        FOURTH  \nLAST    0000'   FOURTH  \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 EMPTY/L",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=EMPTY/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 X=EMPTY,ITEMS/E",
+"console": "?Module name/number not found in file\n\n\n",
+"files": {
+"X.LIB": ""
+}
+},
+{
+"case": "$ LIB80 NAMED<AGAIN+1>/L",
+"console": "\n\nModule FOURTH    of NAMED   REL\n\nLength of Program       0\nLength of Data area     0\n\n\n\nEntry point(s):\n\nLAST    0000'   \n\nExternal reference(s):\n\nNOMOD   0002'   \n\nSymbol  Value   Defined Referenced\n\nLAST    0000'   FOURTH  \nNOMOD                   FOURTH  \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 ONE/U",
+"console": "\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=ONE,ITEMS<LONGNAM>/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\b\u0088\u00a7\u0000\u0000\u0000\u0081\u0011S\u0095\f`DT\u00e5C(]1=9\u001d9\u00056\u000bBLK\u0087\u0093\u0012P\u0094\u0091Tb$\u00108\u0091\f\u0004\u00d0J( \u0000\u00d0\u0093\u0012\u00e2\u00e0\u0080\u0011\t1,\u00ca@\u0004\u0001\u0004\u0004\u0000\u0094\u0002\u0080K@\u0000f `\u0013B0\u0011\b\u0001\u0092\u00ff\u00a0\u00a0\u0018\u00d0K\u0080\u0080F@@\"*\u00c2\u00a1\u008ct\u0000\u0002\"\u00a7*\u0018\u00c0\u009e\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000\u0000"
+}
+},
+{
+"case": "$ LIB80 ITEMS<2>/U",
+"console": "\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 NAMED,A:NAMED/L",
+"console": "\n\nModule LONGNAM   of NAMED   REL\n\nLength of Program       291\nLength of Data area     5\n\n\nCommon block(s):\n\nBLK     16      BLK2    4       \n\nEntry point(s):\n\nENT1    FFFF    ENT2    0002!   \n\nExternal reference(s):\n\nEXT1    0001'   \n\nModule SECOND    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nNOMOD   0001'   \n\nExternal reference(s):\n\nENT1    0003\"   \n\nModule AGAIN     of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\nCommon block(s):\n\nBLK     32      \n\nEntry point(s):\n\nENT1    0002'   \n\nExternal reference(s):\n\nENT1    0002'   \n\nModule FOURTH    of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nEntry point(s):\n\nLAST    0000'   \n\nExternal reference(s):\n\nNOMOD   0002'   \n\nModule $5        of NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nModule LONGNAM   of A:NAMED   REL\n\nLength of Program       291\nLength of Data area     5\n\n\n\nModule SECOND    of A:NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nModule AGAIN     of A:NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nModule FOURTH    of A:NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nModule $5        of A:NAMED   REL\n\nLength of Program       2\nLength of Data area     0\n\n\n\nSymbol  Value   Defined Referenced\n\nEXT1                    LONGNAM \nENT1    FFFF    LONGNAM \nENT1    0002'   AGAIN   SECOND  AGAIN   \nENT2    0002!   LONGNAM \nNOMOD   0001'   SECOND  \n                        FOURTH  \nLAST    0000'   FOURTH  \n\n\n\n\n",
+"files": {}
+},
+{
+"case": "$ LIB80 X=ITEMS<2>,ITEMS<+4>,ITEMS<LONGNAM..2>/E",
+"console": "\n\n",
+"files": {
+"X.REL": "\u00c0\u0080\"*r\u00a1\u0094s\u00ff\u00fe\"\u00a7*\u0018\u00ce@\u0000@\u0085PQ\u00d0RS\u00a3\u00a0\u0000\u0011\u00159P\u00c62\u0004\u0001\u0011S\u0095\fb\u0084\u0000\r\t1.p\u0000\u0000\u0081\u0011S\u0095\f`DT\u00e5C(]1=9\u001d9\u00056\u000bBLK\u0087\u0093\u0012P\u0094\u0091Tb$\u00108\u0091\f\u0004\u00d0J( \u0000\u00d0\u0093\u0012\u00e2\u00e0\u0080\u0011\t1,\u00ca@\u0004\u0001\u0004\u0004\u0000\u0094\u0002\u0080K@\u0000f `\u0013B0\u0011\b\u0001\u0092\u00ff\u00a0\u00a0\u0018\u00d0K\u0080\u0080F@@\"*\u00c2\u00a1\u008ct\u0000\u0002\"\u00a7*\u0018\u00c0\u00c0\u0080\"*r\u00a1\u0094s\u00ff\u00fe\"\u00a7*\u0018\u00ce@\u0000@\u009eb\u0084\u0000\r\t1.p\u0000\u0000\u0081\u0011S\u0095\f`DT\u00e5C(]1=9\u001d9\u00056\u000bBLK\u0087\u0093\u0012P\u0094\u0091Tb$\u00108\u0091\f\u0004\u00d0J( \u0000\u00d0\u0093\u0012\u00e2\u00e0\u0080\u0011\t1,\u00ca@\u0004\u0001\u0004\u0004\u0000\u0094\u0002\u0080K@\u0000f `\u0013B0\u0011\b\u0001\u0092\u00ff\u00a0\u00a0\u0018"
+}
+}
+]

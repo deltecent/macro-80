@@ -1,0 +1,117 @@
+--- OV.REL
+2 COBPROG
+7 P 0000 MAIN
+bytes c3 00 00
+4 5 33
+bytes 11 22
+word P 0000
+word D 0001
+4 5 34
+bytes 33 44 55
+word P 0001
+6 P 0001 EXT
+10 A 0005
+11 P 0000
+bytes c3
+word D 0002
+13 P 0003
+14 P 0000
+15
+--- EXT.MAC
+	public	ext
+ext:	db	5
+	end
+--- OV2.REL
+2 SEGS
+7 P 0000 MAIN
+11 D 0000
+4 5 33
+bytes 11 22
+word P 0000
+word D 0001
+4 5 34
+bytes 33 44 55
+word P 0001
+4 5 00
+10 A 0005
+11 P 0000
+bytes c3
+word D 0002
+13 P 0003
+14 P 0000
+15
+--- OV3.REL
+2 BIGSEGM
+11 D 0000
+4 5 a1
+bytes 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15 16 17
+bytes 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15 16 17
+bytes 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15 16 17
+bytes 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15 16 17
+bytes 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15 16 17
+bytes 00 01 02 03 04 05 06 07 08 09 0a 0b 0c 0d 0e 0f 10 11 12 13 14 15 16 17
+word P 0002
+11 D 0000
+4 5 a2
+bytes 77 88 99
+word P 0001
+bytes 00 00
+6 D 0005 EXT
+11 D 0000
+4 5 00
+bytes 01 02
+10 A 0004
+11 P 0000
+bytes c3 00 00
+13 P 0003
+14 P 0000
+15
+--- H1.REL
+2 HPROG
+4 H RUNT
+7 P 0000 MAIN
+bytes 01 02 03
+13 P 0003
+14 P 0000
+15
+--- H2.REL
+2 HPROG
+4 H PLUS
+7 P 0002 MAIN
+bytes 01 02 03
+13 P 0003
+14 P 0002
+15
+--- H3.REL
+2 HPROG
+4 H NOHDR
+14 P 0000
+15
+--- H4.REL
+2 HPROG
+4 H SHORT
+14 P 0000
+15
+--- RUNT
+4000 THE RUNTIME
+--- PLUS
++2000 RUNFILE
+--- SHORT
+12
+--- CN.MAC
+	public	$comnm,$$prog
+$$prog:	dw	0
+$comnm:	ds	20
+	end
+$ L80 OV,EXT,O/N/Y/E
+$ L80 OV2,O/N/Y/E
+$ L80 OV3,EXT,O/N/Y/E
+$ L80 /P:200,/D:400,OV2,O/N/Y/E
+$ L80 H1,CN,O/N/Y/E
+$ L80 H2,CN,O/N/Y/E
+$ L80 H2,CN,O/N/X/E
+$ L80 CN,H1,O/N/E
+$ L80 /D:300,H1,O/N/E
+$ L80 H3,O/N/E
+$ L80 H4,O/N/E
+$ L80 H1,H2,O/N/E

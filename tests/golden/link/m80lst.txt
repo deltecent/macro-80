@@ -1,0 +1,20 @@
+--- T.SRC
+	title	List device
+	name	('T')
+	extrn	zed
+start::	lxi	h,buf		; a	comment
+	call	zed
+x:	db	'text',9,1,2,3,4,5,6
+	page
+long$name	equ	5
+mac	macro	x
+	db	x
+	endm
+	mac	1
+buf:	ds	5
+	end	start
+$ M80 ,LST:=T.SRC
+$ M80 ,LST:=T.SRC/C
+$ M80 X,LST:=T.SRC/O
+$ M80 ,TTY:=T.SRC/C
+$ M80 LST:,X=T.SRC

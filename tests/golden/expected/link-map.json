@@ -1,0 +1,12 @@
+[
+{
+"case": "$ L80 C5/M",
+"console": "\nLink-80  3.44  09-Dec-81  Copyright (c) 1981 Microsoft\nData    0103    0112    <   15>\n\n/AA/    0103    <    1> \n P1     0112     P2     0112     P3     0112    \n P4     0112    \n\n36084 Bytes Free\n\n\n",
+"files": {}
+},
+{
+"case": "$ L80 C5/M/O",
+"console": "\nLink-80  3.44  09-Dec-81  Copyright (c) 1981 Microsoft\nData    000403  000422  <   15>\n\n/AA/    000403  <    1> \n P1     000422   P2     000422   P3     000422  \n P4     000422  \n\n36084 Bytes Free\n\n\n",
+"files": {}
+}
+]

@@ -1,0 +1,155 @@
+--- L.REL
+0 ONE
+2 MOD1
+7 P 0000 ONE
+bytes 01
+13 P 0001
+14 A 0000
+0 TWO
+0 TWOB
+2 MOD2
+7 P 0000 TWO
+7 P 0001 TWOB
+bytes 02 03
+6 A 0000 THREE
+13 P 0002
+14 A 0000
+0 THREE
+2 MOD3
+7 P 0000 THREE
+bytes 04
+13 P 0001
+14 A 0000
+0 FOUR
+2 MOD4
+7 P 0000 FOUR
+bytes 05
+13 P 0001
+14 A 0000
+15
+--- U.MAC
+	extrn	two
+	call	two
+	end
+--- V.MAC
+	extrn	four,one
+	call	one
+	call	four
+	end
+--- R.MAC
+	extrn	two,four
+	.request	l
+	dw	two,four
+	end
+--- R2.MAC
+	extrn	two,nil
+	.request	l,none
+	dw	two,nil
+	end
+--- MEM.MAC
+	public	$memry,$$prog,$comnm
+$memry:	dw	0
+$$prog:	dw	0
+	dseg
+$comnm:	ds	8
+	common	//
+	ds	4
+	common	/zz/
+	ds	6
+	end
+--- K1.MAC
+	common	/aa/
+a1:	db	1,2,3
+	common	/bb/
+b1:	dw	a1,b1,c1
+	db	9
+	cseg
+c1:	dw	a1+2,b1+4
+	common	/aa/
+	org	2
+	db	0ffh
+	end
+--- K2.MAC
+	common	/bb/
+	ds	2
+b2:	dw	b2
+	common	/aa/
+	ds	3
+	dseg
+	dw	b2
+	end
+--- AS1.MAC
+	aseg
+	org	140h
+a1:	db	1,2,3
+	cseg
+c1:	dw	a1,d1
+	dseg
+d1:	dw	c1
+	aseg
+	org	130h
+	dw	c1
+	end
+--- AS2.MAC
+	aseg
+	org	40h
+	db	1
+	org	180h
+	db	2
+	cseg
+	db	3,4,5
+	end
+--- LONG.MAC
+	public	alpha,beta,gamma,delta,eps,zeta,eta,theta,al,alphab
+alpha:	db	1
+beta:	db	2
+gamma:	db	3
+delta	equ	4
+eps	equ	0ffffh
+	dseg
+zeta:	db	1
+eta:	ds	4
+theta:	db	2
+al:
+alphab:	db	3
+	end	beta
+$ L80 U,L/S,O/N/Y/E
+$ L80 V,L/S,O/N/Y/E
+$ L80 V,U,L/S/M
+$ L80 L,O/N/Y/E
+$ L80 L/M
+$ L80 U,V,L/S,L/S,O/N/Y/E
+$ L80 L/S,U,O/N/Y/E
+$ L80 R,O/N/Y/E
+$ L80 R/M
+$ L80 R2/M
+$ L80 R2,O/N/E
+$ L80 U,R,O/N/Y/E
+$ L80 R,/P:400,U,O/N/Y/E
+$ L80 /D:300,R,O/N/Y/E
+$ L80 MEM,O/N/Y/E
+$ L80 MEM/M
+$ L80 /P:200,/D:103,MEM,O/N/Y/E
+$ L80 K1,K2,O/N/Y/E
+$ L80 K2,K1,O/N/Y/E
+$ L80 K1,K2/M
+$ L80 K1,LONG/M
+$ L80 /D:800,K1,K2,O/N/X/Y/E
+$ L80 LONG,O/N/Y/E
+$ L80 LONG/M
+$ L80 LONG,U,V/M
+$ L80 LONG,U,V/M/O
+$ L80 LONG,U,O/N/E:ETA
+$ L80 AS1,O/N/Y/E
+$ L80 AS2,O/N/Y/E
+$ L80 LONG,AS1,O/N/Y/E
+$ L80 AS1,LONG,O/N/Y/E
+$ L80 AS1,AS2,O/N/Y/E
+$ L80 AS2,K1,O/N/Y/E
+$ L80 /D:200,AS1,O/N/Y/E
+$ L80 /D:103,/P:160,AS1,O/N/Y/E
+$ L80 /D:103,/P:200,AS1,O/N/Y/E
+$ L80 /D:200,/P:103,AS2,O/N/Y/E
+$ L80 /P:200,AS1,O/N/Y/E
+$ L80 /P:200,AS1,K1,O/N/Y/E
+$ L80 K1,AS1,K2,O/N/X/E

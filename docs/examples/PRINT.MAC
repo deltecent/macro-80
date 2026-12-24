@@ -1,0 +1,20 @@
+	TITLE	PRINT - CONSOLE OUTPUT
+BDOS	EQU	5
+CONOUT	EQU	2		;BDOS function: write a character
+
+; Print the text at HL, up to a zero byte.
+PRINT::	MOV	A,M
+	ORA	A
+	RZ
+	CALL	PCHAR
+	INX	H
+	JMP	PRINT
+
+; Print the character in A. Keeps HL.
+PCHAR::	PUSH	H
+	MOV	E,A
+	MVI	C,CONOUT
+	CALL	BDOS
+	POP	H
+	RET
+	END
