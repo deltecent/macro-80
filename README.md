@@ -99,3 +99,9 @@ programs, is identical to Microsoft's `MBASIC.COM`.
   how the C version is organized.
 
 The Microsoft programs and manuals are not part of this project.
+
+## License
+
+The code is under [0BSD](LICENSE): do whatever you like with it, no attribution
+required. The manuals in `docs` carry their own copyright notice, and the DejaVu
+fonts in `docs/fonts` are under [their own license](docs/fonts/LICENSE-DejaVu.txt).
